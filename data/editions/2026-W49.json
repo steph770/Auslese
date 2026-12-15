@@ -1,0 +1,807 @@
+{
+  "items": {
+    "brettspiele": [
+      {
+        "blurb": "Roboter-Tiere reisen durch die Zeit: Eine drehbare Jahreszeiten-Scheibe bestimmt jede Runde, und wer Zeitportale öffnet, holt sich Aktionen und Würfel aus anderen Jahreszeiten. Dazu kommen Würfel-Aufträge im 3x3-Raster und Mehrheiten an Dämmen. Bei den Opinionated Gamers gilt es als dichtes, regelschweres Spiel, dessen Jahreszeiten-Kniff ausgezeichnet funktioniert.",
+        "creator": "Tristan Geeraert",
+        "genre": "Experten-Euro mit Worker Placement und Zeitreise-Mechanik, 1-4 Pers., 90-150 Min.",
+        "id": "brettspiele-chronocritters",
+        "release_date": "2026-10",
+        "scores": [
+          {
+            "label": "BGG",
+            "value": "7,7"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Opinionated Gamers Quick Takes 2026 (A-C)",
+            "url": "https://opinionatedgamers.com/2026/12/02/2026-opinionated-gamers-quick-takes-part-1-of-4-a-to-c/"
+          },
+          {
+            "name": "Board Game Directory (BGG-Daten, ID 466862)",
+            "url": "https://boardgame-directory.vercel.app/games/466862"
+          },
+          {
+            "name": "Rulespal Regelübersicht",
+            "url": "https://rulespal.com/chronocritters/rulebook"
+          }
+        ],
+        "tier": "top",
+        "title": "Chronocritters",
+        "where": "Delicious Games"
+      },
+      {
+        "blurb": "Die Erstbesteigung des Mount Everest als Strategiespiel, in dem mehrere Mechaniken eng mit dem Thema verzahnt sind. In den aktuellen Quick Takes der Opinionated Gamers nennt es ein Rezensent seine liebste Neuheit der letzten Zeit. Mit Gewicht 3,0 passt es gut als kürzerer Abend zwischen den schweren Brocken.",
+        "creator": "Xavier Violeau",
+        "genre": "Mittelschweres Expeditions-Strategiespiel mit Mechanik-Mix",
+        "id": "brettspiele-1953-everest",
+        "release_date": "2026-10",
+        "scores": [
+          {
+            "label": "BGG",
+            "value": "7,8"
+          },
+          {
+            "label": "BGG-Gewicht",
+            "value": "3,0/5"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Opinionated Gamers Quick Takes 2026 (A-C)",
+            "url": "https://opinionatedgamers.com/2026/12/02/2026-opinionated-gamers-quick-takes-part-1-of-4-a-to-c/"
+          },
+          {
+            "name": "Board Game Directory (BGG-Daten, ID 473012)",
+            "url": "https://boardgame-directory.vercel.app/games/473012"
+          }
+        ],
+        "tier": "top",
+        "title": "1953 Everest",
+        "where": "Looping Games"
+      },
+      {
+        "blurb": "Man füllt ein Jahrbuch im Retro-Look der späten 80er: Arbeiter einsetzen, Fotos und Plättchen platzieren, Sets sammeln und Nachbarschaftsboni ausreizen. Seit 20. November im US-Handel. Die Opinionated Gamers loben die Interaktion über die Wertungsleisten, das Thema und das Material.",
+        "creator": "Kory Jordan",
+        "genre": "Worker Placement mit Plättchenlegen, 1-4 Pers., 60-90 Min.",
+        "id": "brettspiele-class-of-89",
+        "release_date": "2026-11-20",
+        "scores": [],
+        "sources": [
+          {
+            "name": "Opinionated Gamers Quick Takes 2026 (A-C)",
+            "url": "https://opinionatedgamers.com/2026/12/02/2026-opinionated-gamers-quick-takes-part-1-of-4-a-to-c/"
+          },
+          {
+            "name": "PHD Games (Erscheinungstermin)",
+            "url": "https://www.phdgames.com/2026/10/19/class-of-89-paverson-games/"
+          },
+          {
+            "name": "Meeple Mountain Spieleintrag",
+            "url": "https://www.meeplemountain.com/boardgame/class-of-89/"
+          }
+        ],
+        "tier": "top",
+        "title": "Class of '89",
+        "where": "Paverson Games"
+      },
+      {
+        "blurb": "Gemeinsam baut man entlang des Dnepr Kulissendörfer, bevor Katharinas Boot an einer leeren Uferstelle vorbeitreibt. Jede Figur hat eine Fähigkeit, die beim Stichgewinn auslöst, und mit Bedienpflicht wird das Timing knifflig. Laut Opinionated Gamers fordernd mit niedriger Siegquote, bei ungünstigen Kartenhänden manchmal etwas starr.",
+        "creator": "Petr Čáslava",
+        "genre": "Kooperatives Stichspiel, 2-4 Pers., ca. 30 Min.",
+        "id": "brettspiele-potemkin-villages",
+        "release_date": "2026-10",
+        "scores": [],
+        "sources": [
+          {
+            "name": "Opinionated Gamers: Review of Potemkin Villages",
+            "url": "https://opinionatedgamers.com/2026/11/28/dale-yu-review-of-potemkin-villages/"
+          }
+        ],
+        "tier": "mention",
+        "title": "Potemkin Villages",
+        "where": "Albi"
+      },
+      {
+        "blurb": "Zwei Baumeister setzen abwechselnd flache Häuser oder Türme in Stadtviertel, umschlossene Innenhöfe bringen sofort Einfluss auf einer Tauziehleiste, die das Spiel auch vorzeitig beenden kann. Ganz ohne Zufall, Turm-Mehrheiten entscheiden über Wahrzeichen und Schulen. Bei den Opinionated Gamers als spannendes Zweier-Duell beschrieben, die Wertungen blieben neutral.",
+        "creator": "Martin Holeksa, Robert Milička",
+        "genre": "Abstraktes Duell, 2 Pers., 20-30 Min.",
+        "id": "brettspiele-bologna",
+        "release_date": "2026-10",
+        "scores": [],
+        "sources": [
+          {
+            "name": "Opinionated Gamers: Review of Bologna",
+            "url": "https://opinionatedgamers.com/2026/12/04/dale-yu-review-of-bologna/"
+          }
+        ],
+        "tier": "mention",
+        "title": "Bologna",
+        "where": "Tlama Games"
+      },
+      {
+        "blurb": "Möbel aus verzahnten Plättchen nach Bauplan zusammensetzen und danach die Wohnung clever einrichten, mit Boni für Stühle neben Tischen und Abzug für übrige Ersatzteile. Ein entspanntes Puzzle für zwischendurch. Zwei Opinionated Gamers vergeben ein klares Gefällt mir.",
+        "creator": "Leigh Perrott",
+        "genre": "Draft- und Plättchenlegespiel, 1-4 Pers., ca. 40 Min.",
+        "id": "brettspiele-some-assembly-required",
+        "release_date": "2026-12",
+        "scores": [],
+        "sources": [
+          {
+            "name": "Opinionated Gamers: Review of Some Assembly Required",
+            "url": "https://opinionatedgamers.com/2026/12/03/dale-yu-review-of-some-assembly-required/"
+          }
+        ],
+        "tier": "mention",
+        "title": "Some Assembly Required",
+        "where": "Allplay"
+      }
+    ],
+    "filme": [
+      {
+        "blurb": "Fielder und Oppenheim begleiten die Theranos-Gründerin Elizabeth Holmes in den Wochen vor ihrem Haftantritt, und aus dem Auftrag wird ein mehrjähriges Projekt. Der Film spielt mit der Frage, wem man vor der Kamera überhaupt glauben kann, inklusive der Filmemacher selbst. Der New York Film Critics Circle hat ihn gerade zum besten Film des Jahres gekürt.",
+        "creator": "Regie: Nathan Fielder, Lance Oppenheim; mit Elizabeth Holmes",
+        "genre": "Dokumentarfilm",
+        "id": "filme-you-can-see-everything",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt45368240/"
+        },
+        "release_date": "2026-12-03",
+        "scores": [
+          {
+            "label": "IMDb",
+            "value": "8,8 · 67k Stimmen"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "97 %"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/m/you_can_see_everything"
+          },
+          {
+            "name": "kino.de",
+            "url": "https://www.kino.de/film/you-can-see-everything--01M59BX5PG8QD93Y8R5VHYCXY9"
+          },
+          {
+            "name": "JustWatch",
+            "url": "https://www.justwatch.com/us/movie/you-can-see-everything"
+          }
+        ],
+        "tier": "top",
+        "title": "You Can See Everything",
+        "where": "Kino DE ab 3.12.2026 (kino.de); USA: A24, Kino seit 16.10., digital (Kauf/Leihe) seit 24.11.2026; AT-Kinotermin nicht bestätigt"
+      },
+      {
+        "blurb": "Der Incredibles-Regisseur schickt einen Privatdetektiv durch Metropia, eine Riesenstadt in einer Zukunft, wie man sie sich 1939 ausgemalt hat. Es geht um Aliens, einen Mord und den Medienstar Venus Nova. Die Kritik lobt vor allem die Optik, einige finden die Geschichte eher brav.",
+        "creator": "Regie: Brad Bird; Stimmen: Sam Rockwell, Scarlett Johansson, Tom Waits, Alan Tudyk, Matt Berry",
+        "genre": "Animation, Sci-Fi-Noir",
+        "id": "filme-ray-gunn",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt18270542/"
+        },
+        "release_date": "2026-12-03",
+        "scores": [
+          {
+            "label": "IMDb",
+            "value": "7,5 · 414 Stimmen"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "89 %"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/m/ray_gunn"
+          },
+          {
+            "name": "kino.de",
+            "url": "https://www.kino.de/film/ray-gunn--01M1H07PDZ413NY2AN2T5N4G9S"
+          },
+          {
+            "name": "JustWatch",
+            "url": "https://www.justwatch.com/us/movie/ray-gunn"
+          }
+        ],
+        "tier": "top",
+        "title": "Ray Gunn",
+        "where": "Kino DE ab 3.12.2026 (kino.de); USA: limitierter Kinostart 4.12., Netflix ab 18.12.2026; AT-Termin nicht bestätigt"
+      },
+      {
+        "blurb": "Pedro Pascal spielt einen Cellisten, der nach zwanzig Jahren Tournee nach Los Angeles zurückkehrt und über die Musik in eine persönliche Krise und Wandlung gerät. Andor-Schöpfer Gilroy inszeniert das als Charakterstudie, Pascal bekommt dafür viel Lob für eine seiner besten Rollen. Bei der Kritik insgesamt gut, aber nicht einhellig.",
+        "creator": "Regie: Tony Gilroy; mit Pedro Pascal, Olivia Wilde, Eva Victor, Will Arnett, Matthew Lillard",
+        "genre": "Drama, Musikfilm",
+        "id": "filme-behemoth",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt36415529/"
+        },
+        "release_date": "2026-12-03",
+        "scores": [
+          {
+            "label": "IMDb",
+            "value": "7,1 · 680 Stimmen"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "80 %"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/m/behemoth_2026"
+          },
+          {
+            "name": "kino.de",
+            "url": "https://www.kino.de/film/behemoth--01K6J6Q8ZXTJXD3R3SBPZA1E49"
+          },
+          {
+            "name": "JustWatch",
+            "url": "https://www.justwatch.com/us/movie/behemoth-1"
+          }
+        ],
+        "tier": "top",
+        "title": "Behemoth!",
+        "where": "Kino DE ab 3.12.2026 (Disney, FSK 12, 127 Min.); USA: Searchlight, Kino ab 4.12.2026; AT-Termin nicht bestätigt"
+      },
+      {
+        "blurb": "Ein junger Mann heuert bei einer Künstlerin an, die ihn zu ihrer sexuellen Muse macht, und rutscht in ein Geflecht aus Obsession, Macht und Mord. Araki liefert schrill-verspieltes Genrekino mit Olivia Wilde in Hochform. Bei der Kritik klar positiv, beim Publikum kühler.",
+        "creator": "Regie: Gregg Araki; mit Cooper Hoffman, Olivia Wilde, Mason Gooding, Chase Sui Wonders, Daveed Diggs",
+        "genre": "Erotik-Satire, Thriller",
+        "id": "filme-i-want-your-sex",
+        "release_date": "2026-12-04",
+        "scores": [
+          {
+            "label": "Rotten Tomatoes",
+            "value": "91 %"
+          },
+          {
+            "label": "Popcornmeter",
+            "value": "64 %"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/m/i_want_your_sex"
+          },
+          {
+            "name": "Boston.com",
+            "url": "https://www.boston.com/culture/streaming/2026/12/01/new-movies-tv-streaming-december-2026/"
+          }
+        ],
+        "tier": "mention",
+        "title": "I Want Your Sex",
+        "where": "HBO Max (USA) ab 4.12.2026; US-Kino seit 31.7., digital seit 1.9.2026; AT/DE-Termin nicht bekannt"
+      }
+    ],
+    "musik": [
+      {
+        "blurb": "Das 29. Album der Australier entstand in denselben Modular-Synth-Sessions wie das heurige Alien Metal, läuft aber durchgehend auf 160 bpm und klingt heller, melodischer und kosmischer. Wer Butterfly 3000 mochte, findet hier die tanzbare Fortsetzung. Stereogum kürte es zum Album der Woche.",
+        "creator": "King Gizzard & the Lizard Wizard",
+        "genre": "Elektronik, Techno, Psych",
+        "id": "musik-king-gizzard-the-lizard-wizard-entropy",
+        "release_date": "2026-12-04",
+        "scores": [
+          {
+            "label": "Stereogum",
+            "value": "Album der Woche"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Stereogum",
+            "url": "https://stereogum.com/2523424/album-of-the-week-king-gizzard-the-lizard-wizard-entropy/reviews/album-of-the-week"
+          },
+          {
+            "name": "SPIN",
+            "url": "https://spinmagazine.com/2026/11/king-gizzard-new-techo-album"
+          }
+        ],
+        "tier": "top",
+        "title": "Entropy",
+        "where": "p(doom) records"
+      },
+      {
+        "blurb": "Bridie Monds-Watson schrieb das vierte SOAK-Album, während eine Autoimmunerkrankung zeitweise die Stimme raubte. Im Zentrum steht Vergebung, gegenüber der Familie, Derry und dem eigenen früheren Ich, getragen von Akustikgitarre und Klavier, die stellenweise in verhallten Lärm kippen. The Line of Best Fit nennt es die offenste Platte der Karriere.",
+        "creator": "SOAK",
+        "genre": "Indie-Folk, Singer-Songwriter",
+        "id": "musik-soak-decembers",
+        "release_date": "2026-12-04",
+        "scores": [
+          {
+            "label": "The Line of Best Fit",
+            "value": "8/10"
+          }
+        ],
+        "sources": [
+          {
+            "name": "The Line of Best Fit",
+            "url": "https://www.thelineofbestfit.com/albums/soak-counts-the-cost-of-forgiveness-on-decembers"
+          }
+        ],
+        "tier": "top",
+        "title": "decembers",
+        "where": "Rough Trade"
+      },
+      {
+        "blurb": "Mitschnitt aus der Harpa in Reykjavík von 2021: Björk mit dem 50-köpfigen Hamrahlíð-Chor, Orgel und Elektronik. Sechs der elf Stücke stammen aus Medúlla, das in dieser reinen Stimmfassung besonders aufblüht. Spectrum Culture vergibt 90 Prozent, sieht es aber eher als Geschenk für Fans.",
+        "creator": "Björk",
+        "genre": "Live, Chormusik, Art-Pop",
+        "id": "musik-bjork-orkestral-with-the-hamrahlid-choir",
+        "release_date": "2026-11-27",
+        "scores": [
+          {
+            "label": "Spectrum Culture",
+            "value": "90/100"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Spectrum Culture",
+            "url": "https://spectrumculture.com/?p=121421"
+          },
+          {
+            "name": "SPIN",
+            "url": "https://www.spinmagazine.com/2026/10/bjork-orkestral-live-album/"
+          }
+        ],
+        "tier": "top",
+        "title": "Björk Orkestral with the Hamrahlíð Choir",
+        "where": "One Little Independent"
+      },
+      {
+        "blurb": "Mitglieder von Geese und Sunflower Bean spielen hier schrammeligen Power-Pop zwischen Sarah-Records-Twee und Replacements-College-Rock, live auf Band in einem Heimstudio auf Long Island eingespielt. Laut, aber mit leiser Seele. Stereogum machte es zum Album der Woche.",
+        "creator": "Star's Revenge",
+        "genre": "Power-Pop, Indie-Rock",
+        "id": "musik-stars-revenge-stars-revenge-ii",
+        "release_date": "2026-11-27",
+        "scores": [
+          {
+            "label": "Stereogum",
+            "value": "Album der Woche"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Stereogum",
+            "url": "https://stereogum.com/2520760/album-of-the-week-stars-revenge-stars-revenge-ii/reviews/album-of-the-week"
+          },
+          {
+            "name": "The Line of Best Fit",
+            "url": "https://www.thelineofbestfit.com/news/members-of-geese-and-sunflower-bean-announce-second-stars-revenge-album"
+          }
+        ],
+        "tier": "mention",
+        "title": "Star's Revenge II",
+        "where": "Self-Released"
+      },
+      {
+        "blurb": "Das einst karge Londoner Post-Industrial-Trio meldet sich als ausgewachsene Club-Band zurück: Bongos mit House-Groove, Acid-Synths und warme Basslinien. Clash hebt Greedy als Höhepunkt hervor und findet die neue Richtung stärker, wenn auch vertrauter.",
+        "creator": "Factory Floor",
+        "genre": "Club, House, Acid",
+        "id": "musik-factory-floor-one-trip",
+        "release_date": "2026-11-27",
+        "scores": [
+          {
+            "label": "Clash",
+            "value": "7/10"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Clash",
+            "url": "https://www.clashmusic.com/?p=466620"
+          }
+        ],
+        "tier": "mention",
+        "title": "One Trip",
+        "where": "Phantasy Sound"
+      },
+      {
+        "blurb": "Fortsetzung von Jarak Qaribak: Der israelische Rocker und der Radiohead-Gitarrist deuten klassische arabische Liebeslieder neu, gesungen von Gästen aus Libanon, Irak, Syrien, Oman, Saudi-Arabien und Iran, jeweils mit einem Lied aus einem fremden Land. Kritiken standen zum Redaktionsschluss noch aus.",
+        "creator": "Dudu Tassa & Jonny Greenwood",
+        "genre": "Arabischer Pop, Weltmusik",
+        "id": "musik-dudu-tassa-jonny-greenwood-jalsa",
+        "release_date": "2026-12-04",
+        "scores": [],
+        "sources": [
+          {
+            "name": "Karlobag.eu",
+            "url": "https://karlobag.eu/en/music/jonny-greenwood-and-dudu-tassa-announce-jalsa-album-and-lead-single-rooted-in-ar-rrvd2/"
+          }
+        ],
+        "tier": "mention",
+        "title": "Jalsa",
+        "where": "Vertrieb: Proper Music (LP am 22.01.2027)"
+      }
+    ],
+    "ps5": [
+      {
+        "blurb": "Neuauflage des gefeierten 2D-Plattformers von 2013 mit frisch gezeichneter Optik, neu erzählter Geschichte, einer zusätzlichen Welt und weiteren Musiklevels. Die Kritik sieht darin eines der besten Jump'n'Runs überhaupt in schönerem Gewand. Ideal fürs Sofa zu zweit, zu dritt oder zu viert.",
+        "creator": "Ubisoft Montpellier, Ubisoft Milan",
+        "genre": "2D-Jump'n'Run, Koop bis 4 Personen",
+        "id": "ps5-rayman-legends-retold",
+        "links": {
+          "metacritic": "https://www.metacritic.com/game/rayman-legends-retold/"
+        },
+        "release_date": "2026-12-03",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "83"
+          },
+          {
+            "label": "OpenCritic",
+            "value": "85 (PC/Switch 2) · 89 % empfehlen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/rayman-legends-retold/"
+          },
+          {
+            "name": "OpenCritic",
+            "url": "https://opencritic.com/game/20773/rayman-legends-retold"
+          }
+        ],
+        "tier": "top",
+        "title": "Rayman Legends Retold",
+        "where": "Ubisoft"
+      },
+      {
+        "blurb": "Die Seele Waltz und sein Hund Jam suchen einen Weg aus einem Jenseits, das auf den sieben Todsünden aufgebaut ist. Handgezeichnete Welten, kluge Rätsel und das Zusammenspiel mit dem tierischen Begleiter kommen bei der Kritik sehr gut an. Noch wenige Tests, aber durchwegs positive.",
+        "creator": "Flyway Games",
+        "genre": "Action-Adventure, Zelda-artig",
+        "id": "ps5-waltz-and-jam",
+        "links": {
+          "metacritic": "https://www.metacritic.com/game/waltz-and-jam/"
+        },
+        "release_date": "2026-12-03",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "83 (PC)"
+          },
+          {
+            "label": "OpenCritic",
+            "value": "87 · 100 % empfehlen · 8 Tests"
+          }
+        ],
+        "sources": [
+          {
+            "name": "OpenCritic",
+            "url": "https://opencritic.com/game/21843/waltz-and-jam"
+          },
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/waltz-and-jam/"
+          }
+        ],
+        "tier": "top",
+        "title": "Waltz and Jam",
+        "where": "Flyway Games / Krafton"
+      },
+      {
+        "blurb": "Der Schleich-Klassiker von 1998 in einer Überarbeitung der Remaster-Spezialisten von Nightdive. Als Meisterdieb Garrett nutzt man Schatten und Geräusche, Kämpfe sind die Ausnahme. Auf dem PC hoch gelobt, die Switch-2-Fassung schneidet schwächer ab, für PS5 gibt es noch keinen Metascore.",
+        "creator": "Nightdive Studios",
+        "genre": "Stealth-Action, Remaster",
+        "id": "ps5-thief-the-dark-project-remastered",
+        "links": {
+          "metacritic": "https://www.metacritic.com/game/thief-the-dark-project-remastered/"
+        },
+        "release_date": "2026-12-03",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "89 (PC)"
+          },
+          {
+            "label": "OpenCritic",
+            "value": "80 · 67 % empfehlen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/thief-the-dark-project-remastered/"
+          },
+          {
+            "name": "OpenCritic",
+            "url": "https://opencritic.com/game/21831/thief-the-dark-project-remastered"
+          }
+        ],
+        "tier": "top",
+        "title": "Thief: The Dark Project Remastered",
+        "where": "Atari"
+      },
+      {
+        "blurb": "Nachfolger von Aeterna Noctis mit der Königin des Lichts als neuer Heldin in einer großen, verzweigten Welt. Im Mittelpunkt stehen schnelle Kämpfe und Erkundung. Solide Wertungen für Fans anspruchsvoller 2D-Action.",
+        "creator": "Aeternum Game Studios",
+        "genre": "Metroidvania",
+        "id": "ps5-aeterna-lucis",
+        "links": {
+          "metacritic": "https://www.metacritic.com/game/aeterna-lucis/"
+        },
+        "release_date": "2026-12-03",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "80"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/aeterna-lucis/"
+          }
+        ],
+        "tier": "mention",
+        "title": "Aeterna Lucis",
+        "where": "Aeternum Game Studios"
+      },
+      {
+        "blurb": "Als kleine Maus und Vertraute einer kranken Hexe erkundet man eine skandinavisch anmutende Landschaft, braut Tränke und löst Rätsel, allein oder mit Freunden. Charmantes Abenteuer mit guten, aber nicht überragenden Kritiken auf PS5.",
+        "creator": "Windup Games",
+        "genre": "Open-World-Abenteuer, Koop",
+        "id": "ps5-hela-of-mice-and-magic",
+        "links": {
+          "metacritic": "https://www.metacritic.com/game/hela-of-mice-and-magic/"
+        },
+        "release_date": "2026-12-01",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "76"
+          },
+          {
+            "label": "OpenCritic",
+            "value": "78 · 72 % empfehlen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/hela-of-mice-and-magic/"
+          },
+          {
+            "name": "OpenCritic",
+            "url": "https://opencritic.com/game/21824/hela-of-mice-magic"
+          }
+        ],
+        "tier": "mention",
+        "title": "Hela: of Mice & Magic",
+        "where": "Knights Peak (MY.GAMES)"
+      },
+      {
+        "blurb": "Kurze, straff erzählte Erweiterung zum Horrorspiel Cronos: The New Dawn. Man spielt den Warden, einen abtrünnigen Pathfinder mit schnellerem, aggressiverem Kampfstil. Bisher erst wenige Tests.",
+        "creator": "Bloober Team",
+        "genre": "Survival-Horror, Erweiterung (DLC)",
+        "id": "ps5-cronos-the-new-dawn-lazarus",
+        "links": {
+          "metacritic": "https://www.metacritic.com/game/cronos-the-new-dawn-lazarus/"
+        },
+        "release_date": "2026-12-03",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "81 · 4 Tests"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/cronos-the-new-dawn-lazarus/"
+          }
+        ],
+        "tier": "mention",
+        "title": "Cronos: The New Dawn - Lazarus",
+        "where": "Bloober Team"
+      },
+      {
+        "blurb": "Monster anfreunden, aufziehen und zu neuen Kreaturen verschmelzen: neuer Ableger der Dragon-Quest-Monsters-Reihe mit Bianca und Nera als Hauptfiguren. Ordentlich, aber ohne große Begeisterung bewertet.",
+        "creator": "TOSE",
+        "genre": "Monster-Sammel-Rollenspiel",
+        "id": "ps5-dragon-quest-monsters-the-withered-world",
+        "links": {
+          "metacritic": "https://www.metacritic.com/game/dragon-quest-monsters-the-withered-world/"
+        },
+        "release_date": "2026-12-03",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "74"
+          },
+          {
+            "label": "OpenCritic",
+            "value": "74 · 60 % empfehlen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/dragon-quest-monsters-the-withered-world/"
+          },
+          {
+            "name": "OpenCritic",
+            "url": "https://opencritic.com/game/20825/dragon-quest-monsters-the-withered-world"
+          }
+        ],
+        "tier": "mention",
+        "title": "Dragon Quest Monsters: The Withered World",
+        "where": "Square Enix"
+      }
+    ],
+    "serien": [
+      {
+        "blurb": "Andrew Yancy, Ex-Cop und Gesundheitsinspektor auf den Florida Keys, gerät zwischen zwei rivalisierende Gangsterorganisationen, Ausgangspunkt ist ein Restaurant mit dubiosen Nebengeschäften. Die zweite Staffel erzählt eine eigene Geschichte ohne Romanvorlage, John Malkovich stößt als Gegenspieler dazu. Die ersten Kritiken fallen durchwegs positiv aus.",
+        "creator": "Bill Lawrence; mit Vince Vaughn, John Malkovich",
+        "genre": "Krimikomödie",
+        "id": "serien-bad-monkey-s2",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt15203646/"
+        },
+        "release_date": "2026-12-02",
+        "scores": [
+          {
+            "label": "IMDb",
+            "value": "7,4 · 31k Stimmen"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "100 % (8 Kritiken)"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/tv/bad_monkey/s02"
+          },
+          {
+            "name": "Metacritic Dezember-Preview",
+            "url": "https://www.metacritic.com/pictures/december-2026-tv-preview-harry-potter-frisco-king/"
+          },
+          {
+            "name": "JustWatch",
+            "url": "https://www.justwatch.com/us/tv-show/bad-monkey"
+          }
+        ],
+        "tier": "top",
+        "title": "Bad Monkey (Staffel 2)",
+        "where": "Apple TV (wöchentlich bis 3.2.2027)"
+      },
+      {
+        "blurb": "Neue Austen-Verfilmung mit Emma Corrin als Elizabeth Bennet und Jack Lowden als Mr. Darcy, dazu ein starkes Ensemble mit Olivia Colman und Rufus Sewell als Eltern Bennet. Alderton rückt das Verhältnis der Schwestern stärker in den Vordergrund und gibt dem Stoff einen moderneren Ton. Die Kritik ist überwiegend wohlwollend, bei der Chemie des Hauptpaars gehen die Meinungen auseinander.",
+        "creator": "Dolly Alderton (Buch), Euros Lyn (Regie); mit Emma Corrin, Jack Lowden, Olivia Colman, Rufus Sewell",
+        "genre": "Historienromanze, Miniserie",
+        "id": "serien-pride-and-prejudice",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt36475261/",
+          "metacritic": "https://www.metacritic.com/tv/pride-and-prejudice-2026/"
+        },
+        "release_date": "2026-12-03",
+        "scores": [
+          {
+            "label": "IMDb",
+            "value": "6,3"
+          },
+          {
+            "label": "Metascore",
+            "value": "68"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "76 %"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/tv/pride-and-prejudice-2026/"
+          },
+          {
+            "name": "JustWatch",
+            "url": "https://www.justwatch.com/us/tv-show/pride-and-prejudice-1"
+          }
+        ],
+        "tier": "top",
+        "title": "Pride and Prejudice",
+        "where": "Netflix (6 Folgen)"
+      },
+      {
+        "blurb": "Die finale Staffel der britischen Zeitschleifen-Serie: Sozialarbeiterin Lucy Chambers verbündet sich mit ihrem früheren Gegenspieler Gideon, um den Kreislauf endgültig zu durchbrechen. Wer die ersten beiden Staffeln mit ihren verschachtelten Zeitebenen mochte, bekommt hier den Abschluss. Kritiken zur dritten Staffel liegen noch kaum vor, die Serie insgesamt ist bei Publikum und Kritik gut angesehen.",
+        "creator": "Tom Moran; mit Jessica Raine, Peter Capaldi, Nikesh Patel",
+        "genre": "Mystery-Psychothriller",
+        "id": "serien-the-devils-hour-s3",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt14379784/"
+        },
+        "release_date": "2026-12-04",
+        "scores": [
+          {
+            "label": "IMDb",
+            "value": "7,6 · 35k Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "serienjunkies.de",
+            "url": "https://www.serienjunkies.de/the-devils-hour/season3.html"
+          },
+          {
+            "name": "TVLine",
+            "url": "https://www.tvline.com/2326472/what-to-watch-week-of-november-29-2026-tv-shows-movies-streaming/"
+          },
+          {
+            "name": "JustWatch",
+            "url": "https://www.justwatch.com/us/tv-show/the-devils-hour"
+          }
+        ],
+        "tier": "top",
+        "title": "The Devil's Hour (Staffel 3)",
+        "where": "Prime Video (5 Folgen auf einmal)"
+      },
+      {
+        "blurb": "Die 19-jährige Ronja aus wohlhabendem Düsseldorfer Haus erlebt, wie ihre Eltern kurz nach ihrer Geburtstagsfeier wegen bandenmäßigen Drogenhandels verhaftet werden. Plötzlich steht sie selbst unter Verdacht und muss entscheiden, wem sie loyal bleibt. Helena Zengel (Systemsprenger) trägt die Serie, die zuvor beim Seriencamp lief.",
+        "creator": "Pola Beck, Stefan Schaller; mit Helena Zengel, Luise Heyer, Lucas Gregorowicz, Alexander Scheer",
+        "genre": "Krimidrama, Miniserie (6 Folgen)",
+        "id": "serien-westend-girl",
+        "release_date": "2026-12-03",
+        "scores": [],
+        "sources": [
+          {
+            "name": "filmdienst.de",
+            "url": "https://www.filmdienst.de/artikel/82994/westend-girl-tv-programm"
+          },
+          {
+            "name": "serienjunkies.de",
+            "url": "https://www.serienjunkies.de/news/serien/deutsche-serienstarts-im-dezember-2026-teil-maxton-hall-only-murders-in-the-building-pride-and-prejudice-94615492.html"
+          }
+        ],
+        "tier": "mention",
+        "title": "Westend Girl",
+        "where": "arte (TV und arte.tv, bis 1.6.2027), ARD Mediathek ab 4.12."
+      },
+      {
+        "blurb": "Vier Jahre nach Staffel 2 kehrt das Drama um den Stripclub The Pynk in Mississippi für seine letzte Staffel zurück. Uncle Clifford und die Tänzerinnen müssen sich behaupten, als in Chucalissa ein neues Casino eröffnet. Die bisherigen Staffeln wurden für ihr Erzählen über schwarze und queere Lebenswelten im Süden der USA gelobt.",
+        "creator": "Katori Hall; mit Nicco Annan, Brandee Evans, Shannon Thornton, J. Alphonse Nicholson",
+        "genre": "Drama",
+        "id": "serien-p-valley-s3",
+        "release_date": "2026-12-04",
+        "scores": [
+          {
+            "label": "IMDb",
+            "value": "7,5 · 12k Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/tv/p_valley/s03"
+          },
+          {
+            "name": "AV Club Dezember-Preview",
+            "url": "https://www.avclub.com/december-tv-preview-only-murders-bobs-burgers-pride-prejudice-p-valley"
+          },
+          {
+            "name": "JustWatch",
+            "url": "https://www.justwatch.com/us/tv-show/p-valley"
+          }
+        ],
+        "tier": "mention",
+        "title": "P-Valley (Staffel 3)",
+        "where": "Starz (US); AT/DE-Termin offen"
+      }
+    ]
+  },
+  "kind": "week",
+  "label": "KW 49 · 28. Nov. bis 4. Dez. 2026",
+  "published": "2026-12-04"
+}

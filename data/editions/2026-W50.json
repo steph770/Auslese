@@ -1,0 +1,951 @@
+{
+  "items": {
+    "brettspiele": [
+      {
+        "blurb": "Dr. Østbys Zivilisationsspiel lässt die eigene Kultur über ein Karten-Förderband wachsen: Neue, stärkere Karten schieben alte Errungenschaften Stück für Stück ins Grab der Geschichte. Dazu kommen Draft, gleichzeitige Arbeiteraktionen und Fortschrittsleisten für Kultur, Wissenschaft und Verkehr. Mark Jackson zählt es in seinem Essen-Resümee zu den stärksten Strategietiteln, Meeple Mountain vergibt die Höchstwertung, Wargamer findet es poliert, aber etwas generisch.",
+        "creator": "Kenneth Minde, Kristian Amundsen Østby",
+        "genre": "Zivilisationsspiel, Worker Placement, 1-5 Personen, ca. 90-120 Min.",
+        "id": "brettspiele-timespan",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/462479"
+        },
+        "release_date": "2026-11",
+        "scores": [
+          {
+            "label": "BGG",
+            "value": "7,6"
+          },
+          {
+            "label": "BGG-Gewicht",
+            "value": "2,9/5"
+          },
+          {
+            "label": "Wargamer",
+            "value": "7/10"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Opinionated Gamers - Mark's Essen-Resümee 2026",
+            "url": "https://opinionatedgamers.com/2026/11/18/marks-bundle-of-2026-essen-game-thoughts/"
+          },
+          {
+            "name": "Wargamer - Timespan Review",
+            "url": "https://www.wargamer.com/timespan/board-game-review"
+          },
+          {
+            "name": "Meeple Mountain - Timespan Review",
+            "url": "https://www.meeplemountain.com/reviews/timespan/"
+          }
+        ],
+        "tier": "top",
+        "title": "Timespan",
+        "where": "Alion (by Dr Ø), Capstone Games"
+      },
+      {
+        "blurb": "Das Barrage-Duo Luciani und Battista baut mit Mangone ein dichtes Optimierungsrennen um ein Rondel, mehrfach nutzbare Karten und asymmetrische Spielerfähigkeiten. Die Züge bleiben kurz, die Lernkurve ist steil. In den Opinionated-Gamers-Quick-Takes dieser Woche nennt Larry Levy es einen seiner Favoriten des Jahres, ein Kollege bemängelt die Endbedingung, Meeple Mountain rät von der Vierer-Besetzung ab.",
+        "creator": "Simone Luciani, Tommaso Battista, Nestore Mangone",
+        "genre": "Expertenspiel, Rondel und Engine-Building, 1-4 Personen (ideal zu dritt), 90-150 Min.",
+        "id": "brettspiele-entropy",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/462941"
+        },
+        "release_date": "2026-07",
+        "scores": [
+          {
+            "label": "BGG",
+            "value": "7,7"
+          },
+          {
+            "label": "BGG-Gewicht",
+            "value": "3,6/5"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Opinionated Gamers - Quick Takes 2026, Teil 2",
+            "url": "https://opinionatedgamers.com/2026/12/09/2026-opinionated-gamers-quick-takes-part-2-of-4-d-to-k/"
+          },
+          {
+            "name": "Meeple Mountain - Entropy Review",
+            "url": "https://www.meeplemountain.com/reviews/entropy/"
+          }
+        ],
+        "tier": "top",
+        "title": "Entropy",
+        "where": "Board&Dice, Cranio Creations, Frosted Games"
+      },
+      {
+        "blurb": "Ein kompaktes Stichspiel aus Japan ohne Trumpf, bei dem eine Kartenreihe für jeden der zehn Stiche die Farbe vorgibt. Gewettet wird auf die eigene Platzierung in den Stichen, und wer seine Prophezeiungen zuerst erfüllt, punktet. Capstones Neuauflage bringt eine Zweier-Variante mit, Dale Yu hält es für eine Pflichtanschaffung für Stichspiel-Fans.",
+        "creator": "Hinata Origuchi",
+        "genre": "Stichkartenspiel, 2-4 Personen, 25-35 Min.",
+        "id": "brettspiele-seven-prophecies",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/260568"
+        },
+        "release_date": "2026-12",
+        "scores": [
+          {
+            "label": "BGG",
+            "value": "7,4"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Opinionated Gamers - Review Seven Prophecies",
+            "url": "https://opinionatedgamers.com/2026/12/05/dale-yu-review-of-seven-prophecies/"
+          }
+        ],
+        "tier": "top",
+        "title": "Seven Prophecies",
+        "where": "Capstone Games (englische Neuauflage 2026)"
+      },
+      {
+        "blurb": "Ein ausuferndes Städtebauspiel mit Zeitrad aus 20 Aktionsplättchen, Straßennetz, Rohstoffmarkt, verdeckten Auktionen und Bäumepflanzen. Larry Levy zählt es in den aktuellen Quick Takes zu den Besten des Jahres, Dan B. stört sich am kreisenden Markt und glückabhängigen Synergien. Für Runden, die lange Regelerklärungen nicht scheuen.",
+        "creator": "Rudy Priecinsky",
+        "genre": "Städtebau-Expertenspiel, 2-6 Personen, 90-150 Min.",
+        "id": "brettspiele-grinivil",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/369627"
+        },
+        "release_date": "2026-10",
+        "scores": [
+          {
+            "label": "BGG",
+            "value": "8,1"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Opinionated Gamers - Quick Takes 2026, Teil 2",
+            "url": "https://opinionatedgamers.com/2026/12/09/2026-opinionated-gamers-quick-takes-part-2-of-4-d-to-k/"
+          },
+          {
+            "name": "Meeple Mountain - Grinivil Review",
+            "url": "https://www.meeplemountain.com/reviews/grinivil/"
+          }
+        ],
+        "tier": "mention",
+        "title": "Grinivil",
+        "where": "RUDY3 Publishing (Crowdfunding-Auslieferung)"
+      },
+      {
+        "blurb": "Am Fuß des Vulkans Yotei wird mit Kartoffeln um Felder geboten, geblufft und dem Nachbarn die Ernte verdorben. Matt von Shut Up & Sit Down zählt es zu seinen Lieblingen des Jahres und führt es im aktuellen Geschenkführer, Wargamer gibt 9/10. Ein leichterer Abschluss für den Spieleabend, der jetzt in den Handel kommt.",
+        "creator": "Huy Pham",
+        "genre": "Bietspiel mit Bluff und Ärgerfaktor, 2-4 Personen, 30-60 Min.",
+        "id": "brettspiele-yotei",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/456860"
+        },
+        "release_date": "2026-12",
+        "scores": [
+          {
+            "label": "BGG",
+            "value": "7,9"
+          },
+          {
+            "label": "Wargamer",
+            "value": "9/10"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Shut Up & Sit Down - Gift Guide 2026",
+            "url": "https://www.shutupandsitdown.com/videos/susd-2026-gift-guide/"
+          },
+          {
+            "name": "Wargamer - Yotei Review",
+            "url": "https://www.wargamer.com/yotei/board-game-review"
+          }
+        ],
+        "tier": "mention",
+        "title": "Yotei",
+        "where": "Mighty Boards, Kumagera Seisaku"
+      },
+      {
+        "blurb": "Ein leichtes Puzzle aus Eisblumen-Polyominos, bei dem jede Platzierung mehrere Wertungen gleichzeitig bedient. Dan B. nennt es in den Quick Takes das beste neue Spiel, das er zuletzt gespielt hat, und hat es sich gleich gekauft. Auf Board Game Arena lässt es sich vorab ausprobieren.",
+        "creator": "Bruno Cathala, Ludovic Maublanc",
+        "genre": "Plättchenlegespiel mit Polyominos, 1-4 Personen, 20-40 Min.",
+        "id": "brettspiele-frosted-blooms",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/449853"
+        },
+        "release_date": "2026",
+        "scores": [
+          {
+            "label": "BGG",
+            "value": "7,7"
+          },
+          {
+            "label": "BGG-Gewicht",
+            "value": "1,9/5"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Opinionated Gamers - Quick Takes 2026, Teil 2",
+            "url": "https://opinionatedgamers.com/2026/12/09/2026-opinionated-gamers-quick-takes-part-2-of-4-d-to-k/"
+          }
+        ],
+        "tier": "mention",
+        "title": "Frosted Blooms",
+        "where": "Synapses Games, Elznir Games"
+      }
+    ],
+    "filme": [
+      {
+        "blurb": "Eine Sozialarbeiterin im London nach dem Brexit hält ihre Klientinnen, ihre Schwester und die alternden Eltern zusammen und kommt dabei selbst an ihre Grenzen. Mike Leighs vermutlich letzter Film verbindet Witz und Schmerz in gewohnt genau beobachteten Alltagsszenen. Bei Sight and Sound landet er unter den zehn besten Filmen des Jahres.",
+        "creator": "Mike Leigh; mit Kate O'Flynn, Marion Bailey, Alice Bailey Johnson, Paul Jesson",
+        "genre": "Familiendrama",
+        "id": "filme-tender-loving-care",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt35638092/",
+          "metacritic": "https://www.metacritic.com/movie/tender-loving-care/"
+        },
+        "release_date": "2026-12-11",
+        "scores": [
+          {
+            "label": "IMDb",
+            "value": "7,6 · 505 Stimmen"
+          },
+          {
+            "label": "Metascore",
+            "value": "86"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "100 %"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/movie/tender-loving-care/"
+          },
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/m/tender_loving_care_2026"
+          },
+          {
+            "name": "BFI Sight and Sound - 50 beste Filme 2026",
+            "url": "https://bfi.org.uk/sight-and-sound/polls/50-best-films-2026"
+          }
+        ],
+        "tier": "top",
+        "title": "Tender Loving Care",
+        "where": "US-Kino (limitiert, Bleecker Street) ab 11.12.; AT/DE-Kinostart noch nicht angekündigt"
+      },
+      {
+        "blurb": "Eine schüchterne Hausfrau ergattert eine Nebenrolle im Laientheater der Vorstadt und steigert sich in exzessives Method Acting, bis sie mit dem herrischen Regisseur aneinandergerät. Julianne Moore trägt Eisenbergs schräge Komödie mit einer Leistung, die die Kritik durchwegs feiert. Ein schräger Blick auf Ehrgeiz, Selbstbild und kleine Bühnen.",
+        "creator": "Jesse Eisenberg; mit Julianne Moore, Paul Giamatti, Halle Bailey",
+        "genre": "Komödie mit Musical-Elementen",
+        "id": "filme-the-debut",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt34718200/"
+        },
+        "release_date": "2026-12-11",
+        "scores": [
+          {
+            "label": "IMDb",
+            "value": "7,8 · 1,1k Stimmen"
+          },
+          {
+            "label": "Metascore",
+            "value": "78"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "91 %"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://rottentomatoes.com/m/the_debut_2026"
+          },
+          {
+            "name": "kino.de",
+            "url": "https://www.kino.de/film/the-debut--01KVTCJ91P2ZRJH03ZQM74DEE3"
+          },
+          {
+            "name": "Metacritic Dezember-Vorschau",
+            "url": "https://www.metacritic.com/pictures/december-2026-movie-preview-dune-avengers-behemoth-artificial-debut/"
+          }
+        ],
+        "tier": "top",
+        "title": "The Debut",
+        "where": "US-Kino (limitiert, A24) ab 11.12., breit ab 25.12.; DE-Kinostart 21.1.2027 als \"Das Debüt - Ihr großer Auftritt\" (Tobis), AT-Termin noch offen"
+      },
+      {
+        "blurb": "Boyle verfilmt James Grahams Bühnenstück über Rupert Murdochs Übernahme der Sun und den Redakteur Larry Lamb, der das Blatt zum Boulevard-Giganten umbaut. Guy Pearce spielt Murdoch, Jack O'Connell den getriebenen Chefredakteur, das Tempo ist hoch und die Montage wild. Ein zugespitzter Ursprungsmythos des Krawalljournalismus, der Venedig eröffnet hat.",
+        "creator": "Danny Boyle (Drehbuch James Graham); mit Jack O'Connell, Guy Pearce, Claire Foy",
+        "genre": "Mediendrama",
+        "id": "filme-ink",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt37967547/"
+        },
+        "release_date": "2026-12-11",
+        "scores": [
+          {
+            "label": "IMDb",
+            "value": "6,9 · 757 Stimmen"
+          },
+          {
+            "label": "Metascore",
+            "value": "77"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "73 %"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/m/ink_2026"
+          },
+          {
+            "name": "The Film Stage",
+            "url": "https://thefilmstage.com/venice-review-danny-boyles-ink-is-a-rip-roaring-look-at-the-rise-of-sensationalism/"
+          },
+          {
+            "name": "Metacritic Dezember-Vorschau",
+            "url": "https://www.metacritic.com/pictures/december-2026-movie-preview-dune-avengers-behemoth-artificial-debut/"
+          }
+        ],
+        "tier": "top",
+        "title": "Ink",
+        "where": "US-Kino (limitiert) ab 11.12.; Netflix ab 8.1.2027"
+      },
+      {
+        "blurb": "Nach AJ Dungos autobiografischer Graphic Novel: Ein junger Mann lernt durch seine Freundin das Surfen, dann erkrankt sie an Krebs. Besonders gelobt wird die Wasseranimation, manche Kritik vermisst etwas Tiefe in der Figur der Freundin. Lief in Cannes und Annecy.",
+        "creator": "Phuong Mai Nguyen; Stimmen Will Sharpe, Stephanie Hsu",
+        "genre": "Animationsdrama",
+        "id": "filme-in-waves",
+        "release_date": "2026-12-11",
+        "scores": [
+          {
+            "label": "IMDb",
+            "value": "7,3 · 445 Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "RogerEbert.com",
+            "url": "https://rogerebert.com/reviews/in-waves-netflix-movie-review-2026"
+          },
+          {
+            "name": "What's on Netflix",
+            "url": "https://www.whats-on-netflix.com/what-to-watch/in-waves-netflix-movie-review/"
+          }
+        ],
+        "tier": "mention",
+        "title": "In Waves",
+        "where": "Netflix ab 11.12."
+      },
+      {
+        "blurb": "Eine Kamerafrau in Kabul, von Männern mehrfach enttäuscht, verliebt sich in einen verheirateten Kollegen und fragt sich, ob er anders ist. Der Berlinale-Eröffnungsfilm 2026 zeigt Afghanistan kurz vor der Machtübernahme der Taliban mit leichtem Ton und ernstem Unterbau.",
+        "creator": "Shahrbanoo Sadat; mit Shahrbanoo Sadat, Mohammad Anwar Hashimi",
+        "genre": "Liebesdrama",
+        "id": "filme-no-good-men",
+        "release_date": "2026-12-10",
+        "scores": [
+          {
+            "label": "IMDb",
+            "value": "7,4 · 620 Stimmen"
+          },
+          {
+            "label": "Filmstarts",
+            "value": "3,5/5"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Filmstarts",
+            "url": "https://www.filmstarts.de/kritiken/318151.html"
+          },
+          {
+            "name": "kino.de",
+            "url": "https://www.kino.de/film/no-good-men--01M8NWQFZPPVGYN0P6YPR5XZ05"
+          }
+        ],
+        "tier": "mention",
+        "title": "No Good Men",
+        "where": "DE-Kino ab 10.12. (Weltkino); AT-Termin nicht bestätigt"
+      },
+      {
+        "blurb": "Eine junge Spielerin landet an einer elitären Tennisakademie auf einer Insel, wo Mobbing, Drill und ein blutiger Kult regieren. FM4 mag den eigenwilligen Genrefilm mit schwarzem Humor und Anleihen bei Argento und Jodorowsky, das IMDb-Publikum ist deutlich kühler.",
+        "creator": "Nikias Chryssos; mit Sandra Guldberg Kampp, Elina Löwensohn, Helena Zengel",
+        "genre": "Horror-Satire",
+        "id": "filme-bloody-tennis",
+        "release_date": "2026-12-10",
+        "scores": [
+          {
+            "label": "IMDb",
+            "value": "4,7 · 688 Stimmen"
+          },
+          {
+            "label": "Filmstarts",
+            "value": "3,5/5"
+          }
+        ],
+        "sources": [
+          {
+            "name": "FM4",
+            "url": "https://fm4.orf.at/story/bloody-tennis-100/bloody-tennis-ein-sinistrer-horrortrip-auf-dem-court"
+          },
+          {
+            "name": "Filmstarts",
+            "url": "https://www.filmstarts.de/kritiken/1000034183.html"
+          }
+        ],
+        "tier": "mention",
+        "title": "Bloody Tennis",
+        "where": "DE-Kino ab 10.12.; in AT über Filmladen im Kino (laut FM4), US bei Shudder"
+      }
+    ],
+    "musik": [
+      {
+        "blurb": "Das Gegenstück zum gefeierten WOR$T GIRL IN AMERICA: neun neue Songs, die Motive des Vorgängers aufgreifen, aber leiser und verletzlicher ausfallen. Glitzernde Electroclash-Synths treffen auf Texte über Untreue, häusliche Tagträume und den abwesenden Vater. Wer das Frühjahrsalbum mochte, bekommt hier die nachdenkliche Kehrseite.",
+        "creator": "Slayyyter",
+        "genre": "Pop, Electroclash",
+        "id": "musik-slayyyter-wort-man-in-america",
+        "release_date": "2026-12-04",
+        "scores": [
+          {
+            "label": "The Skinny",
+            "value": "5/5"
+          }
+        ],
+        "search_title": "Slayyyter worst man in america",
+        "sources": [
+          {
+            "name": "The Skinny",
+            "url": "https://www.theskinny.co.uk/music/reviews/albums/slayyyter-worst-man-in-america"
+          },
+          {
+            "name": "NME",
+            "url": "https://www.nme.com/reviews/album/slayyyter-worst-man-in-america-review-3977350"
+          }
+        ],
+        "tier": "top",
+        "title": "wor$t man in america",
+        "where": "RECORDS / Columbia"
+      },
+      {
+        "blurb": "Die Fortsetzung von Mt. Marci (2020), komplett von Roc Marciano selbst produziert: staubige Samples, Blues-Gitarre, Spukklavier und Flöten, darüber sein betont kühler Vortrag. Q-Tip, Action Bronson und Errol Holden schauen vorbei. Stereogum kürte es zum Album der Woche.",
+        "creator": "Roc Marciano",
+        "genre": "Hip-Hop, Underground-Rap",
+        "id": "musik-roc-marciano-mount-marci-ii",
+        "release_date": "2026-12-05",
+        "scores": [],
+        "sources": [
+          {
+            "name": "Stereogum (Album of the Week)",
+            "url": "https://stereogum.com/2530073/album-of-the-week-roc-marciano-mount-marci-ii/reviews/album-of-the-week/"
+          },
+          {
+            "name": "Hot 100.9",
+            "url": "https://hot1009.com/4495509/roc-marciano-mount-marci-ii-review/"
+          }
+        ],
+        "tier": "top",
+        "title": "Mount Marci II",
+        "where": "Pimpire Records / Marci Enterprises"
+      },
+      {
+        "blurb": "Acht Songs aus abgebrochenen Sessions von 1998, aufgenommen vor Mark Sandmans Tod und fast drei Jahrzehnte lang vergessen. Produzent Paul Q. Kolderie hat die Bänder neu gemischt, Saxofonist Dana Colley ergänzte bei drei Stücken frische Parts. Ein spätes, rauchiges Wiedersehen mit Sandmans Zweisaiten-Bass.",
+        "creator": "Morphine",
+        "genre": "Alternative Rock, Low Rock",
+        "id": "musik-morphine-cocoon",
+        "release_date": "2026-12-04",
+        "scores": [],
+        "sources": [
+          {
+            "name": "The Line of Best Fit",
+            "url": "https://www.thelineofbestfit.com/news/morphine-announce-posthumous-album-cocoon-comprising-abandoned-1998-sessions"
+          },
+          {
+            "name": "Tape Op",
+            "url": "https://tapeop.com/blog/2026/12/05/the-lost-morphine-album-cocoon"
+          }
+        ],
+        "tier": "top",
+        "title": "Cocoon",
+        "where": "Partisan Records"
+      },
+      {
+        "blurb": "Oklous erste Filmmusik, gemeinsam mit ROB, für den Animationsfilm In Waves nach AJ Dungos Graphic Novel über Surfen, Liebe und Krankheit. 22 Stücke zwischen Synthie-Schleiern, bearbeiteten Stimmen und anschwellendem Orchester. Der Film startet am selben Tag auf Netflix.",
+        "creator": "Oklou & ROB",
+        "genre": "Filmmusik, Synth-Pop, Orchesterpop",
+        "id": "musik-oklou-rob-in-waves",
+        "release_date": "2026-12-11",
+        "scores": [],
+        "search_title": "Oklou ROB In Waves soundtrack",
+        "sources": [
+          {
+            "name": "Stereogum",
+            "url": "https://stereogum.com/2517570/oklou-in-waves-movie-soundtrack-score-the-swirl-ahead-rob/music"
+          }
+        ],
+        "tier": "mention",
+        "title": "In Waves (Original Score and Soundtrack)",
+        "where": "True Panther / Because Music"
+      },
+      {
+        "blurb": "Debüt eines Duos aus Sänger Oscar Louis und Produzent Chris Vincent, das große Indie-Rock-Gesten im Stil von Broken Social Scene mit Blog-Ära-Rap und R&B verschränkt. Mal glänzend poliert, mal verrauscht und lo-fi, dabei erstaunlich unangestrengt. Stereogum führt die Band als Band to Watch.",
+        "creator": "nowhere else to be",
+        "genre": "Indie-Rock, Hip-Hop, R&B",
+        "id": "musik-nowhere-else-to-be",
+        "release_date": "2026-12-04",
+        "scores": [],
+        "sources": [
+          {
+            "name": "Stereogum (Band to Watch)",
+            "url": "https://stereogum.com/2523683/band-to-watch-nowhere-else-to-be/interviews/band-to-watch"
+          },
+          {
+            "name": "Our Culture",
+            "url": "https://ourculturemag.com/4-albums-out-today-to-listen-to-slayyyter-king-gizzard-the-lizard-wizard-nowhere-else-to-be-and-more/"
+          }
+        ],
+        "tier": "mention",
+        "title": "nowhere else to be",
+        "where": "Rose Garden / Black 17"
+      },
+      {
+        "blurb": "Noah Lennox mit seiner fünfköpfigen Tourband, im Herbst 2025 live im New Yorker Power-Station-Studio eingespielt. 17 Stücke, vor allem aus Sinister Grift, dazu Klassiker wie Take Pills aus Person Pitch. Klingt wärmer und bandhafter als die Studioversionen.",
+        "creator": "Panda Bear",
+        "genre": "Live, Psychedelic Pop",
+        "id": "musik-panda-bear-pb-band-live-25",
+        "release_date": "2026-12-11",
+        "scores": [],
+        "sources": [
+          {
+            "name": "The Line of Best Fit",
+            "url": "https://www.thelineofbestfit.com/news/panda-bear-reveals-plans-for-live-album-pb-band-live-25-at-power-station"
+          },
+          {
+            "name": "Pitchfork",
+            "url": "https://pitchfork.com/reviews/albums/panda-bear-pb-band-live-25-at-power-station/"
+          }
+        ],
+        "tier": "mention",
+        "title": "pb band live 25 at power station",
+        "where": "Domino Documents"
+      },
+      {
+        "blurb": "Das französische Duo hat die Spielmusik zu GTA VI geschrieben: 30 Stücke, die im Spiel adaptiv auf das Geschehen reagieren. Mit dabei Gesaffelstein auf Pusher sowie Tame Impala, SZA und King Gizzard auf Flower in a Hurricane. Spannend auch ohne Controller in der Hand.",
+        "creator": "Justice",
+        "genre": "Elektronik, Game-Soundtrack",
+        "id": "musik-justice-gta-vi-original-score",
+        "release_date": "2026-12-11",
+        "scores": [],
+        "search_title": "Justice GTA VI Original Score",
+        "sources": [
+          {
+            "name": "GamerFuzion",
+            "url": "https://www.gamerfuzion.com/gta-6-original-score-justice-album-december-11-pusher-gesaffelstein/"
+          },
+          {
+            "name": "Rolling Stone Philippines",
+            "url": "https://rollingstonephilippines.com/music/pop/best-new-album-releases-december-2026-calendar/"
+          }
+        ],
+        "tier": "mention",
+        "title": "Grand Theft Auto VI: Original Score",
+        "where": "Rockstar Games / Ed Banger / Because Music"
+      }
+    ],
+    "ps5": [
+      {
+        "blurb": "Die Guitar-Hero-Erfinder melden sich mit einem eigenen Plastikgitarren-Spiel zurück, das zum Start über 90 Songs quer durch die Genres mitbringt. Herzstück ist ein Tour-Modus mit Roguelike-Aufbau, in dem man Effektpedale und Talismane sammelt; alte Rock-Band- und Guitar-Hero-Instrumente lassen sich meist problemlos anschließen. Kleinere Songbibliothek als die großen Vorbilder und vereinzelte Abstürze trüben das Comeback nur wenig.",
+        "creator": "RedOctane",
+        "genre": "Rhythmus- und Musikspiel",
+        "id": "ps5-stage-tour",
+        "links": {
+          "metacritic": "https://www.metacritic.com/game/stage-tour/"
+        },
+        "release_date": "2026-12-10",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "83"
+          },
+          {
+            "label": "Game Informer",
+            "value": "8/10"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/stage-tour/"
+          },
+          {
+            "name": "Game Informer",
+            "url": "https://gameinformer.com/review/stage-tour/a-worthwhile-comeback-show"
+          }
+        ],
+        "tier": "top",
+        "title": "Stage Tour",
+        "where": "RedOctane (PS Store, auch im Bundle mit Kramer-Funkgitarre)"
+      },
+      {
+        "blurb": "Der Gentleman mit Zylinder feiert sein PS5-Debüt und löst in einer dampfbetriebenen Wildwest-Stadt den bisher größten Rätselkatalog der Reihe: Logik, Schiebeblöcke, Streichholz-Knobeleien. Schnellreise und ein Hinweis-Radar sparen lästige Sucherei, gelöste Rätsel bauen nebenbei die Stadt aus. Manche Rätsel in der Mitte wirken wie Füllmaterial und der Preis ist sportlich, der Charme sitzt aber.",
+        "creator": "Level-5",
+        "genre": "Rätsel-Adventure",
+        "id": "ps5-professor-layton-new-world-of-steam",
+        "links": {
+          "metacritic": "https://www.metacritic.com/game/professor-layton-and-the-new-world-of-steam/"
+        },
+        "release_date": "2026-12-10",
+        "scores": [
+          {
+            "label": "Famitsu",
+            "value": "32/40"
+          },
+          {
+            "label": "Stadion Gaming",
+            "value": "8/10"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/12/first-professor-layton-and-the-new-world-of-steam-review-is-now-live"
+          },
+          {
+            "name": "Stadion Gaming",
+            "url": "https://www.stadiongaming.eu/en/news/professor-layton-and-the-new-world-of-steam-review-back-in-top-form"
+          }
+        ],
+        "tier": "top",
+        "title": "Professor Layton and the New World of Steam",
+        "where": "Level-5 (PS Store, ca. 54 GBP / 65 USD)"
+      },
+      {
+        "blurb": "Hornets Abenteuer bekommt eine maritim angehauchte Erweiterung mit neuen Gebieten, Bossen und Werkzeugen, angeblich samt Angeln. Für alle Besitzer:innen von Silksong kostenlos, Kritiken stehen zum Wochenende noch aus. Wer das Hauptspiel liegen gelassen hat, hat jetzt einen guten Anlass für die Rückkehr.",
+        "creator": "Team Cherry",
+        "genre": "Metroidvania-Erweiterung",
+        "id": "ps5-hollow-knight-silksong-sea-of-sorrow",
+        "links": {
+          "metacritic": "https://www.metacritic.com/game/hollow-knight-silksong-sea-of-sorrow/"
+        },
+        "release_date": "2026-12-11",
+        "scores": [],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/hollow-knight-silksong-sea-of-sorrow/"
+          },
+          {
+            "name": "TechJuice",
+            "url": "https://www.techjuice.pk/ps5-december-2026-release-lineup-has-10-confirmed-titles/"
+          }
+        ],
+        "tier": "top",
+        "title": "Hollow Knight: Silksong - Sea of Sorrow",
+        "where": "Team Cherry (Gratis-Erweiterung für Silksong, PS Store)"
+      },
+      {
+        "blurb": "Ein endzeitlicher Wilder Westen, gestaltet vom Half-Life-2- und Dishonored-Designer Viktor Antonov, trifft auf knallhartes Soulslike-Schießen. Das Trefferzonen-System belohnt präzises Zielen auf Schwachstellen, allein ist das Ganze aber zäh; im Koop macht es deutlich mehr Spaß. Bugs und Balance-Probleme spalten die Kritik.",
+        "creator": "Eschatology Entertainment (Art Direction: Viktor Antonov)",
+        "genre": "Soulslike-Shooter, Koop",
+        "id": "ps5-guns-of-eschaton",
+        "release_date": "2026-12-08",
+        "scores": [
+          {
+            "label": "Metascore (PS5)",
+            "value": "71"
+          },
+          {
+            "label": "OpenCritic",
+            "value": "72"
+          }
+        ],
+        "sources": [
+          {
+            "name": "dlcompare Review-Übersicht",
+            "url": "https://www.dlcompare.com/gaming-news/guns-of-eschaton-review-roundup-critics-split-on-the-soulslike-fps-94772"
+          },
+          {
+            "name": "PC Gamer",
+            "url": "https://www.pcgamer.com/games/fps/guns-of-eschaton-review/"
+          }
+        ],
+        "tier": "mention",
+        "title": "Guns of Eschaton",
+        "where": "4Divinity (PS Store)"
+      },
+      {
+        "blurb": "Erzählt die komplette Anime-Handlung bis zum Finale, diesmal mit eigenem Avatar und Beziehungspflege à la Fire Emblem. Das Kampfsystem mit Zielmodus für Titanen-Körperteile und Bruchanzeige ist deutlich ausgebaut. Das Tempo stockt im letzten Akt, und es gibt nur japanische Sprachausgabe.",
+        "creator": "Koei Tecmo / Omega Force",
+        "genre": "Action, Anime-Umsetzung",
+        "id": "ps5-attack-on-titan-3",
+        "release_date": "2026-12-10",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "73"
+          },
+          {
+            "label": "RPG Site",
+            "value": "9/10"
+          }
+        ],
+        "sources": [
+          {
+            "name": "RPG Site",
+            "url": "https://www.rpgsite.net/review/21869-attack-on-titan-3-review"
+          },
+          {
+            "name": "Metacritic (PS5-Neuerscheinungen)",
+            "url": "https://www.metacritic.com/browse/game/ps5/all/all-time/new/?platform=ps5"
+          }
+        ],
+        "tier": "mention",
+        "title": "Attack on Titan 3",
+        "where": "Koei Tecmo (PS Store)"
+      },
+      {
+        "blurb": "Nach rund zwei Jahren Early Access ist der Diablo-Rivale fertig und kostet ab sofort nichts mehr. Die Vollversion bringt die letzten beiden Story-Akte und mit dem Duelist die erste Schwertklasse. Bezahlt wird nur für Kosmetik und zusätzliche Truhenfächer.",
+        "creator": "Grinding Gear Games",
+        "genre": "Action-Rollenspiel (Hack and Slay)",
+        "id": "ps5-path-of-exile-2-1-0",
+        "release_date": "2026-12-11",
+        "scores": [],
+        "sources": [
+          {
+            "name": "RPG Site",
+            "url": "https://www.rpgsite.net/news/21188-path-of-exile-2-reaches-its-10-full-release-on-december-11"
+          },
+          {
+            "name": "Massively OP",
+            "url": "https://massivelyop.com/2026/12/09/path-of-exile-2-posts-1-0-patch-notes-for-new-league-items-and-classes-ahead-of-its-december-11-launch/"
+          }
+        ],
+        "tier": "mention",
+        "title": "Path of Exile 2 (Version 1.0)",
+        "where": "Grinding Gear Games (Free-to-play, PS Store)"
+      }
+    ],
+    "serien": [
+      {
+        "blurb": "Nach dem Tod der Podcasterin Cinda Canning reist das Trio nach London und stolpert dort zusätzlich in einen berüchtigten britischen Altfall. Die Kritik findet den Fall selbst etwas dünn, lobt aber die Pointen des Trios und das dicht besetzte britische Ensemble. Für Fans ein vergnügliches Wiedersehen mit frischer Kulisse.",
+        "creator": "Steve Martin, John Hoffman; mit Steve Martin, Martin Short, Selena Gomez, Gaststars u.a. Jim Broadbent, Peter Capaldi, Olivia Colman, Martin Freeman, David Tennant",
+        "genre": "Krimikomödie",
+        "id": "serien-only-murders-in-the-building-s6",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt11691774/"
+        },
+        "release_date": "2026-12-08",
+        "scores": [
+          {
+            "label": "IMDb",
+            "value": "8,0 · 210k Stimmen"
+          },
+          {
+            "label": "Rotten Tomatoes (S6)",
+            "value": "80 %"
+          }
+        ],
+        "sources": [
+          {
+            "name": "RogerEbert.com",
+            "url": "https://www.rogerebert.com/features/only-murders-in-the-building-loses-some-of-its-charm-by-leaving-home-for-season-6"
+          },
+          {
+            "name": "Cinefilos (RT-Wert)",
+            "url": "https://cinefilos.it/serie-tv/news/only-murders-in-the-building-6-record-negativo-734305"
+          },
+          {
+            "name": "JustWatch",
+            "url": "https://www.justwatch.com/us/tv-show/only-murders-in-the-building"
+          }
+        ],
+        "tier": "top",
+        "title": "Only Murders in the Building - Staffel 6",
+        "where": "Hulu (USA), Disney+ (international, auch AT/DE); je zwei Folgen am 8. und 15. Dez., danach wöchentlich"
+      },
+      {
+        "blurb": "Große koreanische Netflix-Serie über junge Leute aus dem Nichts, die zwischen den 1960ern und frühen 1980ern im rauen Musik- und Showgeschäft Seouls nach oben wollen. Autorin Noh Hee-kyung ist für feinfühlige Ensembledramen bekannt, mit Song Hye-kyo und Gong Yoo stehen zwei der größten Stars des Landes vor der Kamera. Mit 22 Folgen ein Langstreckenprojekt für die Feiertage.",
+        "creator": "Buch: Noh Hee-kyung (Our Blues, Dear My Friends), Regie: Lee Yoon-jung; mit Song Hye-kyo, Gong Yoo",
+        "genre": "K-Drama, Zeitbild",
+        "id": "serien-tantara",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt35685457/"
+        },
+        "release_date": "2026-12-11",
+        "scores": [],
+        "sources": [
+          {
+            "name": "The Korea Times",
+            "url": "https://koreatimes.co.kr/entertainment/20261208/can-netflixs-tantara-keep-viewers-hooked-for-22-episodes"
+          },
+          {
+            "name": "What's on Netflix",
+            "url": "https://www.whats-on-netflix.com/coming-soon/whats-coming-to-netflix-this-week-december-7-to-13-2026/"
+          }
+        ],
+        "tier": "top",
+        "title": "Tantara",
+        "where": "Netflix (weltweit); Teil 1 (Folgen 1-8) am 11. Dez., Teil 2 am 18. Dez., Teil 3 am 25. Dez."
+      },
+      {
+        "blurb": "Ein reiches Paar beauftragt Strike und Robin, den Sohn aus den Fängen einer Sekte in Norfolk zu holen. Robin schleust sich undercover ein und rückt damit stark ins Zentrum, was manche Kritik als stärkste Staffel bisher feiert. Andere Stimmen finden die Sektenbilder etwas überzeichnet und Tom Burke unterbeschäftigt.",
+        "creator": "Nach Robert Galbraith (J. K. Rowling); mit Tom Burke, Holliday Grainger",
+        "genre": "Krimiserie",
+        "id": "serien-strike-the-running-grave",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt4276618/"
+        },
+        "release_date": "2026-12-06",
+        "scores": [
+          {
+            "label": "IMDb",
+            "value": "7,9 · 34k Stimmen"
+          }
+        ],
+        "search_title": "Strike The Running Grave",
+        "sources": [
+          {
+            "name": "Hello! Magazine (Kritik)",
+            "url": "https://www.hellomagazine.com/film/939588/strike-the-running-grave-the-best-season-so-far-as-robin-takes-centre-stage/"
+          },
+          {
+            "name": "Serienjunkies",
+            "url": "https://www.serienjunkies.de/news/serien/internationale-serienstarts-im-dezember-2026-only-murders-in-the-building-maxton-hall-the-devil-hour-94617408.html"
+          },
+          {
+            "name": "JustWatch",
+            "url": "https://www.justwatch.com/us/tv-show/c-b-strike/season-7"
+          }
+        ],
+        "tier": "top",
+        "title": "Strike: The Running Grave (Staffel 7)",
+        "where": "BBC One/iPlayer (ab 6. Dez., fünf Teile bis 15. Dez.); HBO als \"C.B. Strike\" Staffel 5 (USA, ab 7. Dez.)"
+      },
+      {
+        "blurb": "Australische Verfilmung des Podcasts über den Hochstapler Hamish McLaren, der sich bei wohlhabenden Investoren einschmeichelt. Dominic Cooper trägt die Serie als charmanter Betrüger, die späteren Folgen rücken die Geschädigten und ihren Weg zur Gerechtigkeit nach vorn.",
+        "creator": "Adam Zwar (Buch), Jeffrey Walker (Regie); mit Dominic Cooper, Claire van der Boom",
+        "genre": "True-Crime-Drama, Miniserie",
+        "id": "serien-who-the-hell-is-hamish",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt44082819/"
+        },
+        "release_date": "2026-12-10",
+        "scores": [
+          {
+            "label": "The AU Review",
+            "value": "3,5/5"
+          }
+        ],
+        "sources": [
+          {
+            "name": "The AU Review",
+            "url": "https://www.theaureview.com/watch/series-review-who-the-hell-is-hamish/"
+          }
+        ],
+        "tier": "mention",
+        "title": "Who the Hell Is Hamish?",
+        "where": "Paramount+ (alle sechs Folgen)"
+      },
+      {
+        "blurb": "Fiktionalisierte Aufarbeitung des ungeklärten Mordes an der sechsjährigen JonBenét Ramsey 1996, mit Melissa McCarthy in ungewohnt ernster Rolle als Patsy Ramsey. Die Serie konzentriert sich auf Ermittlung, Verdächtigungen und Medienrummel, eine Lösung liefert sie nicht. Die Kritiken fallen bislang gemischt aus.",
+        "creator": "Buch: Harrison Query, Tommy Wallach; mit Melissa McCarthy, Clive Owen",
+        "genre": "True-Crime-Drama, Miniserie",
+        "id": "serien-the-murder-of-jonbenet-ramsey",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt31614143/"
+        },
+        "release_date": "2026-12-10",
+        "scores": [
+          {
+            "label": "Rotten Tomatoes",
+            "value": "57 %"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/tv/the_murder_of_jonbenet_ramsey"
+          },
+          {
+            "name": "The National",
+            "url": "https://www.thenationalnews.com/magazine/2026/12/08/the-murder-of-jonbenet-ramsey-netflix/"
+          }
+        ],
+        "tier": "mention",
+        "title": "The Murder of JonBenét Ramsey",
+        "where": "Netflix (alle acht Folgen)"
+      },
+      {
+        "blurb": "Dezember 1989, Polen im Umbruch: Im Gefängnis Mroki revoltieren die Häftlinge, weil versprochene Reformen ausbleiben. Zwei frühere Zellengenossen stehen plötzlich auf verschiedenen Seiten der Mauer. Die vielschichtige Erzählweise wird als Stärke der Serie hervorgehoben.",
+        "creator": "Łukasz Bluszcz, Marcin Kubawski; mit Borys Szyc, Filip Pławiak",
+        "genre": "Gefängnisdrama, Polen",
+        "id": "serien-the-riot",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt38681839/"
+        },
+        "release_date": "2026-12-09",
+        "scores": [
+          {
+            "label": "IMDb",
+            "value": "7,4 · 115 Stimmen"
+          }
+        ],
+        "search_title": "The Riot Bunt",
+        "sources": [
+          {
+            "name": "Micropsia Cine",
+            "url": "https://www.micropsiacine.com/2026/12/the-riot-netflix-review-prison-violence-and-political-upheaval-in-post-communist-poland/"
+          },
+          {
+            "name": "JustWatch",
+            "url": "https://www.justwatch.com/us/tv-show/the-riot"
+          }
+        ],
+        "tier": "mention",
+        "title": "Der Aufruhr (Bunt)",
+        "where": "Netflix"
+      },
+      {
+        "blurb": "Alison und Dan verlieben sich 1989 in Sheffield über die Musik und finden Jahrzehnte später, längst mit anderen Familien, wieder zueinander. Vier Folgen über erste Liebe, verpasste Chancen und Lieder, die alles zurückholen, getragen von einem starken Soundtrack.",
+        "creator": "Lucy Spain (Buch), Lucy Gaffy (Regie), nach Jane Sanderson; mit Teresa Palmer, Jim Sturgess, Florence Hunt",
+        "genre": "Romantisches Drama, Miniserie",
+        "id": "serien-mix-tape",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt30505625/"
+        },
+        "release_date": "2026-12-10",
+        "scores": [
+          {
+            "label": "IMDb",
+            "value": "7,6 · 3,1k Stimmen"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "56 %"
+          }
+        ],
+        "sources": [
+          {
+            "name": "ScreenHub",
+            "url": "https://www.screenhub.com.au/news/reviews/mix-tape-review-this-binge-series-is-resonant-and-real-2669610/"
+          },
+          {
+            "name": "JustWatch",
+            "url": "https://www.justwatch.com/us/tv-show/mix-tape"
+          }
+        ],
+        "tier": "mention",
+        "title": "Mix Tape",
+        "where": "AMC+ (USA-Start; in Australien bereits 2025 bei Binge)"
+      }
+    ]
+  },
+  "kind": "week",
+  "label": "KW 50 · 5. bis 11. Dez. 2026",
+  "published": "2026-12-11"
+}

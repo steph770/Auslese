@@ -1,0 +1,1076 @@
+{
+  "items": {
+    "brettspiele": [
+      {
+        "blurb": "Zwölf Runden lang spielt man pro Zug zwei Karten aus, baut damit Gebäude oder löst Effekte aus, und jede Kartenfarbe steht für einen Entwicklungspfad von Produktion über Handel und Straßen bis Militär und Religion. Rundenziele, Endwertungen und Zufallsereignisse sorgen dafür, dass keine Partie gleich verläuft. Bei Opinionated Gamers zählt es Mark Jackson in seinem Essen-Rückblick zu seinen Favoriten, Meeple Mountain empfiehlt es klar.",
+        "creator": "Matthieu Podevin",
+        "genre": "Zivilisationsspiel mit Karten, bis 4 Personen (zu viert getestet), ca. 2-3 Std.",
+        "id": "brettspiele-near-echoes-of-civilizations",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/471157"
+        },
+        "release_date": "2026-10",
+        "scores": [
+          {
+            "label": "BGG",
+            "value": "7,7"
+          },
+          {
+            "label": "BGG-Gewicht",
+            "value": "3,3/5"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Opinionated Gamers - Mark's Bundle of 2026 Essen Game Thoughts",
+            "url": "https://opinionatedgamers.com/2026/11/18/marks-bundle-of-2026-essen-game-thoughts/"
+          },
+          {
+            "name": "Meeple Mountain Review",
+            "url": "https://www.meeplemountain.com/reviews/near-echoes-of-civilizations/"
+          }
+        ],
+        "tier": "top",
+        "title": "Near: Echoes of Civilizations",
+        "where": "La Boîte de Jeu (englische Ausgabe angekündigt)"
+      },
+      {
+        "blurb": "Hilt ist die entschlackte Neufassung des Klassikers Condottiere: Statt Landkarte gibt es Farbmarker, die Karten sind klarer gestaltet und die Schlachten um Städte laufen deutlich flotter. Das Schachern um Allianzen und das Pokern um den richtigen Moment zum Aussteigen bleiben erhalten. Space-Biff feiert es als die Version, die das Spiel schon lange verdient hat, und auf BGG steht es aktuell ganz oben in der Hotness-Liste.",
+        "creator": "Dominique Ehrhard",
+        "genre": "Kartenspiel mit Bluff und Verhandlung, 3-6 Personen, ca. 30-45 Min.",
+        "id": "brettspiele-hilt",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/484019"
+        },
+        "release_date": "2026-11",
+        "scores": [
+          {
+            "label": "BGG",
+            "value": "7,6"
+          },
+          {
+            "label": "BGG-Gewicht",
+            "value": "2,0/5"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Space-Biff - Press the Blade to the Hilt",
+            "url": "https://spacebiff.com/2026/11/17/hilt/"
+          },
+          {
+            "name": "Board Game Oracle",
+            "url": "https://www.boardgameoracle.com/boardgame/price/1qxA7bTI2m/hilt"
+          }
+        ],
+        "tier": "top",
+        "title": "Hilt",
+        "where": "CMYK (Magenta-Reihe)"
+      },
+      {
+        "blurb": "In Treeline ringen die Spielenden mit cleveren Mehrheitsmechaniken um Waldgebiete, wobei Euro-typische Planung auf direkte Konfrontation trifft. Mark Jackson hat es viermal gespielt und lobt besonders die Teamvariante mit zwei Zweierteams. Erschienen beim Verlag von Endeavor: Deep Sea.",
+        "creator": "Christopher Ryan Chan",
+        "genre": "Gebietskontrolle mit Euro-Einschlag, zu viert auch als 2 gegen 2 spielbar",
+        "id": "brettspiele-treeline",
+        "release_date": "2026-10",
+        "scores": [
+          {
+            "label": "BGG",
+            "value": "7,4"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Opinionated Gamers - Mark's Bundle of 2026 Essen Game Thoughts",
+            "url": "https://opinionatedgamers.com/2026/11/18/marks-bundle-of-2026-essen-game-thoughts/"
+          },
+          {
+            "name": "Meeple Mountain",
+            "url": "https://www.meeplemountain.com/boardgame/treeline/"
+          }
+        ],
+        "tier": "top",
+        "title": "Treeline",
+        "where": "Burnt Island Games"
+      },
+      {
+        "blurb": "Der neue Titel des Tiletum- und Tzolk'in-Autors Daniele Tascini war einer der großen Board&Dice-Titel der Messe und ist nun im Handel bzw. in der Vorbestellung. Mit einem BGG-Gewicht von 3,3 liegt es klar im Expertenbereich. Ausführliche englische Rezensionen stehen noch aus, die frühen BGG-Werte sind solide.",
+        "creator": "Daniele Tascini, Federico Pierlorenzi",
+        "genre": "Expertenspiel, Wirtschaft/Aufbau, 1-4 Personen, 90-120 Min.",
+        "id": "brettspiele-thessaloniki",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/463637"
+        },
+        "release_date": "2026-10",
+        "scores": [
+          {
+            "label": "BGG",
+            "value": "7,3"
+          },
+          {
+            "label": "BGG-Gewicht",
+            "value": "3,3/5"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Meeple Mountain - 21 Most Anticipated Games of Essen Spiel 2026",
+            "url": "https://www.meeplemountain.com/articles/most-anticipated-games-of-essen-spiel/"
+          },
+          {
+            "name": "Board Game Oracle",
+            "url": "https://www.boardgameoracle.com/boardgame/price/r9Q_W8HOfU/thessaloniki"
+          }
+        ],
+        "tier": "mention",
+        "title": "Thessaloniki",
+        "where": "Board&Dice (dt. Vertrieb noch offen; in UK über Asmodee)"
+      },
+      {
+        "blurb": "Sechs Runden lang gibt man Karten weiter, baut sein Spukhotel an die Eingangshalle an und jagt Gästebewertungen und geheimnisvolle Besucher. Wechselnde Wertungsziele machen jede Partie anders. Bei Opinionated Gamers vergeben gleich drei Rezensenten die Höchstwertung, zu zweit fällt es laut Review etwas ab.",
+        "creator": "Louis Blaise, Justine Vanhuffel",
+        "genre": "Karten-Drafting und Legespiel, 2-4 Personen, ca. 30 Min.",
+        "id": "brettspiele-manoir-bizarre",
+        "release_date": "2026-09",
+        "scores": [],
+        "sources": [
+          {
+            "name": "Opinionated Gamers - Review",
+            "url": "https://opinionatedgamers.com/2026/11/25/dale-yu-review-of-manoir-bizarre/"
+          }
+        ],
+        "tier": "mention",
+        "title": "Manoir Bizarre (Bizarre Manor)",
+        "where": "Bombyx (derzeit französisch, englische Fassung angekündigt; auf BoardGameArena spielbar)"
+      },
+      {
+        "blurb": "Ein Roll-and-Write mit mehr Tiefe als üblich: Die Spielenden kämpfen um Mittelerde und kreuzen dabei Fortschritte auf ihren Bögen an, wobei viel gleichzeitig und verdeckt passiert. Seit Anfang November ist es im Handel. Dale Yu mag es, am liebsten zu dritt; Meeple Mountain hat gerade nachgelegt.",
+        "creator": "Geoff Engelstein, Stephen Buonocore",
+        "genre": "Würfelspiel mit Ankreuzbögen und Konfliktthema, 2-4 Personen, 60-90 Min.",
+        "id": "brettspiele-lotr-circle-of-conflict",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/462620"
+        },
+        "release_date": "2026-11",
+        "scores": [
+          {
+            "label": "BGG",
+            "value": "7,3"
+          },
+          {
+            "label": "BGG-Gewicht",
+            "value": "2,7/5"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Opinionated Gamers - Review",
+            "url": "https://opinionatedgamers.com/2026/10/10/dale-yu-review-of-lord-of-the-rings-circle-of-conflict/"
+          },
+          {
+            "name": "Meeple Mountain",
+            "url": "https://meeplemountain.com/"
+          }
+        ],
+        "tier": "mention",
+        "title": "The Lord of the Rings: Circle of Conflict",
+        "where": "Office Dog / Asmodee"
+      },
+      {
+        "blurb": "Ein Worker-Placement-Spiel, in dem man Ingenieure über Treibstoff in höhere Stufen befördert, wodurch sich ihre Aktionsmöglichkeiten verschieben. Shut Up & Sit Down hat dazu gerade eine Videorezension veröffentlicht, die Meinungen gehen auseinander: Meeple Mountain fand es eher zahm. Ein Nachzügler für alle, die mittelschwere Euros sammeln.",
+        "creator": "Jorge J. Barroso",
+        "genre": "Worker Placement, Postapokalypse, 1-4 Personen, 60-120 Min.",
+        "id": "brettspiele-phoenix-new-horizon",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/419704"
+        },
+        "release_date": "2024",
+        "scores": [
+          {
+            "label": "BGG",
+            "value": "7,7"
+          },
+          {
+            "label": "BGG-Gewicht",
+            "value": "3,2/5"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Shut Up & Sit Down",
+            "url": "https://www.shutupandsitdown.com/"
+          },
+          {
+            "name": "Board Game Oracle",
+            "url": "https://www.boardgameoracle.com/boardgame/price/xCxY37pT0s/phoenix-new-horizon"
+          }
+        ],
+        "tier": "mention",
+        "title": "Phoenix: New Horizon",
+        "where": "Devir / Frosted Games / Perro Loko Games"
+      }
+    ],
+    "filme": [
+      {
+        "blurb": "Nach dem Sturz der jungen Jessie von einem Berliner Hochhaus versuchen Mutter Ella und Schwester Mellie, irgendwie weiterzuleben, während Jessies Freund Lux immer wieder auftaucht. Ein Urlaub auf Teneriffa kippt die stille Trauergeschichte ins Unheimliche. Die Wienerin Wollner gewann damit in Cannes den Un-Certain-Regard-Preis, FM4 lobt Musik und Ensemble.",
+        "creator": "Sandra Wollner; mit Birgit Minichmayr, Lotte Shirin Keiling, Tristán López",
+        "genre": "Drama, Trauerstudie",
+        "id": "filme-everytime",
+        "release_date": "2026-11-27",
+        "scores": [
+          {
+            "label": "IMDb",
+            "value": "7,2 · 915 Stimmen"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "97 %"
+          }
+        ],
+        "sources": [
+          {
+            "name": "FM4",
+            "url": "https://fm4.orf.at/story/film-everytime-100"
+          },
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/m/everytime"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Everytime_(film)"
+          }
+        ],
+        "tier": "top",
+        "title": "Everytime",
+        "where": "Kino Österreich ab 27. Nov. 2026 (Stadtkino Filmverleih); DE-Kinostart war bereits im August"
+      },
+      {
+        "blurb": "Die achtjährige Josephine wird Zeugin eines Verbrechens, und der Film erzählt fast durchgehend aus ihrer Perspektive, wie die Familie damit ringt. Kinderdarstellerin Mason Reeves trägt den harten Stoff, Tatum und Chan spielen die überforderten Eltern. In Sundance gewann der Film sowohl den Jury- als auch den Publikumspreis.",
+        "creator": "Beth de Araújo; mit Mason Reeves, Channing Tatum, Gemma Chan",
+        "genre": "Drama",
+        "id": "filme-josephine",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt32321285/"
+        },
+        "release_date": "2026-11-20",
+        "scores": [
+          {
+            "label": "IMDb",
+            "value": "8,0 · 1,1k Stimmen"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "97 %"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/m/josephine"
+          },
+          {
+            "name": "The Film Stage",
+            "url": "https://thefilmstage.com/15-films-to-see-in-november-2026/"
+          }
+        ],
+        "tier": "top",
+        "title": "Josephine",
+        "where": "US-Kinostart 20. Nov. 2026 (limitiert, Sumerian Pictures); AT/DE-Start noch nicht bekannt"
+      },
+      {
+        "blurb": "Der Regisseur von \"Drive My Car\" erzählt in Paris von der Freundschaft zweier Frauen und kreist dabei um Körper, Sprache und Arbeit im Kapitalismus. Mit über drei Stunden Laufzeit lässt er sich viel Zeit. Efira und Okamoto teilten sich in Cannes den Preis als beste Darstellerin.",
+        "creator": "Ryūsuke Hamaguchi; mit Virginie Efira, Tao Okamoto",
+        "genre": "Drama",
+        "id": "filme-all-of-a-sudden",
+        "release_date": "2026-11-25",
+        "scores": [
+          {
+            "label": "Rotten Tomatoes",
+            "value": "90 %"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/m/all_of_a_sudden_2026"
+          },
+          {
+            "name": "Screen Daily",
+            "url": "https://www.screendaily.com/reviews/all-of-a-sudden-review-virginie-efira-and-tao-okamoto-form-a-magnetic-connection-in-ryusuke-hamaguchis-rich-paris-drama/5216769.article"
+          }
+        ],
+        "tier": "top",
+        "title": "All of a Sudden (Soudain)",
+        "where": "US-Kinostart 25. Nov. 2026 (limitiert, NEON); AT/DE-Termin noch offen"
+      },
+      {
+        "blurb": "Zvyagintsev verlegt einen Chabrol-Stoff ins Russland des Ukraine-Kriegs und seziert eine privilegierte Familie, die wegschaut. Der Film gewann in Cannes den Grand Prix. Für Wien lohnt es sich, den Start Anfang Dezember vorzumerken.",
+        "creator": "Andrey Zvyagintsev; mit Dmitriy Mazurov, Iris Lebedeva, Boris Kudrin",
+        "genre": "Politdrama, Neo-Noir",
+        "id": "filme-minotaur",
+        "release_date": "2026-11-20",
+        "scores": [
+          {
+            "label": "IMDb",
+            "value": "7,6 · 2,9k Stimmen"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "95 %"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Polyfilm",
+            "url": "https://www.polyfilm.at/film/minotaur/"
+          },
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/m/minotaur_2026"
+          }
+        ],
+        "tier": "mention",
+        "title": "Minotaurus (Minotaur)",
+        "where": "US-Kinostart 20. Nov. 2026 (MUBI); Kino Österreich ab 4. Dez. 2026 (Polyfilm), DE seit 5. Nov."
+      },
+      {
+        "blurb": "Drei Zeitebenen von 1932 in Granada über ein Gefangenenlager im Spanischen Bürgerkrieg bis 2017 verbinden queere Lebensgeschichten. Filmstarts vergibt 4 von 5 Sternen, FM4 hat den Film ebenfalls besprochen. Wer das Kino verpasst, kann ihn ab Anfang Dezember streamen.",
+        "creator": "Javier Calvo, Javier Ambrossi (Los Javis); mit Guitarricadelafuente, Miguel Bernardeau, Penélope Cruz, Glenn Close",
+        "genre": "Historisches Drama, queer",
+        "id": "filme-la-bola-negra",
+        "release_date": "2026-11-19",
+        "scores": [
+          {
+            "label": "IMDb",
+            "value": "8,2 · 17k Stimmen"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "86 %"
+          },
+          {
+            "label": "Filmstarts",
+            "value": "4,0/5"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Filmstarts",
+            "url": "https://www.filmstarts.de/kritiken/1000024810.html"
+          },
+          {
+            "name": "FM4",
+            "url": "https://fm4.orf.at/beitrag/32924549"
+          }
+        ],
+        "tier": "mention",
+        "title": "La Bola Negra",
+        "where": "Kino DE ab 19. Nov. 2026; Netflix ab 2. Dez. 2026"
+      },
+      {
+        "blurb": "Brad Pitt kehrt als Stuntman Cliff Booth zurück, diesmal im Hollywood des Jahres 1977. Die Paarung Fincher und Tarantino spaltet die Kritik etwas, das Publikum reagiert deutlich wärmer. Wer IMAX mag, sollte die Kinowochen vor dem Netflix-Start nutzen.",
+        "creator": "David Fincher (Regie), Quentin Tarantino (Drehbuch); mit Brad Pitt, Elizabeth Debicki, Yahya Abdul-Mateen II",
+        "genre": "Krimi, Hollywood-Satire",
+        "id": "filme-cliff-booth",
+        "release_date": "2026-11-25",
+        "scores": [
+          {
+            "label": "IMDb",
+            "value": "7,9 · 969 Stimmen"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "79 %"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/m/the_further_mis-adventures_of_cliff_booth"
+          },
+          {
+            "name": "The Film Stage",
+            "url": "https://thefilmstage.com/the-further-mis-adventures-of-cliff-booth-review-david-fincher-and-quentin-tarantino-bring-the-best-out-of-each-other/"
+          }
+        ],
+        "tier": "mention",
+        "title": "The Further Mis-Adventures of Cliff Booth",
+        "where": "Kino ab 25. Nov. 2026 (IMAX, auch DE); Netflix ab 23. Dez. 2026"
+      },
+      {
+        "blurb": "Paul Thomas Anderson filmte das ausverkaufte Solokonzert des Geese-Sängers in der Carnegie Hall auf 35-mm-Material. Mit gut 70 Minuten ist das ein kompaktes, intimes Musikerlebnis. Alle bisherigen Kritiken fallen positiv aus.",
+        "creator": "Paul Thomas Anderson; mit Cameron Winter",
+        "genre": "Konzertfilm",
+        "id": "filme-cameron-winter-at-carnegie-hall",
+        "release_date": "2026-11-20",
+        "scores": [
+          {
+            "label": "Rotten Tomatoes",
+            "value": "100 %"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://rottentomatoes.com/m/cameron_winter_at_carnegie_hall"
+          },
+          {
+            "name": "The Film Stage",
+            "url": "https://thefilmstage.com/cameron-winter-at-carnegie-hall-review-paul-thomas-andersons-ode-to-musical-genius/"
+          }
+        ],
+        "tier": "mention",
+        "title": "Cameron Winter at Carnegie Hall",
+        "where": "US-Kinotour auf 35 mm ab 20. Nov. 2026 (Janus Films); AT/DE-Termin nicht bekannt"
+      }
+    ],
+    "musik": [
+      {
+        "blurb": "Das Solodebüt der Lankum-Sängerin versammelt traditionelle Lieder über das Leid von Frauen, darunter die Mordballade \"Down in the Willow Garden\" und \"Hares on the Mountain\". Langsame Tempi, lange Bordunklänge und rund zehn selbst gespielte Instrumente tragen eine Stimme, die hier überraschend sanft und tröstlich klingt. Peat selbst nennt als Ziel eine etwas dunklere Version von Enya.",
+        "creator": "Radie Peat",
+        "genre": "Folk, Drone-Folk",
+        "id": "musik-radie-peat-no-human-tongue-can-tell",
+        "links": {
+          "metacritic": "https://www.metacritic.com/music/no-human-tongue-can-tell/radie-peat/"
+        },
+        "release_date": "2026-11-13",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "90"
+          },
+          {
+            "label": "Line of Best Fit",
+            "value": "8/10"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/music/no-human-tongue-can-tell/radie-peat/"
+          },
+          {
+            "name": "The Line of Best Fit",
+            "url": "https://www.thelineofbestfit.com/albums/radie-peat-makes-a-home-in-other-womens-sorrow-on-no-human-tongue-can-tell"
+          }
+        ],
+        "tier": "top",
+        "title": "No Human Tongue Can Tell",
+        "where": "Streaming, Vinyl/CD"
+      },
+      {
+        "blurb": "Das New Yorker Duo hat 16 neue Tracks ohne Vorankündigung veröffentlicht, mit Beats unter anderem von Kenny Segal, Preservation und Animoss. Die Produktion ist schräg, atonal und fast chaotisch, darüber reibt sich Elucids angriffslustiger Vortrag an woods' kühl analysierender Art. Düster, aber mit trockenem Humor.",
+        "creator": "Armand Hammer (billy woods & Elucid)",
+        "genre": "Experimenteller Hip-Hop",
+        "id": "musik-armand-hammer-snakes-ladders",
+        "links": {
+          "allmusic": "https://www.allmusic.com/album/snakes-ladders-mw0002924506"
+        },
+        "release_date": "2026-11-11",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "88"
+          }
+        ],
+        "sources": [
+          {
+            "name": "NPR (via WAMC)",
+            "url": "https://www.wamc.org/2026-11-19/armand-hammer-has-what-it-takes-to-outlast-the-end-times"
+          },
+          {
+            "name": "Clash",
+            "url": "https://www.clashmusic.com/?p=465445"
+          },
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/browse/music/all/all/all-time/new/"
+          }
+        ],
+        "tier": "top",
+        "title": "Snakes & Ladders",
+        "where": "Überraschungsveröffentlichung, Streaming"
+      },
+      {
+        "blurb": "Wenige Wochen nach dem Tod von Sonny Rollins im Mai 2026 versammelte Redman in New York Weggefährten wie Christian McBride, Marcus Gilmore, Chris Potter, Peter Bernstein und Cécile McLorin Salvant. Elf Rollins-Stücke und Standards wechseln zwischen Solo, Duo, Trio und Quintett, teils in ungeraden Taktarten neu gedacht. Ein Abschied, der eher feiert als trauert.",
+        "creator": "Joshua Redman",
+        "genre": "Jazz",
+        "id": "musik-joshua-redman-if-ever-you-would-leave-us",
+        "links": {
+          "metacritic": "https://www.metacritic.com/music/if-ever-you-would-leave-us-we-play-for-rollins/joshua-redman/"
+        },
+        "release_date": "2026-11-20",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "82"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Blue Note",
+            "url": "https://www.bluenote.com/?p=11314"
+          },
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/music/if-ever-you-would-leave-us-we-play-for-rollins/joshua-redman/"
+          }
+        ],
+        "tier": "top",
+        "title": "If Ever You Would Leave Us (we play for Rollins)",
+        "where": "Blue Note Records"
+      },
+      {
+        "blurb": "Das Debütalbum der indisch-amerikanischen Sängerin baut auf ihrer von Arooj Aftab produzierten EP auf und klingt deutlich dramatischer und filmischer. Pizzicato-Streicher, kratzige Dissonanzen und modernes Sounddesign umrahmen Lieder über die \"selbstsüchtige Frau\", eine Figur, vor der sie als Kind gewarnt wurde. Es geht um Weiblichkeit, Diaspora-Identität, Scham und Trennung.",
+        "creator": "Sheherazaad",
+        "genre": "Art-Pop, südasiatischer Folk",
+        "id": "musik-sheherazaad-khudgarzi",
+        "links": {
+          "metacritic": "https://www.metacritic.com/music/khudgarzi/sheherazaad/"
+        },
+        "release_date": "2026-11-20",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "80"
+          }
+        ],
+        "sources": [
+          {
+            "name": "The List",
+            "url": "https://list.co.uk/news/sheherazaad-khudgarzi-album-review-forbidden-feelings-49327"
+          },
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/music/khudgarzi/sheherazaad/"
+          }
+        ],
+        "tier": "mention",
+        "title": "Khudgarzi",
+        "where": "Erased Tapes"
+      },
+      {
+        "blurb": "Nach drei Alben bei Sub Pop erscheint die neue Platte auf Neales eigenem Label, zu Hause auf einem 8-Spur-Gerät mit Guy Blakeslee aufgenommen. Omnichord, Mellotron-Streicher, Freakbeat-Gitarren und Girlgroup-Harmonien führen in knapp 28 Minuten von Unruhe zu vorsichtiger Hoffnung. Höhepunkte sind \"We Can Go Far Out\" und \"Slip Away\".",
+        "creator": "Lael Neale",
+        "genre": "Indie-Folk, Lo-Fi-Pop",
+        "id": "musik-lael-neale-as-killers-do",
+        "links": {
+          "metacritic": "https://www.metacritic.com/music/as-killers-do/lael-neale/"
+        },
+        "release_date": "2026-11-20",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "79"
+          },
+          {
+            "label": "Line of Best Fit",
+            "value": "8/10"
+          }
+        ],
+        "sources": [
+          {
+            "name": "The Line of Best Fit",
+            "url": "https://www.thelineofbestfit.com/albums/lael-neale-turns-brutality-into-tenderness-on-as-killers-do"
+          },
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/music/as-killers-do/lael-neale/"
+          }
+        ],
+        "tier": "mention",
+        "title": "As Killers Do",
+        "where": "Consensual Sound"
+      },
+      {
+        "blurb": "Zwei lange Stücke für zwei Filme über Wasser: Tanja Engelberts' \"We Exhale\" über die von Dämmen und Industrie veränderte Rhône und Takashi Makinos abstraktes \"Constellation\". Harris schichtet Mellotron, Bandschleifen, Wurlitzer und Feldaufnahmen zu ruhigen, melancholischen Klangflächen. Musik zum Langsamwerden.",
+        "creator": "Liz Harris (Grouper)",
+        "genre": "Ambient, Filmmusik",
+        "id": "musik-liz-harris-music-for-two-films-about-water",
+        "release_date": "2026-11-27",
+        "scores": [
+          {
+            "label": "Line of Best Fit",
+            "value": "8/10"
+          }
+        ],
+        "sources": [
+          {
+            "name": "The Line of Best Fit (Review)",
+            "url": "https://www.thelineofbestfit.com/albums/grouper-liz-harris-lets-the-current-carry-us-on-music-for-two-films-about-water"
+          },
+          {
+            "name": "The Line of Best Fit (News)",
+            "url": "https://www.thelineofbestfit.com/news/liz-harris-details-new-album-music-for-two-films-about-water"
+          }
+        ],
+        "tier": "mention",
+        "title": "Music for Two Films About Water",
+        "where": "Kranky"
+      },
+      {
+        "blurb": "Drei Jahre nach dem gefeierten Comeback \"i/o\" legt Gabriel nach, laut eigener Aussage mit dem längsten Album seiner Laufbahn. Die ersten Kritiken fallen gemischt aus, für Fans lohnt sich der Einstieg dennoch. Wer \"i/o\" mochte, findet hier die Fortsetzung.",
+        "creator": "Peter Gabriel",
+        "genre": "Art-Rock, Pop",
+        "id": "musik-peter-gabriel-o-i",
+        "release_date": "2026-11-27",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "72"
+          }
+        ],
+        "search_title": "Peter Gabriel o i",
+        "sources": [
+          {
+            "name": "Louder",
+            "url": "https://www.loudersound.com/music/albums/its-the-longest-album-i-have-ever-put-out-peter-gabriel-will-release-new-album-o-i-in-november"
+          },
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/browse/music/all/all/all-time/new/"
+          }
+        ],
+        "tier": "mention",
+        "title": "o\\i",
+        "where": "Streaming, Vinyl/CD"
+      }
+    ],
+    "ps5": [
+      {
+        "blurb": "Jason und Lucia geraten im sonnigen Bundesstaat Leonida rund um Vice City in eine kriminelle Verschwörung. Rockstar liefert eine enorm dichte, satirisch überzeichnete Spielwelt mit zwei verwobenen Hauptfiguren. Die Fachpresse überschlägt sich, der Metascore zieht mit dem bisherigen Rekord gleich.",
+        "creator": "Rockstar Games",
+        "genre": "Open-World-Action",
+        "id": "ps5-grand-theft-auto-vi",
+        "links": {
+          "metacritic": "https://www.metacritic.com/game/grand-theft-auto-vi/"
+        },
+        "release_date": "2026-11-19",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "99"
+          },
+          {
+            "label": "OpenCritic",
+            "value": "98"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/grand-theft-auto-vi/"
+          },
+          {
+            "name": "OpenCritic",
+            "url": "https://opencritic.com/game/15398/-/reviews"
+          },
+          {
+            "name": "PlayStation",
+            "url": "https://www.playstation.com/games/grand-theft-auto-vi"
+          }
+        ],
+        "tier": "top",
+        "title": "Grand Theft Auto VI",
+        "where": "Rockstar Games (PS5, Xbox Series X|S)"
+      },
+      {
+        "blurb": "Zwei Spieler hüpfen durch einen knallbunten fremden Planeten und lösen Rätsel, indem sie Farben passend kombinieren und gegeneinander einsetzen. Das Studio hinter Arknights setzt ganz auf Zusammenarbeit, ein Solomodus fehlt bewusst. Ideal für Abende zu zweit auf der Couch oder online.",
+        "creator": "Hypergryph",
+        "genre": "Koop-Puzzle-Plattformer",
+        "id": "ps5-popucom",
+        "links": {
+          "metacritic": "https://www.metacritic.com/game/popucom/"
+        },
+        "release_date": "2026-11-17",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "83 (PC)"
+          },
+          {
+            "label": "OpenCritic",
+            "value": "83"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Gematsu",
+            "url": "https://www.gematsu.com/2026/11/popucom-for-ps5-launches-november-17"
+          },
+          {
+            "name": "OpenCritic",
+            "url": "https://opencritic.com/game/18624/popucom/reviews"
+          },
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/popucom/"
+          }
+        ],
+        "tier": "top",
+        "title": "POPUCOM",
+        "where": "PlayStation Store (PS5-Fassung, zuvor PC und Switch)"
+      },
+      {
+        "blurb": "Als Vampirhexe zieht man in ein Bergdorf voller Werwölfe, Hexen und Meermenschen, baut magische Nachtpflanzen an und braut Tränke. Die Gothic-Optik gibt dem gemütlichen Farming-Genre einen frischen Dreh, Romanzen mit übernatürlichen Bewohnern inklusive. Nach Switch und PC folgt nun die PS5-Fassung.",
+        "creator": "Little Chicken / XSEED Games",
+        "genre": "Lebenssimulation / Farming",
+        "id": "ps5-moonlight-peaks",
+        "links": {
+          "metacritic": "https://www.metacritic.com/game/moonlight-peaks/"
+        },
+        "release_date": "2026-11-17",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "81 (Switch 2)"
+          },
+          {
+            "label": "OpenCritic",
+            "value": "79"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Siliconera",
+            "url": "https://www.siliconera.com/moonlight-peaks-vampire-farming-sim-heads-to-ps5-in-november/"
+          },
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/moonlight-peaks/"
+          },
+          {
+            "name": "OpenCritic",
+            "url": "https://opencritic.com/game/20950/moonlight-peaks"
+          }
+        ],
+        "tier": "top",
+        "title": "Moonlight Peaks",
+        "where": "PlayStation Store (digital, mit zweistündiger Testversion)"
+      },
+      {
+        "blurb": "Mit nur einer Taste kreist man um Sterne und schleudert sich zum nächsten, um gegen die Uhr Sternbilder zu zeichnen. Schnell verstanden, schwer gemeistert, mit eleganter Minimal-Ästhetik. Die Lernkurve ist steil und das Tutorial knapp.",
+        "creator": "Steph Thirion / Annapurna Interactive",
+        "genre": "Arcade-Puzzle",
+        "id": "ps5-faraway",
+        "links": {
+          "metacritic": "https://www.metacritic.com/game/faraway/"
+        },
+        "release_date": "2026-11-05",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "75"
+          },
+          {
+            "label": "OpenCritic",
+            "value": "78"
+          }
+        ],
+        "sources": [
+          {
+            "name": "OpenCritic",
+            "url": "https://opencritic.com/game/21587/faraway"
+          },
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/faraway/"
+          }
+        ],
+        "tier": "mention",
+        "title": "Faraway",
+        "where": "Annapurna Interactive (PS5, Xbox, PC, Switch, Switch 2)"
+      },
+      {
+        "blurb": "Eine feindselige KI sperrt einen in eine endlose Schleife aus Kämpfen gegen Maschinen, Sterben und Neustart. Waffenbau und zerstörbare Umgebung machen jeden Lauf chaotisch und laut. Die ersten Kritiken zur 1.0-Fassung fallen überwiegend positiv aus, ein Metascore fehlt noch.",
+        "creator": "Stubby Games / Playstack",
+        "genre": "Roguelite-Shooter",
+        "id": "ps5-void-breaker",
+        "links": {
+          "metacritic": "https://www.metacritic.com/game/voidbreaker/"
+        },
+        "release_date": "2026-11-04",
+        "scores": [],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/voidbreaker/"
+          },
+          {
+            "name": "Game Informer",
+            "url": "https://gameinformer.com/review/voidbreaker/chaos-is-the-point"
+          }
+        ],
+        "tier": "mention",
+        "title": "VOID/BREAKER",
+        "where": "Playstack (PS5, Xbox Series X|S, PC)"
+      },
+      {
+        "blurb": "Eine überarbeitete Astronauten-Ente watschelt und fliegt über einen Planeten voller sprechender Steine, sammelt Material und rüstet ihr Raumschiff auf. Kämpfe gibt es keine, dafür viel Neugier und Humor. Ein freundliches Spiel für ruhige Abende.",
+        "creator": "Starbrew Games",
+        "genre": "Entspanntes Erkundungsspiel",
+        "id": "ps5-duck-side-of-the-moon",
+        "links": {
+          "metacritic": "https://www.metacritic.com/game/duck-side-of-the-moon/"
+        },
+        "release_date": "2026-11-17",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "73 (PC)"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/duck-side-of-the-moon/"
+          },
+          {
+            "name": "Time Extension",
+            "url": "https://www.timeextension.com/games/ps5/duck_side_of_the_moon"
+          }
+        ],
+        "tier": "mention",
+        "title": "Duck Side of the Moon",
+        "where": "PlayStation Store (PS5-Fassung, zuvor PC und Switch)"
+      }
+    ],
+    "serien": [
+      {
+        "blurb": "Philomena Cunk nimmt sich nach der Weltgeschichte nun die Filmgeschichte vor und befragt echte Hollywood-Leute mit entwaffnender Ahnungslosigkeit. Die Pointen sitzen trocken und dicht, die Filmklassiker werden dabei liebevoll zerlegt. Ideal in kurzen Häppchen.",
+        "creator": "Charlie Brooker; mit Diane Morgan als Philomena Cunk",
+        "genre": "Mockumentary, Comedy (6 Folgen)",
+        "id": "serien-cunk-on-cinema",
+        "links": {
+          "metacritic": "https://www.metacritic.com/tv/cunk-on-cinema/"
+        },
+        "release_date": "2026-11-15",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "69"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "83 %"
+          },
+          {
+            "label": "IMDb",
+            "value": "7,4 · 2,3k Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/tv/cunk-on-cinema/"
+          },
+          {
+            "name": "FM4",
+            "url": "https://fm4.orf.at/story/neue-serien-november-100"
+          },
+          {
+            "name": "Chortle",
+            "url": "https://www.chortle.co.uk/review/2026/11/12/62045/cunk_on_cinema"
+          }
+        ],
+        "tier": "top",
+        "title": "Cunk on Cinema",
+        "where": "Netflix (UK: BBC Two/iPlayer ab 12. Nov.)"
+      },
+      {
+        "blurb": "Percy und seine Freunde müssen erneut in die Welt der griechischen Götter ausrücken, diesmal mit höheren Einsätzen und härteren Kämpfen. Die Staffel gilt als die bisher geschlossenste der Adaption, die Chemie im jungen Ensemble trägt. Gut für gemeinsame Abende mit Fantasy-Lust.",
+        "creator": "Rick Riordan, Jonathan E. Steinberg, Dan Shotz; mit Walker Scobell, Leah Sava Jeffries, Aryan Simhadri",
+        "genre": "Fantasy-Abenteuer, Familie",
+        "id": "serien-percy-jackson-s3",
+        "release_date": "2026-11-20",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "77"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "100 % (17 Kritiken)"
+          },
+          {
+            "label": "IMDb",
+            "value": "7,0 · 55k Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/tv/percy_jackson_and_the_olympians/s03"
+          },
+          {
+            "name": "TVLine",
+            "url": "https://tvline.com/2295907/november-2026-tv-schedule-what-to-watch-printable-calendar-premieres-finales-streaming-list/"
+          }
+        ],
+        "tier": "top",
+        "title": "Percy Jackson: Die Serie - Staffel 3",
+        "where": "Disney+"
+      },
+      {
+        "blurb": "Die Miniserie erzählt Aufstieg und Absturz von FTX über die Beziehung zwischen Sam Bankman-Fried und Caroline Ellison. Anthony Boyle und Julia Garner spielen das ungleiche Paar mit viel Nuance, der Krypto-Rausch dient als Kulisse für ein Beziehungsdrama. Spannend für alle, die den Kollaps 2022 verfolgt haben.",
+        "creator": "Graham Moore, Jacqueline Hoyt (Executive Producer), James Ponsoldt; mit Anthony Boyle, Julia Garner",
+        "genre": "Drama, Wirtschaftsthriller (8 Folgen)",
+        "id": "serien-the-altruists",
+        "release_date": "2026-11-19",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "65"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "76 %"
+          },
+          {
+            "label": "IMDb",
+            "value": "6,1 · 1,2k Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/tv/the_altruists"
+          },
+          {
+            "name": "A.V. Club",
+            "url": "https://www.avclub.com/the-altruists-review-netflix-anthony-boyle-julia-garner"
+          }
+        ],
+        "tier": "top",
+        "title": "The Altruists",
+        "where": "Netflix"
+      },
+      {
+        "blurb": "Fünfzig Jahre nach Blade Runner 2049 jagt eine Gejagte selbst Replikanten und tut sich dafür mit einer sterbenden Replikantin zusammen. Optisch ein Fest, getragen von Yeoh und Schafer, erzählerisch laut Kritik etwas dünner. FM4 nennt die Serie ein Highlight des Monats.",
+        "creator": "Silka Luisa; Ridley Scott (Executive Producer); mit Michelle Yeoh, Hunter Schafer",
+        "genre": "Science-Fiction, Cyberpunk (8 Folgen)",
+        "id": "serien-blade-runner-2099",
+        "links": {
+          "metacritic": "https://www.metacritic.com/tv/blade-runner-2099/"
+        },
+        "release_date": "2026-11-25",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "66"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "70 %"
+          },
+          {
+            "label": "IMDb",
+            "value": "6,5 · 136 Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/tv/blade_runner_2099/s01"
+          },
+          {
+            "name": "FM4",
+            "url": "https://fm4.orf.at/story/bladerunner_2099_100/blade-runner-2099-die-replikanten-haben-genug"
+          },
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/tv/blade-runner-2099/"
+          }
+        ],
+        "tier": "mention",
+        "title": "Blade Runner 2099",
+        "where": "Prime Video"
+      },
+      {
+        "blurb": "Vier Archäologinnen stoßen bei einer Grabung in Griechenland auf ein Geheimnis, das eine internationale Verschwörung ins Rollen bringt. Amy Poehler und Hugh Laurie treffen in einer verwinkelten Krimikomödie aufeinander. Leichte Unterhaltung mit Rätselfaktor.",
+        "creator": "Mike Schur, J.J. Philbin (Executive Producer); mit Amy Poehler, Hugh Laurie, Geraldine Viswanathan, Antonia Thomas",
+        "genre": "Comedy, Mystery (10 Folgen)",
+        "id": "serien-dig",
+        "release_date": "2026-11-23",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "62"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "78 %"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/tv/dig"
+          },
+          {
+            "name": "TVLine",
+            "url": "https://tvline.com/2295907/november-2026-tv-schedule-what-to-watch-printable-calendar-premieres-finales-streaming-list/"
+          }
+        ],
+        "tier": "mention",
+        "title": "Dig",
+        "where": "Peacock (in AT/DE noch ohne Termin)"
+      },
+      {
+        "blurb": "Der Wiener Kongress 1814 als Bühne für Intrigen, Spionage und Affären, mit Wilhelmine von Sagan im Zentrum. Die österreichische Produktion von Satel Film spielt verspielt mit dem Kostümfach und wurde in Österreich und Ungarn gedreht. Für Wien-Kenner ein besonderer Spaß.",
+        "creator": "Stefan Brunner (Idee/Buch), Hannu Salonen (Regie); mit Marlene Tanczik, Daniel Donskoy, Alexander Scheer, Axel Milberg, Erwin Steinhauer",
+        "genre": "Historien-Satire, Drama (6 Folgen, deutschsprachig)",
+        "id": "serien-vienna-game",
+        "release_date": "2026-11-18",
+        "scores": [],
+        "sources": [
+          {
+            "name": "FM4",
+            "url": "https://fm4.orf.at/story/neue-serien-november-100"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Vienna_Game_(TV_series)"
+          }
+        ],
+        "tier": "mention",
+        "title": "Vienna Game",
+        "where": "Disney+"
+      },
+      {
+        "blurb": "Ein koreanischer und ein japanischer Ermittler verfolgen gemeinsam eine Serie grausamer Morde über Ländergrenzen hinweg. Die Serie mischt düsteren Serienkiller-Thriller mit Buddy-Cop-Reibereien, die ersten Folgen liefen in Busan. Für Fans von asiatischem Crime mit Härte.",
+        "creator": "Visuelle Regie Han Jun-hee (D.P.); mit Son Suk-ku, Eita Nagayama",
+        "genre": "Krimi-Thriller, Korea/Japan (8 Folgen)",
+        "id": "serien-the-blue-road",
+        "release_date": "2026-11-20",
+        "scores": [
+          {
+            "label": "What's on Netflix",
+            "value": "4/5"
+          },
+          {
+            "label": "IMDb",
+            "value": "7,1 · 903 Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "What's on Netflix",
+            "url": "https://www.whats-on-netflix.com/news/k-dramas/the-blue-road-netflix-review-hannibal/"
+          },
+          {
+            "name": "JustWatch",
+            "url": "https://www.justwatch.com/us/tv-show/the-blue-road"
+          }
+        ],
+        "tier": "mention",
+        "title": "The Blue Road",
+        "where": "Netflix"
+      }
+    ]
+  },
+  "kind": "week",
+  "label": "KW 48 · 14. bis 27. Nov. 2026",
+  "published": "2026-11-27"
+}

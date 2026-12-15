@@ -1,0 +1,908 @@
+{
+  "items": {
+    "brettspiele": [
+      {
+        "blurb": "Der SETI-Autor und Vlaada Chvátil bringen das Rollenspiel als großes Erkundungsspiel auf den Tisch. Die Schachtel ist teuer und die Partien sind lang, dafür sah der französische Blog Gus&Co nach dem Messetest das Zeug zum besten Vertreter seines Genres. Ein Kandidat für einen ganzen Spieleabend der Vierer-Runde.",
+        "creator": "Tomáš Holek, Vlaada Chvátil",
+        "genre": "Expertenspiel, Erkundung und Abenteuer im mittelalterlichen Böhmen, 1-4 Pers., ca. 2-5 Std.",
+        "id": "brettspiele-kingdom-come-deliverance",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/473897"
+        },
+        "reason": "BGG 8,7 bei Gewicht 4,0, das wuchtigste Expertenspiel der Essen-Neuheiten, die jetzt im Handel ankommen.",
+        "release_date": "2026-10",
+        "scores": [
+          {
+            "label": "BGG",
+            "value": "8,7"
+          },
+          {
+            "label": "BGG-Gewicht",
+            "value": "4,0/5"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Gus&Co (Essen Tag 2)",
+            "url": "https://gusandco.net/2026/10/25/essen-2026-jour-2/"
+          },
+          {
+            "name": "GameStar",
+            "url": "https://www.gamestar.de/artikel/kingdom-come-deliverance-brettspiel,3455711.html"
+          },
+          {
+            "name": "Board Game Oracle",
+            "url": "https://www.boardgameoracle.com/boardgame/price/IW1yjN6kXd/kingdom-come-deliverance-the-board-game"
+          }
+        ],
+        "tier": "top",
+        "title": "Kingdom Come: Deliverance - The Board Game",
+        "where": "Czech Games Edition (englische Ausgabe, ca. 150 Euro; deutsche Ausgabe bei HeidelBÄR folgt)"
+      },
+      {
+        "blurb": "Zwei Königinnen rennen durchs Wunderland, und wer welche Figur auf dem Schachbrett bewegt, entscheiden die ausgespielten Karten. Deckbau, Draft und vier Minispiele rund um Alice greifen eng ineinander, wechselnde Wertungsplättchen sorgen für Abwechslung. Auf der SPIEL der meistumlagerte Titel mit langen Schlangen und schnell vergriffenen Exemplaren.",
+        "creator": "Héctor Carrión, David Heras",
+        "genre": "Expertenspiel, Deckbau und Draft auf Schachbrett, 1-4 Pers., ca. 30-120 Min.",
+        "id": "brettspiele-queen-alice",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/456236"
+        },
+        "reason": "BGG 8,2 bei Gewicht 3,9 und viel Lob der Kritik, ein Pflichttitel für Vielspieler-Runden.",
+        "release_date": "2026-10",
+        "scores": [
+          {
+            "label": "Opinionated Gamers",
+            "value": "I love it!"
+          },
+          {
+            "label": "BGG",
+            "value": "8,2"
+          },
+          {
+            "label": "BGG-Gewicht",
+            "value": "3,9/5"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Opinionated Gamers",
+            "url": "https://opinionatedgamers.com/2026/10/29/queen-alice/"
+          },
+          {
+            "name": "Opinionated Gamers (Essen-Bericht)",
+            "url": "https://opinionatedgamers.com/2026/10/24/simons-friday-essen-report/"
+          },
+          {
+            "name": "Board Game Oracle",
+            "url": "https://www.boardgameoracle.com/boardgame/price/guWTk8bqOF/queen-alice"
+          }
+        ],
+        "tier": "top",
+        "title": "Queen Alice",
+        "where": "Combo Games"
+      },
+      {
+        "blurb": "In einer Töpferwerkstatt im Almería der 1920er-Jahre setzt man Arbeiterinnen auf ein Raster, wobei man fremde Figuren zurück zu ihren Besitzern schickt. Ton wird über mehrere Stufen bis zum Verkauf veredelt, die Marktpreise fallen mit jedem verkauften Stück. Eine kleine Schachtel mit erstaunlich viel Grübelpotenzial, passend für Fans kompakter Kartenspiele.",
+        "creator": "David Bernal",
+        "genre": "Kennerspiel bis Expertenspiel, Worker Placement und Produktionskette, 1-4 Pers., ca. 30-40 Min. pro Person",
+        "id": "brettspiele-nijar",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/455881"
+        },
+        "reason": "Begeisterte Stimmen bei Opinionated Gamers und hohe BGG-Wertung für einen dichten Euro.",
+        "release_date": "2026-10",
+        "scores": [
+          {
+            "label": "Opinionated Gamers",
+            "value": "I love it!"
+          },
+          {
+            "label": "BGG",
+            "value": "8,3"
+          },
+          {
+            "label": "BGG-Gewicht",
+            "value": "3,4/5"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Opinionated Gamers",
+            "url": "https://opinionatedgamers.com/2026/10/05/dale-yu-review-of-nijar/"
+          },
+          {
+            "name": "ICv2 (Devir)",
+            "url": "https://icv2.com/articles/sponsored/view/62940/sponsored-devir-unveil-fall-2026-releases-gen-con"
+          },
+          {
+            "name": "Board Game Oracle",
+            "url": "https://www.boardgameoracle.com/boardgame/price/GT-3hx8_e8/nijar"
+          }
+        ],
+        "tier": "top",
+        "title": "Níjar",
+        "where": "Perro Loko Games / Devir"
+      },
+      {
+        "blurb": "Hilt ist die entschlackte Neufassung des Klassikers Condottiere: Statt Landkarte gibt es Farbmarker, die Karten sind klarer gestaltet und die Schlachten um Städte laufen deutlich flotter. Das Schachern um Allianzen und das Pokern um den richtigen Moment zum Aussteigen bleiben erhalten. Space-Biff feiert es als die Version, die das Spiel schon lange verdient hat, und auf BGG steht es aktuell ganz oben in der Hotness-Liste.",
+        "creator": "Dominique Ehrhard",
+        "genre": "Kartenspiel mit Bluff und Verhandlung, 3-6 Personen, ca. 30-45 Min.",
+        "id": "brettspiele-hilt",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/484019"
+        },
+        "reason": "BGG 7,6 und eine echte Novemberneuheit, kompakt und schnell erklärt.",
+        "release_date": "2026-11",
+        "scores": [
+          {
+            "label": "BGG",
+            "value": "7,6"
+          },
+          {
+            "label": "BGG-Gewicht",
+            "value": "2,0/5"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Space-Biff - Press the Blade to the Hilt",
+            "url": "https://spacebiff.com/2026/11/17/hilt/"
+          },
+          {
+            "name": "Board Game Oracle",
+            "url": "https://www.boardgameoracle.com/boardgame/price/1qxA7bTI2m/hilt"
+          }
+        ],
+        "tier": "top",
+        "title": "Hilt",
+        "where": "CMYK (Magenta-Reihe)"
+      },
+      {
+        "blurb": "Dr. Østbys Zivilisationsspiel lässt die eigene Kultur über ein Karten-Förderband wachsen: Neue, stärkere Karten schieben alte Errungenschaften Stück für Stück ins Grab der Geschichte. Dazu kommen Draft, gleichzeitige Arbeiteraktionen und Fortschrittsleisten für Kultur, Wissenschaft und Verkehr. Mark Jackson zählt es in seinem Essen-Resümee zu den stärksten Strategietiteln, Meeple Mountain vergibt die Höchstwertung, Wargamer findet es poliert, aber etwas generisch.",
+        "creator": "Kenneth Minde, Kristian Amundsen Østby",
+        "genre": "Zivilisationsspiel, Worker Placement, 1-5 Personen, ca. 90-120 Min.",
+        "id": "brettspiele-timespan",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/462479"
+        },
+        "reason": "Ein frisch ausgeliefertes Zivilisationsspiel mittlerer Schwere (BGG 7,6, Gewicht 2,9/5), das gut in eine erfahrene Vierer-Runde passt.",
+        "release_date": "2026-11",
+        "scores": [
+          {
+            "label": "BGG",
+            "value": "7,6"
+          },
+          {
+            "label": "BGG-Gewicht",
+            "value": "2,9/5"
+          },
+          {
+            "label": "Wargamer",
+            "value": "7/10"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Opinionated Gamers - Mark's Essen-Resümee 2026",
+            "url": "https://opinionatedgamers.com/2026/11/18/marks-bundle-of-2026-essen-game-thoughts/"
+          },
+          {
+            "name": "Wargamer - Timespan Review",
+            "url": "https://www.wargamer.com/timespan/board-game-review"
+          },
+          {
+            "name": "Meeple Mountain - Timespan Review",
+            "url": "https://www.meeplemountain.com/reviews/timespan/"
+          }
+        ],
+        "tier": "top",
+        "title": "Timespan",
+        "where": "Alion (by Dr Ø), Capstone Games"
+      }
+    ],
+    "filme": [
+      {
+        "blurb": "Fielder und Oppenheim begleiten die Theranos-Gründerin Elizabeth Holmes in den Wochen vor ihrem Haftantritt, und aus dem Auftrag wird ein mehrjähriges Projekt. Der Film spielt mit der Frage, wem man vor der Kamera überhaupt glauben kann, inklusive der Filmemacher selbst. Der New York Film Critics Circle hat ihn gerade zum besten Film des Jahres gekürt.",
+        "creator": "Regie: Nathan Fielder, Lance Oppenheim; mit Elizabeth Holmes",
+        "genre": "Dokumentarfilm",
+        "id": "filme-you-can-see-everything",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt45368240/"
+        },
+        "reason": "Bester Film des Jahres beim New York Film Critics Circle, jetzt auch im deutschsprachigen Kino.",
+        "release_date": "2026-12-03",
+        "scores": [
+          {
+            "label": "IMDb",
+            "value": "8,8 · 67k Stimmen"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "97 %"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/m/you_can_see_everything"
+          },
+          {
+            "name": "kino.de",
+            "url": "https://www.kino.de/film/you-can-see-everything--01M59BX5PG8QD93Y8R5VHYCXY9"
+          },
+          {
+            "name": "JustWatch",
+            "url": "https://www.justwatch.com/us/movie/you-can-see-everything"
+          }
+        ],
+        "tier": "top",
+        "title": "You Can See Everything",
+        "where": "Kino DE ab 3.12.2026 (kino.de); USA: A24, Kino seit 16.10., digital (Kauf/Leihe) seit 24.11.2026; AT-Kinotermin nicht bestätigt"
+      },
+      {
+        "blurb": "Die achtjährige Josephine wird Zeugin eines Verbrechens, und der Film erzählt fast durchgehend aus ihrer Perspektive, wie die Familie damit ringt. Kinderdarstellerin Mason Reeves trägt den harten Stoff, Tatum und Chan spielen die überforderten Eltern. In Sundance gewann der Film sowohl den Jury- als auch den Publikumspreis.",
+        "creator": "Beth de Araújo; mit Mason Reeves, Channing Tatum, Gemma Chan",
+        "genre": "Drama",
+        "id": "filme-josephine",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt32321285/"
+        },
+        "reason": "IMDb 8,0 und 97 % bei Rotten Tomatoes, eines der stärksten Dramen des Herbstes.",
+        "release_date": "2026-11-20",
+        "scores": [
+          {
+            "label": "IMDb",
+            "value": "8,0 · 1,5k Stimmen"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "97 %"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/m/josephine"
+          },
+          {
+            "name": "The Film Stage",
+            "url": "https://thefilmstage.com/15-films-to-see-in-november-2026/"
+          }
+        ],
+        "tier": "top",
+        "title": "Josephine",
+        "where": "US-Kinostart 20. Nov. 2026 (limitiert, Sumerian Pictures); AT/DE-Start noch nicht bekannt"
+      },
+      {
+        "blurb": "Der frühere Top-Tipp ist jetzt auch bei uns im Kino: McDonaghs bitterböse Geschichte um ausrangierte CIA-Agenten lebt vom Duo Rockwell und Malkovich. FM4 sieht den Film bereits auf Oscar-Kurs, die IMDb-Wertung ist seit dem US-Start weiter gestiegen.",
+        "creator": "Martin McDonagh; mit Sam Rockwell, John Malkovich",
+        "genre": "Schwarze Komödie, Krimithriller",
+        "id": "filme-wild-horse-nine",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt15799564/"
+        },
+        "reason": "Metascore 78 und IMDb 8,1 bei über 30.000 Stimmen, Kritik und Publikum sind sich einig.",
+        "release_date": "2026-11-12",
+        "scores": [
+          {
+            "label": "IMDb",
+            "value": "8,1 · 32k Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "FM4 Filmflimmern",
+            "url": "https://fm4.orf.at/story/filmflimmern131126-100"
+          },
+          {
+            "name": "kino.de",
+            "url": "https://www.kino.de/filme/jahre/2026/november/"
+          },
+          {
+            "name": "JustWatch",
+            "url": "https://www.justwatch.com/us/movie/wild-horse-nine"
+          }
+        ],
+        "tier": "top",
+        "title": "Wild Horse Nine",
+        "where": "Kino Österreich und Deutschland ab 12.11. (USA seit 6.11.)"
+      },
+      {
+        "blurb": "Eine Sozialarbeiterin im London nach dem Brexit hält ihre Klientinnen, ihre Schwester und die alternden Eltern zusammen und kommt dabei selbst an ihre Grenzen. Mike Leighs vermutlich letzter Film verbindet Witz und Schmerz in gewohnt genau beobachteten Alltagsszenen. Bei Sight and Sound landet er unter den zehn besten Filmen des Jahres.",
+        "creator": "Mike Leigh; mit Kate O'Flynn, Marion Bailey, Alice Bailey Johnson, Paul Jesson",
+        "genre": "Familiendrama",
+        "id": "filme-tender-loving-care",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt35638092/",
+          "metacritic": "https://www.metacritic.com/movie/tender-loving-care/"
+        },
+        "reason": "Mike Leighs neuer Film startet mit Metascore 86 und 100 % bei Rotten Tomatoes und steht auf Platz 7 der Sight-and-Sound-Jahresliste.",
+        "release_date": "2026-12-11",
+        "scores": [
+          {
+            "label": "IMDb",
+            "value": "7,6 · 505 Stimmen"
+          },
+          {
+            "label": "Metascore",
+            "value": "86"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "100 %"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/movie/tender-loving-care/"
+          },
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/m/tender_loving_care_2026"
+          },
+          {
+            "name": "BFI Sight and Sound - 50 beste Filme 2026",
+            "url": "https://bfi.org.uk/sight-and-sound/polls/50-best-films-2026"
+          }
+        ],
+        "tier": "top",
+        "title": "Tender Loving Care",
+        "where": "US-Kino (limitiert, Bleecker Street) ab 11.12.; AT/DE-Kinostart noch nicht angekündigt"
+      },
+      {
+        "blurb": "Nach dem Sturz der jungen Jessie von einem Berliner Hochhaus versuchen Mutter Ella und Schwester Mellie, irgendwie weiterzuleben, während Jessies Freund Lux immer wieder auftaucht. Ein Urlaub auf Teneriffa kippt die stille Trauergeschichte ins Unheimliche. Die Wienerin Wollner gewann damit in Cannes den Un-Certain-Regard-Preis, FM4 lobt Musik und Ensemble.",
+        "creator": "Sandra Wollner; mit Birgit Minichmayr, Lotte Shirin Keiling, Tristán López",
+        "genre": "Drama, Trauerstudie",
+        "id": "filme-everytime",
+        "reason": "97 % bei Rotten Tomatoes für ein Arthouse-Werk, das lange nachwirkt.",
+        "release_date": "2026-11-27",
+        "scores": [
+          {
+            "label": "IMDb",
+            "value": "7,3 · 675 Stimmen"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "97 %"
+          }
+        ],
+        "sources": [
+          {
+            "name": "FM4",
+            "url": "https://fm4.orf.at/story/film-everytime-100"
+          },
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/m/everytime"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Everytime_(film)"
+          }
+        ],
+        "tier": "top",
+        "title": "Everytime",
+        "where": "Kino Österreich ab 27. Nov. 2026 (Stadtkino Filmverleih); DE-Kinostart war bereits im August"
+      }
+    ],
+    "musik": [
+      {
+        "blurb": "Das Solodebüt der Lankum-Sängerin versammelt traditionelle Lieder über das Leid von Frauen, darunter die Mordballade \"Down in the Willow Garden\" und \"Hares on the Mountain\". Langsame Tempi, lange Bordunklänge und rund zehn selbst gespielte Instrumente tragen eine Stimme, die hier überraschend sanft und tröstlich klingt. Peat selbst nennt als Ziel eine etwas dunklere Version von Enya.",
+        "creator": "Radie Peat",
+        "genre": "Folk, Drone-Folk",
+        "id": "musik-radie-peat-no-human-tongue-can-tell",
+        "links": {
+          "metacritic": "https://www.metacritic.com/music/no-human-tongue-can-tell/radie-peat/"
+        },
+        "reason": "Metascore 90, das stärkste neue Studioalbum der letzten Wochen.",
+        "release_date": "2026-11-13",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "90"
+          },
+          {
+            "label": "Line of Best Fit",
+            "value": "8/10"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/music/no-human-tongue-can-tell/radie-peat/"
+          },
+          {
+            "name": "The Line of Best Fit",
+            "url": "https://www.thelineofbestfit.com/albums/radie-peat-makes-a-home-in-other-womens-sorrow-on-no-human-tongue-can-tell"
+          }
+        ],
+        "tier": "top",
+        "title": "No Human Tongue Can Tell",
+        "where": "Streaming, Vinyl/CD"
+      },
+      {
+        "blurb": "Das New Yorker Duo hat 16 neue Tracks ohne Vorankündigung veröffentlicht, mit Beats unter anderem von Kenny Segal, Preservation und Animoss. Die Produktion ist schräg, atonal und fast chaotisch, darüber reibt sich Elucids angriffslustiger Vortrag an woods' kühl analysierender Art. Düster, aber mit trockenem Humor.",
+        "creator": "Armand Hammer (billy woods & Elucid)",
+        "genre": "Experimenteller Hip-Hop",
+        "id": "musik-armand-hammer-snakes-ladders",
+        "links": {
+          "allmusic": "https://www.allmusic.com/album/snakes-ladders-mw0002924506"
+        },
+        "reason": "Metascore 88, Hip-Hop mit großer Dichte und viel Zuspruch der Kritik.",
+        "release_date": "2026-11-11",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "88"
+          }
+        ],
+        "sources": [
+          {
+            "name": "NPR (via WAMC)",
+            "url": "https://www.wamc.org/2026-11-19/armand-hammer-has-what-it-takes-to-outlast-the-end-times"
+          },
+          {
+            "name": "Clash",
+            "url": "https://www.clashmusic.com/?p=465445"
+          },
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/browse/music/all/all/all-time/new/"
+          }
+        ],
+        "tier": "top",
+        "title": "Snakes & Ladders",
+        "where": "Überraschungsveröffentlichung, Streaming"
+      },
+      {
+        "blurb": "Zum 20-Jahr-Jubiläum seiner Band gräbt Ethan Miller entlegene Siebziger-Perlen aus, von Judee Sill und Moby Grape bis Fairport Convention, Scott Walker und Todd Rundgren. Gäste wie Chris Robinson, Ty Segall und David Nance machen daraus eine warme, ausufernde Jam-Platte. Ein Plattenregal-Spaziergang mit viel Gitarrenhitze.",
+        "creator": "Howlin Rain",
+        "genre": "Psychedelic Rock, Coveralbum",
+        "id": "musik-howlin-rain-watermelon",
+        "reason": "Metascore 84 für ein warmes Coveralbum voller vergessener Siebziger-Perlen.",
+        "release_date": "2026-11-13",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "84"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/browse/music/all/all/all-time/new/"
+          },
+          {
+            "name": "JamBase",
+            "url": "https://www.jambase.com/article/howlin-rain-chris-robinson-mountain-cover-new-album-watermelon"
+          }
+        ],
+        "tier": "top",
+        "title": "Watermelon",
+        "where": "Silver Current Records"
+      },
+      {
+        "blurb": "Wenige Wochen nach dem Tod von Sonny Rollins im Mai 2026 versammelte Redman in New York Weggefährten wie Christian McBride, Marcus Gilmore, Chris Potter, Peter Bernstein und Cécile McLorin Salvant. Elf Rollins-Stücke und Standards wechseln zwischen Solo, Duo, Trio und Quintett, teils in ungeraden Taktarten neu gedacht. Ein Abschied, der eher feiert als trauert.",
+        "creator": "Joshua Redman",
+        "genre": "Jazz",
+        "id": "musik-joshua-redman-if-ever-you-would-leave-us",
+        "links": {
+          "metacritic": "https://www.metacritic.com/music/if-ever-you-would-leave-us-we-play-for-rollins/joshua-redman/"
+        },
+        "reason": "Mit Metascore 82 eine der am besten besprochenen Veröffentlichungen der zweiten Novemberhälfte.",
+        "release_date": "2026-11-20",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "82"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Blue Note",
+            "url": "https://www.bluenote.com/?p=11314"
+          },
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/music/if-ever-you-would-leave-us-we-play-for-rollins/joshua-redman/"
+          }
+        ],
+        "tier": "top",
+        "title": "If Ever You Would Leave Us (we play for Rollins)",
+        "where": "Blue Note Records"
+      },
+      {
+        "blurb": "Mitschnitt aus der Harpa in Reykjavík von 2021: Björk mit dem 50-köpfigen Hamrahlíð-Chor, Orgel und Elektronik. Sechs der elf Stücke stammen aus Medúlla, das in dieser reinen Stimmfassung besonders aufblüht. Spectrum Culture vergibt 90 Prozent, sieht es aber eher als Geschenk für Fans.",
+        "creator": "Björk",
+        "genre": "Live, Chormusik, Art-Pop",
+        "id": "musik-bjork-orkestral-with-the-hamrahlid-choir",
+        "reason": "Björks Orchester- und Chorfassungen ihrer Songs wurden breit gelobt, Spectrum Culture vergibt 90 von 100 Punkten.",
+        "release_date": "2026-11-27",
+        "scores": [
+          {
+            "label": "Spectrum Culture",
+            "value": "90/100"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Spectrum Culture",
+            "url": "https://spectrumculture.com/?p=121421"
+          },
+          {
+            "name": "SPIN",
+            "url": "https://www.spinmagazine.com/2026/10/bjork-orkestral-live-album/"
+          }
+        ],
+        "tier": "top",
+        "title": "Björk Orkestral with the Hamrahlíð Choir",
+        "where": "One Little Independent"
+      }
+    ],
+    "ps5": [
+      {
+        "blurb": "Jason und Lucia geraten im sonnigen Bundesstaat Leonida rund um Vice City in eine kriminelle Verschwörung. Rockstar liefert eine enorm dichte, satirisch überzeichnete Spielwelt mit zwei verwobenen Hauptfiguren. Die Fachpresse überschlägt sich, der Metascore zieht mit dem bisherigen Rekord gleich.",
+        "creator": "Rockstar Games",
+        "genre": "Open-World-Action",
+        "id": "ps5-grand-theft-auto-vi",
+        "links": {
+          "metacritic": "https://www.metacritic.com/game/grand-theft-auto-vi/"
+        },
+        "reason": "Metascore 99, das meistgelobte Spiel des Jahres und der Startschuss einer Ära. Bei den Game Awards 2026 zum Spiel des Jahres gekürt.",
+        "release_date": "2026-11-19",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "99"
+          },
+          {
+            "label": "OpenCritic",
+            "value": "98"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/grand-theft-auto-vi/"
+          },
+          {
+            "name": "OpenCritic",
+            "url": "https://opencritic.com/game/15398/-/reviews"
+          },
+          {
+            "name": "PlayStation",
+            "url": "https://www.playstation.com/games/grand-theft-auto-vi"
+          }
+        ],
+        "tier": "top",
+        "title": "Grand Theft Auto VI",
+        "where": "Rockstar Games (PS5, Xbox Series X|S)"
+      },
+      {
+        "blurb": "Tagsüber baut man ein kleines Reich aus Mauern, Höfen und Türmen, nachts verteidigt man es als König höchstpersönlich gegen anrollende Horden. Der PC-Hit kommt endlich auf die PS5, und mit Craaghelm gibt es gleich eine Zwergen-Kampagne mit acht neuen Karten als Bezahl-Erweiterung dazu.",
+        "creator": "Grizzly Games",
+        "genre": "Minimalistische Königreich-Verteidigung, Strategie",
+        "id": "ps5-thronefall",
+        "links": {
+          "metacritic": "https://www.metacritic.com/game/thronefall/"
+        },
+        "reason": "Metascore 92 auf PC, ein kompaktes Strategiespiel mit großer Sogwirkung.",
+        "release_date": "2026-11-11",
+        "scores": [
+          {
+            "label": "Metascore (PC)",
+            "value": "92"
+          },
+          {
+            "label": "OpenCritic (PC)",
+            "value": "83"
+          }
+        ],
+        "sources": [
+          {
+            "name": "OpenCritic",
+            "url": "https://opencritic.com/game/15319/thronefall"
+          },
+          {
+            "name": "Windows Forum",
+            "url": "https://windowsforum.com/news/thronefall-hits-xbox-game-pass-nov-11-craaghelm-is-paid-dlc.445802/"
+          }
+        ],
+        "tier": "top",
+        "title": "Thronefall",
+        "where": "Grizzly Games / Mythwright (PS5-Fassung, zeitgleich Erweiterung Craaghelm)"
+      },
+      {
+        "blurb": "Die Seele Waltz und sein Hund Jam suchen einen Weg aus einem Jenseits, das auf den sieben Todsünden aufgebaut ist. Handgezeichnete Welten, kluge Rätsel und das Zusammenspiel mit dem tierischen Begleiter kommen bei der Kritik sehr gut an. Noch wenige Tests, aber durchwegs positive.",
+        "creator": "Flyway Games",
+        "genre": "Action-Adventure, Zelda-artig",
+        "id": "ps5-waltz-and-jam",
+        "links": {
+          "metacritic": "https://www.metacritic.com/game/waltz-and-jam/"
+        },
+        "reason": "OpenCritic 87 mit durchweg positiven Tests, die Überraschung des Monats.",
+        "release_date": "2026-12-03",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "83 (PC)"
+          },
+          {
+            "label": "OpenCritic",
+            "value": "87 · 100 % empfehlen · 8 Tests"
+          }
+        ],
+        "sources": [
+          {
+            "name": "OpenCritic",
+            "url": "https://opencritic.com/game/21843/waltz-and-jam"
+          },
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/waltz-and-jam/"
+          }
+        ],
+        "tier": "top",
+        "title": "Waltz and Jam",
+        "where": "Flyway Games / Krafton"
+      },
+      {
+        "blurb": "Neuauflage des gefeierten 2D-Plattformers von 2013 mit frisch gezeichneter Optik, neu erzählter Geschichte, einer zusätzlichen Welt und weiteren Musiklevels. Die Kritik sieht darin eines der besten Jump'n'Runs überhaupt in schönerem Gewand. Ideal fürs Sofa zu zweit, zu dritt oder zu viert.",
+        "creator": "Ubisoft Montpellier, Ubisoft Milan",
+        "genre": "2D-Jump'n'Run, Koop bis 4 Personen",
+        "id": "ps5-rayman-legends-retold",
+        "links": {
+          "metacritic": "https://www.metacritic.com/game/rayman-legends-retold/"
+        },
+        "reason": "Metascore 83 auf PS5, eine gelungene Neuauflage eines Jump-and-Run-Klassikers.",
+        "release_date": "2026-12-03",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "83"
+          },
+          {
+            "label": "OpenCritic",
+            "value": "85 (PC/Switch 2) · 89 % empfehlen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/rayman-legends-retold/"
+          },
+          {
+            "name": "OpenCritic",
+            "url": "https://opencritic.com/game/20773/rayman-legends-retold"
+          }
+        ],
+        "tier": "top",
+        "title": "Rayman Legends Retold",
+        "where": "Ubisoft"
+      },
+      {
+        "blurb": "Zwei Spieler hüpfen durch einen knallbunten fremden Planeten und lösen Rätsel, indem sie Farben passend kombinieren und gegeneinander einsetzen. Das Studio hinter Arknights setzt ganz auf Zusammenarbeit, ein Solomodus fehlt bewusst. Ideal für Abende zu zweit auf der Couch oder online.",
+        "creator": "Hypergryph",
+        "genre": "Koop-Puzzle-Plattformer",
+        "id": "ps5-popucom",
+        "links": {
+          "metacritic": "https://www.metacritic.com/game/popucom/"
+        },
+        "reason": "Metascore 83, ein frischer Koop-Titel mit vielen Ideen.",
+        "release_date": "2026-11-17",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "83 (PC)"
+          },
+          {
+            "label": "OpenCritic",
+            "value": "83"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Gematsu",
+            "url": "https://www.gematsu.com/2026/11/popucom-for-ps5-launches-november-17"
+          },
+          {
+            "name": "OpenCritic",
+            "url": "https://opencritic.com/game/18624/popucom/reviews"
+          },
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/popucom/"
+          }
+        ],
+        "tier": "top",
+        "title": "POPUCOM",
+        "where": "PlayStation Store (PS5-Fassung, zuvor PC und Switch)"
+      }
+    ],
+    "serien": [
+      {
+        "blurb": "Sechs Jahre nach der gefeierten ersten Staffel kehrt Berkun Oya mit vier neuen Folgen zu seinen Figuren aus Istanbul zurück. Staffel 1 zeichnete über eine Therapeutin und eine Putzfrau ein feines Porträt der Gräben zwischen säkularer und religiöser Türkei. Kritiken zur Fortsetzung stehen noch aus, die Serie gehört aber zu den angesehensten Netflix-Produktionen aus der Region.",
+        "creator": "Berkun Oya; mit Öykü Karayel, Defne Kayalar, Fatih Artman, Funda Eryiğit",
+        "genre": "Gesellschaftsdrama (Türkei), 4 Folgen",
+        "id": "serien-ethos-s2",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt11301642/"
+        },
+        "reason": "Die Serie steht bei IMDb auf 8,4, und die Rückkehr nach sechs Jahren ist das größte Serien-Comeback des Monats.",
+        "release_date": "2026-11-12",
+        "scores": [
+          {
+            "label": "IMDb",
+            "value": "8,4 · 32k Stimmen"
+          }
+        ],
+        "search_title": "Ethos Bir Başkadır",
+        "sources": [
+          {
+            "name": "Netflix Newsroom",
+            "url": "http://about.netflix.com/en/news/netflix-reveals-the-premiere-date-for-season-2-of-berkun-oyas-ethos"
+          },
+          {
+            "name": "JustWatch",
+            "url": "https://www.justwatch.com/us/tv-show/ethos"
+          },
+          {
+            "name": "Serienjunkies",
+            "url": "https://www.serienjunkies.de/buzz/deutsche-serienstarts-november-2026-teil-128428.html"
+          }
+        ],
+        "tier": "top",
+        "title": "Ethos (Bir Başkadır), Staffel 2",
+        "where": "Netflix"
+      },
+      {
+        "blurb": "Nach dem Tod der Podcasterin Cinda Canning reist das Trio nach London und stolpert dort zusätzlich in einen berüchtigten britischen Altfall. Die Kritik findet den Fall selbst etwas dünn, lobt aber die Pointen des Trios und das dicht besetzte britische Ensemble. Für Fans ein vergnügliches Wiedersehen mit frischer Kulisse.",
+        "creator": "Steve Martin, John Hoffman; mit Steve Martin, Martin Short, Selena Gomez, Gaststars u.a. Jim Broadbent, Peter Capaldi, Olivia Colman, Martin Freeman, David Tennant",
+        "genre": "Krimikomödie",
+        "id": "serien-only-murders-in-the-building-s6",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt11691774/"
+        },
+        "reason": "Die langlebige Krimikomödie hält auch in Staffel 6 ihr Niveau, mit 80 % bei Rotten Tomatoes und einer Serienwertung von 8,0 bei IMDb.",
+        "release_date": "2026-12-08",
+        "scores": [
+          {
+            "label": "IMDb",
+            "value": "8,0 · 210k Stimmen"
+          },
+          {
+            "label": "Rotten Tomatoes (S6)",
+            "value": "80 %"
+          }
+        ],
+        "sources": [
+          {
+            "name": "RogerEbert.com",
+            "url": "https://www.rogerebert.com/features/only-murders-in-the-building-loses-some-of-its-charm-by-leaving-home-for-season-6"
+          },
+          {
+            "name": "Cinefilos (RT-Wert)",
+            "url": "https://cinefilos.it/serie-tv/news/only-murders-in-the-building-6-record-negativo-734305"
+          },
+          {
+            "name": "JustWatch",
+            "url": "https://www.justwatch.com/us/tv-show/only-murders-in-the-building"
+          }
+        ],
+        "tier": "top",
+        "title": "Only Murders in the Building - Staffel 6",
+        "where": "Hulu (USA), Disney+ (international, auch AT/DE); je zwei Folgen am 8. und 15. Dez., danach wöchentlich"
+      },
+      {
+        "blurb": "Andrew Yancy, Ex-Cop und Gesundheitsinspektor auf den Florida Keys, gerät zwischen zwei rivalisierende Gangsterorganisationen, Ausgangspunkt ist ein Restaurant mit dubiosen Nebengeschäften. Die zweite Staffel erzählt eine eigene Geschichte ohne Romanvorlage, John Malkovich stößt als Gegenspieler dazu. Die ersten Kritiken fallen durchwegs positiv aus.",
+        "creator": "Bill Lawrence; mit Vince Vaughn, John Malkovich",
+        "genre": "Krimikomödie",
+        "id": "serien-bad-monkey-s2",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt15203646/"
+        },
+        "reason": "Die neue Staffel holt bisher durchweg positive Kritiken und hält das hohe Niveau der ersten.",
+        "release_date": "2026-12-02",
+        "scores": [
+          {
+            "label": "IMDb",
+            "value": "7,4 · 31k Stimmen"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "100 % (8 Kritiken)"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/tv/bad_monkey/s02"
+          },
+          {
+            "name": "Metacritic Dezember-Preview",
+            "url": "https://www.metacritic.com/pictures/december-2026-tv-preview-harry-potter-frisco-king/"
+          },
+          {
+            "name": "JustWatch",
+            "url": "https://www.justwatch.com/us/tv-show/bad-monkey"
+          }
+        ],
+        "tier": "top",
+        "title": "Bad Monkey (Staffel 2)",
+        "where": "Apple TV (wöchentlich bis 3.2.2027)"
+      },
+      {
+        "blurb": "Percy und seine Freunde müssen erneut in die Welt der griechischen Götter ausrücken, diesmal mit höheren Einsätzen und härteren Kämpfen. Die Staffel gilt als die bisher geschlossenste der Adaption, die Chemie im jungen Ensemble trägt. Gut für gemeinsame Abende mit Fantasy-Lust.",
+        "creator": "Rick Riordan, Jonathan E. Steinberg, Dan Shotz; mit Walker Scobell, Leah Sava Jeffries, Aryan Simhadri",
+        "genre": "Fantasy-Abenteuer, Familie",
+        "id": "serien-percy-jackson-s3",
+        "reason": "Metascore 77 und einhellig gute Kritiken, die bisher stärkste Staffel der Reihe.",
+        "release_date": "2026-11-20",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "77"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "100 % (17 Kritiken)"
+          },
+          {
+            "label": "IMDb",
+            "value": "7,0 · 56k Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/tv/percy_jackson_and_the_olympians/s03"
+          },
+          {
+            "name": "TVLine",
+            "url": "https://tvline.com/2295907/november-2026-tv-schedule-what-to-watch-printable-calendar-premieres-finales-streaming-list/"
+          }
+        ],
+        "tier": "top",
+        "title": "Percy Jackson: Die Serie - Staffel 3",
+        "where": "Disney+"
+      },
+      {
+        "blurb": "Die finale Staffel der britischen Zeitschleifen-Serie: Sozialarbeiterin Lucy Chambers verbündet sich mit ihrem früheren Gegenspieler Gideon, um den Kreislauf endgültig zu durchbrechen. Wer die ersten beiden Staffeln mit ihren verschachtelten Zeitebenen mochte, bekommt hier den Abschluss. Kritiken zur dritten Staffel liegen noch kaum vor, die Serie insgesamt ist bei Publikum und Kritik gut angesehen.",
+        "creator": "Tom Moran; mit Jessica Raine, Peter Capaldi, Nikesh Patel",
+        "genre": "Mystery-Psychothriller",
+        "id": "serien-the-devils-hour-s3",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt14379784/"
+        },
+        "reason": "Die dritte Staffel der düsteren Mysteryserie mit Jessica Raine und Peter Capaldi überzeugt mit einer Serienwertung von 7,6 bei IMDb und zählt zu den stärksten Serienstarts der letzten Wochen.",
+        "release_date": "2026-12-04",
+        "scores": [
+          {
+            "label": "IMDb",
+            "value": "7,6 · 35k Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "serienjunkies.de",
+            "url": "https://www.serienjunkies.de/the-devils-hour/season3.html"
+          },
+          {
+            "name": "TVLine",
+            "url": "https://www.tvline.com/2326472/what-to-watch-week-of-november-29-2026-tv-shows-movies-streaming/"
+          },
+          {
+            "name": "JustWatch",
+            "url": "https://www.justwatch.com/us/tv-show/the-devils-hour"
+          }
+        ],
+        "tier": "top",
+        "title": "The Devil's Hour (Staffel 3)",
+        "where": "Prime Video (5 Folgen auf einmal)"
+      }
+    ]
+  },
+  "label": "11. Nov. bis 11. Dez. 2026",
+  "updated": "2026-12-11"
+}

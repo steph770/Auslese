@@ -1,0 +1,76 @@
+name: Cover und Merkliste aktualisieren
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/editions/**"
+      - "data/levels/**"
+      - "data/meta.json"
+      - "data/cover_overrides.json"
+      - "scripts/**"
+      - ".github/workflows/update.yml"
+  schedule:
+    - cron: "23 5 * * *"    # täglich: Merkliste sichern, fehlende Cover erneut suchen
+    - cron: "53 16 * * 5"   # Freitag kurz vor dem Wochenlauf: Merkliste frisch exportieren
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auslese-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Werkzeuge installieren
+        run: pip install requests
+
+      - name: Übersicht neu bauen
+        run: python scripts/build_index.py
+
+      - name: Cover suchen
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+          BGG_TOKEN: ${{ secrets.BGG_TOKEN }}
+        run: python scripts/covers.py
+
+      - name: Merkliste exportieren
+        if: always()
+        env:
+          AUSLESE_CODE: ${{ secrets.AUSLESE_CODE }}
+        run: python scripts/feedback_export.py
+
+      - name: Ergebnis speichern
+        if: always()
+        run: |
+          git config user.name "auslese-update"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "Keine Änderungen."
+            exit 0
+          fi
+          git commit -m "Cover und Merkliste aktualisiert"
+          for i in 1 2 3 4; do
+            if git push; then
+              echo "Gespeichert."
+              exit 0
+            fi
+            echo "Hochladen fehlgeschlagen (Versuch $i), neuer Versuch …"
+            sleep $((i * 15))
+            if git fetch origin main; then
+              git rebase -X theirs FETCH_HEAD || git rebase --abort || true
+            fi
+          done
+          exit 1

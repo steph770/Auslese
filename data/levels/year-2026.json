@@ -1,0 +1,1298 @@
+{
+  "items": {
+    "brettspiele": [
+      {
+        "blurb": "Raumschiffe bauen, Routen planen, Passagiere mit unterschiedlichen Vorlieben umwerben und möglichst viele Kreuzfahrten losschicken. Gewichtig, aber gut zugänglich, ein Tipp für Freunde Lacerda-artiger Euros.",
+        "creator": "T.K. King, Dennis Northcott, Koltin Thompson",
+        "genre": "Expertenspiel, Worker Placement, 1-4 Pers., 90-120 Min.",
+        "id": "brettspiele-galactic-cruise",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/391137"
+        },
+        "reason": "Der meistprämierte Expertentitel der Saison, auch auf dem Podest des Deutschen Spiele Preises 2026.",
+        "release_date": "2025",
+        "scores": [
+          {
+            "label": "Board Game Quest",
+            "value": "4.5/5"
+          },
+          {
+            "label": "Auszeichnung",
+            "value": "Golden Geek Heavy Game"
+          },
+          {
+            "label": "BGG",
+            "value": "8,3"
+          },
+          {
+            "label": "BGG-Gewicht",
+            "value": "4,0/5"
+          }
+        ],
+        "sources": [
+          {
+            "name": "BoardGameWire",
+            "url": "https://boardgamewire.com/?p=7358"
+          },
+          {
+            "name": "Board Game Quest",
+            "url": "https://www.boardgamequest.com/galactic-cruise-review/"
+          }
+        ],
+        "tier": "top",
+        "title": "Galactic Cruise",
+        "where": "Kinson Key Games (dt. PD-Verlag)"
+      },
+      {
+        "blurb": "Wigges kompakter Ark-Nova-Nachfolger mit Plättchenmarkt, aufwertbaren Aktionskarten und Artenschutzzielen. Etwa 20 Minuten pro Person.",
+        "creator": "Mathias Wigge",
+        "genre": "Kennerspiel, Plättchen-Draft, 1-5 Pers., 40-100 Min.",
+        "id": "brettspiele-artengarten",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/441696"
+        },
+        "reason": "Gewinner des Deutschen Spiele Preises 2026.",
+        "release_date": "2026-10-21",
+        "scores": [
+          {
+            "label": "Auszeichnung",
+            "value": "Deutscher Spiele Preis 2026"
+          },
+          {
+            "label": "BGG",
+            "value": "7,7"
+          },
+          {
+            "label": "BGG-Gewicht",
+            "value": "2,8/5"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Abenteuer Brettspiele",
+            "url": "https://www.abenteuer-brettspiele.de/brettspiel-news/deutscher-spiele-preis-2026"
+          },
+          {
+            "name": "Opinionated Gamers",
+            "url": "https://opinionatedgamers.com/2026/07/15/dale-yu-review-of-sanctuary/"
+          }
+        ],
+        "tier": "top",
+        "title": "Sanctuary (Artengarten)",
+        "where": "Feuerland Spiele / Capstone Games"
+      },
+      {
+        "blurb": "Plättchen auf einer Hexkarte des postapokalyptischen Schottland: Höfe punkten über Linien, Siedlungen über Mehrheiten, Burgen lassen sich erobern und wieder verlieren. Einfache Regeln, harte Entscheidungen.",
+        "creator": "Reiner Knizia",
+        "genre": "Kennerspiel, Plättchenlegen, 2-4 Pers., 45-60 Min.",
+        "id": "brettspiele-rebirth",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/417197"
+        },
+        "reason": "Kennerspiel des Jahres 2026.",
+        "release_date": "2026",
+        "scores": [
+          {
+            "label": "Auszeichnung",
+            "value": "Kennerspiel 2026"
+          },
+          {
+            "label": "Roll to Review",
+            "value": "4.5/5"
+          },
+          {
+            "label": "BGG",
+            "value": "7,8"
+          },
+          {
+            "label": "BGG-Gewicht",
+            "value": "2,0/5"
+          }
+        ],
+        "search_title": "Rebirth",
+        "sources": [
+          {
+            "name": "BoardGameWire",
+            "url": "https://boardgamewire.com/index.php/2026/07/13/jinxo-wins-2026-spiel-des-jahres-rebirth-secures-historic-triple-for-reiner-knizia/"
+          },
+          {
+            "name": "Roll to Review",
+            "url": "https://rolltoreview.com/rebirth-game-review/"
+          }
+        ],
+        "tier": "top",
+        "title": "Rebirth: Aufbruch in eine neue Zeit",
+        "where": "Frosted Games / Mighty Boards"
+      },
+      {
+        "blurb": "Ein Expertenspiel über die Erfindung des ersten Computers, mit alternativer Geschichte rund um Ada Lovelace. Pflichtlektüre für schwere Euro-Runden.",
+        "creator": "Toni López",
+        "genre": "Expertenspiel, Würfel/Industrie, 1-4 Pers., 90-120 Min.",
+        "id": "brettspiele-adas-dream",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/413469"
+        },
+        "reason": "Sieger des Diamant d'Or 2026, des wichtigsten französischen Jurypreises für Expertenspiele.",
+        "release_date": "2026",
+        "scores": [
+          {
+            "label": "Auszeichnung",
+            "value": "Diamant d'Or 2026"
+          },
+          {
+            "label": "BGG",
+            "value": "8,0"
+          },
+          {
+            "label": "BGG-Gewicht",
+            "value": "3,9/5"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Ludum",
+            "url": "https://www.ludum.fr/blog/actualites/vitalite-du-jeu-expert-diamant-d-or-et-la-revolution-du-mind-spielepreis"
+          },
+          {
+            "name": "Dice Tower",
+            "url": "https://dicetower.com/review/adas-dream-review-compu-pu-pu-pu-puter-games"
+          }
+        ],
+        "tier": "top",
+        "title": "Ada's Dream",
+        "where": "Alley Cat Games"
+      },
+      {
+        "blurb": "Der SETI-Autor und Vlaada Chvátil bringen das Rollenspiel als großes Erkundungsspiel auf den Tisch. Die Schachtel ist teuer und die Partien sind lang, dafür sah der französische Blog Gus&Co nach dem Messetest das Zeug zum besten Vertreter seines Genres. Ein Kandidat für einen ganzen Spieleabend der Vierer-Runde.",
+        "creator": "Tomáš Holek, Vlaada Chvátil",
+        "genre": "Expertenspiel, Erkundung und Abenteuer im mittelalterlichen Böhmen, 1-4 Pers., ca. 2-5 Std.",
+        "id": "brettspiele-kingdom-come-deliverance",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/473897"
+        },
+        "reason": "BGG 8,7 bei Gewicht 4,0, das am höchsten bewertete Expertenspiel des Essen-Jahrgangs 2026.",
+        "release_date": "2026-10",
+        "scores": [
+          {
+            "label": "BGG",
+            "value": "8,7"
+          },
+          {
+            "label": "BGG-Gewicht",
+            "value": "4,0/5"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Gus&Co (Essen Tag 2)",
+            "url": "https://gusandco.net/2026/10/25/essen-2026-jour-2/"
+          },
+          {
+            "name": "GameStar",
+            "url": "https://www.gamestar.de/artikel/kingdom-come-deliverance-brettspiel,3455711.html"
+          },
+          {
+            "name": "Board Game Oracle",
+            "url": "https://www.boardgameoracle.com/boardgame/price/IW1yjN6kXd/kingdom-come-deliverance-the-board-game"
+          }
+        ],
+        "tier": "top",
+        "title": "Kingdom Come: Deliverance - The Board Game",
+        "where": "Czech Games Edition (englische Ausgabe, ca. 150 Euro; deutsche Ausgabe bei HeidelBÄR folgt)"
+      },
+      {
+        "blurb": "Der Nachfolger von Hegemony: USA, China, EU und Russland ringen um Verbündete, militärische Präsenz in sieben Regionen und Punkte, mit Deckbau in der Forschungsphase. Zu viert eher vier bis fünf Stunden.",
+        "creator": "Vangelis Bagiartakis, Varnavas Timotheou",
+        "genre": "Konfliktspiel, Area Control/Deckbau, 2-4 Pers., 120-180 Min.",
+        "id": "brettspiele-world-order",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/403150"
+        },
+        "reason": "Auf der Board-Game-Quest-Liste der besten Spiele 2026, die naheliegende Wahl für Hegemony-Fans.",
+        "release_date": "2026",
+        "scores": [
+          {
+            "label": "Meeple Mountain",
+            "value": "4.0/5"
+          },
+          {
+            "label": "BGG",
+            "value": "8,1"
+          },
+          {
+            "label": "BGG-Gewicht",
+            "value": "3,8/5"
+          }
+        ],
+        "search_title": "World Order",
+        "sources": [
+          {
+            "name": "Meeple Mountain",
+            "url": "https://www.meeplemountain.com/reviews/world-order/"
+          },
+          {
+            "name": "Board Game Quest",
+            "url": "https://www.boardgamequest.com/the-best-board-games-of-2026-so-far/"
+          }
+        ],
+        "tier": "top",
+        "title": "World Order: A Race to Global Hegemony",
+        "where": "Hegemonic Project Games"
+      },
+      {
+        "blurb": "Zwei Königinnen rennen durchs Wunderland, und wer welche Figur auf dem Schachbrett bewegt, entscheiden die ausgespielten Karten. Deckbau, Draft und vier Minispiele rund um Alice greifen eng ineinander, wechselnde Wertungsplättchen sorgen für Abwechslung. Auf der SPIEL der meistumlagerte Titel mit langen Schlangen und schnell vergriffenen Exemplaren.",
+        "creator": "Héctor Carrión, David Heras",
+        "genre": "Expertenspiel, Deckbau und Draft auf Schachbrett, 1-4 Pers., ca. 30-120 Min.",
+        "id": "brettspiele-queen-alice",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/456236"
+        },
+        "reason": "Gehört mit BGG 8,4 und begeisterten Erstkritiken zu den am höchsten gehandelten Expertenspielen der SPIEL 2026.",
+        "release_date": "2026-10",
+        "scores": [
+          {
+            "label": "Opinionated Gamers",
+            "value": "I love it!"
+          },
+          {
+            "label": "BGG",
+            "value": "8,2"
+          },
+          {
+            "label": "BGG-Gewicht",
+            "value": "3,9/5"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Opinionated Gamers",
+            "url": "https://opinionatedgamers.com/2026/10/29/queen-alice/"
+          },
+          {
+            "name": "Opinionated Gamers (Essen-Bericht)",
+            "url": "https://opinionatedgamers.com/2026/10/24/simons-friday-essen-report/"
+          },
+          {
+            "name": "Board Game Oracle",
+            "url": "https://www.boardgameoracle.com/boardgame/price/guWTk8bqOF/queen-alice"
+          }
+        ],
+        "tier": "top",
+        "title": "Queen Alice",
+        "where": "Combo Games"
+      },
+      {
+        "blurb": "Kooperativ mit wenig Information gemeinsam Uhren bestücken. Clever, schnell erklärt und sehr schön gestaltet, eine leichte Perle zwischen zwei schweren Partien.",
+        "creator": "Alexi Piovesan, Julien Prothière",
+        "genre": "Kooperatives Kartenspiel",
+        "id": "brettspiele-take-time",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/440540"
+        },
+        "reason": "Österreichs Spiel der Spiele 2026.",
+        "release_date": "2026",
+        "scores": [
+          {
+            "label": "Auszeichnung",
+            "value": "Spiel der Spiele 2026"
+          },
+          {
+            "label": "BGG",
+            "value": "7,8"
+          },
+          {
+            "label": "BGG-Gewicht",
+            "value": "1,8/5"
+          }
+        ],
+        "sources": [
+          {
+            "name": "spielbox",
+            "url": "https://spielbox.de/preise-auszeichnungen/1365-oesterreichischer-spielepreis-2026-die-gewinner-the-winners"
+          }
+        ],
+        "tier": "top",
+        "title": "Take Time",
+        "where": "Libellud"
+      }
+    ],
+    "filme": [
+      {
+        "blurb": "Die Doku über Elizabeth Holmes kurz vor dem Gefängnis wächst sich zu einer Reflexion über Inszenierung und Wahrheit aus.",
+        "creator": "Nathan Fielder, Lance Oppenheim",
+        "genre": "Dokumentarfilm",
+        "id": "filme-you-can-see-everything",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt45368240/"
+        },
+        "reason": "Spitzenreiter beim Metascore unter allen bereits gestarteten Filmen des Jahres.",
+        "release_date": "2026-10-16",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "97"
+          },
+          {
+            "label": "IMDb",
+            "value": "9,0 · 31k Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/movie/you-can-see-everything/"
+          },
+          {
+            "name": "FM4",
+            "url": "https://fm4.orf.at/story/filmflimmern261026-100"
+          }
+        ],
+        "tier": "top",
+        "title": "You Can See Everything",
+        "where": "Kino (USA), Kinostart Österreich 4.12.2026"
+      },
+      {
+        "blurb": "Das 1972 gedrehte Treffen der Harlem-Renaissance-Generation, endlich vollendet. Ein seltenes Gespräch über Kunst, Herkunft und Weitergabe.",
+        "creator": "David Greaves, Liani Greaves, William Greaves",
+        "genre": "Dokumentarfilm",
+        "id": "filme-once-upon-a-time-in-harlem",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt39163347/"
+        },
+        "reason": "Zweithöchster Metascore 2026, ohne eine negative Kritik.",
+        "release_date": "2026-10-16",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "96"
+          },
+          {
+            "label": "IMDb",
+            "value": "7,1 · 45 Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/movie/once-upon-a-time-in-harlem/"
+          }
+        ],
+        "tier": "top",
+        "title": "Once Upon a Time in Harlem",
+        "where": "Kino (USA)"
+      },
+      {
+        "blurb": "Zwei Ehepaare, deren Leben sich bei einem Dokumentarfilmdreh verschränken. Lee Chang-dong lässt sich viel Zeit, die Spannung kommt leise.",
+        "creator": "Lee Chang-dong",
+        "genre": "Drama, Romanze",
+        "id": "filme-possible-love",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt37803364/"
+        },
+        "reason": "Bestbewerteter Spielfilm des Jahres, preisgekrönt in Venedig.",
+        "release_date": "2026-10-22",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "95"
+          },
+          {
+            "label": "IMDb",
+            "value": "7,8 · 3,2k Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/movie/possible-love/"
+          }
+        ],
+        "tier": "top",
+        "title": "Possible Love",
+        "where": "Kino (DE ab 22.10.), ab 6.11. auf Netflix"
+      },
+      {
+        "blurb": "Ross McElwee sichtet Jahrzehnte an Familienaufnahmen nach dem Tod seines Sohnes. Ein zutiefst persönlicher Film über Verlust und darüber, was eine Kamera festhält.",
+        "creator": "Ross McElwee",
+        "genre": "Dokumentarfilm, Essayfilm",
+        "id": "filme-remake",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt37660544/"
+        },
+        "reason": "Ein Alterswerk mit Spitzenwertung.",
+        "release_date": "2026-07-10",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "94"
+          },
+          {
+            "label": "IMDb",
+            "value": "7,7 · 285 Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/movie/remake/"
+          }
+        ],
+        "tier": "top",
+        "title": "Remake",
+        "where": "Kino (USA)"
+      },
+      {
+        "blurb": "Eine Familie zieht Ende der 1990er nach Vancouver Island, wo das Verhalten des ältesten Sohnes alle gefährdet. Jahre später rollt die jüngere Schwester die Ereignisse neu auf.",
+        "creator": "Sophy Romvari",
+        "genre": "Drama",
+        "id": "filme-blue-heron",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt32252801/"
+        },
+        "reason": "Bestbewertetes Spielfilmdebüt des Jahres.",
+        "release_date": "2026-04-17",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "92"
+          },
+          {
+            "label": "IMDb",
+            "value": "7,1 · 3,9k Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/movie/blue-heron/"
+          }
+        ],
+        "tier": "top",
+        "title": "Blue Heron",
+        "where": "Kino (USA)"
+      },
+      {
+        "blurb": "Ein alter Ginkgo im Botanischen Garten Marburg verbindet Menschen aus drei Epochen, darunter Tony Leung und Luna Wedler. Ein ruhiger, poetischer Film darüber, wie Pflanzen wahrnehmen.",
+        "creator": "Ildikó Enyedi",
+        "genre": "Drama",
+        "id": "filme-silent-friend",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt27811632/"
+        },
+        "reason": "Einer der bestbewerteten europäischen Spielfilme des Jahres.",
+        "release_date": "2026-01-15",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "90"
+          },
+          {
+            "label": "IMDb",
+            "value": "7,3 · 3,8k Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "kino.de",
+            "url": "https://www.kino.de/film/silent-friend/"
+          }
+        ],
+        "tier": "top",
+        "title": "Silent Friend (Stille Freundin)",
+        "where": "Kino (DE-Start 15.01.2026)"
+      },
+      {
+        "blurb": "Bereits im 30-Tage-Stand vertreten.",
+        "creator": "Rachel Szor, Yuval Abraham",
+        "genre": "Dokumentarfilm",
+        "id": "filme-naza",
+        "reason": "Mit Metascore 93 und starker IMDb-Wertung eine der am besten bewerteten Dokumentationen des Jahres.",
+        "release_date": "2026-09-30",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "93"
+          },
+          {
+            "label": "IMDb",
+            "value": "8,3 · 6,6k Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/browse/movie/all/all/current-year/metascore/"
+          },
+          {
+            "name": "JustWatch",
+            "url": "https://www.justwatch.com/us/movie/naza"
+          }
+        ],
+        "tier": "top",
+        "title": "NAZA",
+        "where": "Kino (USA)"
+      },
+      {
+        "blurb": "Nolan verfilmt Homers Irrfahrt als monumentales IMAX-Spektakel und bringt Blockbuster-Wucht mit ernsthaftem Erzählen zusammen.",
+        "creator": "Christopher Nolan",
+        "genre": "Fantasy, Epos",
+        "id": "filme-the-odyssey",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt33764258/"
+        },
+        "reason": "Bestbewerteter Großfilm des Jahres.",
+        "release_date": "2026-07-16",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "88"
+          },
+          {
+            "label": "IMDb",
+            "value": "8,4 · 534k Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/movie/the-odyssey-2026/"
+          }
+        ],
+        "tier": "top",
+        "title": "The Odyssey (Die Odyssee)",
+        "where": "Kino (DE-Start 16.07.2026)"
+      }
+    ],
+    "musik": [
+      {
+        "blurb": "Live mit Band in New Jersey eingespielt, mit Druck, Spontaneität und Thompsons Gitarre im Mittelpunkt. Ein Fest für britischen Folk-Rock und erzählende Songs.",
+        "creator": "Richard Thompson",
+        "genre": "Folk-Rock, Singer-Songwriter",
+        "id": "musik-richard-thompson-hippies-thugs-and-heroes",
+        "reason": "Höchster Metascore aller neuen Studioalben 2026 mit mehr als einer Handvoll Kritiken.",
+        "release_date": "2026-10-16",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "92"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/music/hippies-thugs-and-heroes/richard-thompson/"
+          }
+        ],
+        "tier": "top",
+        "title": "Hippies, Thugs and Heroes",
+        "where": "New West Records"
+      },
+      {
+        "blurb": "Ihr erstes Soloalbum seit „Punisher“, mit Gästen wie Julien Baker, Lucy Dacus und Bo Burnham. Bittersüße Zeilen in üppigeren Arrangements, das Indie-Album des Sommers.",
+        "creator": "Phoebe Bridgers",
+        "genre": "Indie-Rock, Singer-Songwriter",
+        "id": "musik-phoebe-bridgers-lost-weekend",
+        "reason": "21 von 22 Kritiken positiv, außerdem in der Mojo-Halbjahresliste.",
+        "release_date": "2026-08-14",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "91"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/music/lost-weekend/phoebe-bridgers/"
+          }
+        ],
+        "tier": "top",
+        "title": "Lost Weekend",
+        "where": "Dead Oceans"
+      },
+      {
+        "blurb": "Souverän zwischen R&B, Pop und Clubsound, produziert unter anderem von Arca und Machinedrum. Selbstbewusst und tanzbar.",
+        "creator": "Tinashe",
+        "genre": "R&B, Pop, Club",
+        "id": "musik-tinashe-popstar",
+        "reason": "Bestbewertetes R&B- und Popalbum des Jahres auf Metacritic.",
+        "release_date": "2026-09-25",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "91"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/music/popstar/tinashe/"
+          }
+        ],
+        "tier": "top",
+        "title": "Popstar",
+        "where": "Atlantic"
+      },
+      {
+        "blurb": "Produziert von T Bone Burnett, mit Gästen wie Alison Krauss und Del McCoury. Bluegrass-Tradition mit großem Songwriting, auch ein guter Einstieg für Genre-Neulinge.",
+        "creator": "Billy Strings",
+        "genre": "Bluegrass, Americana",
+        "id": "musik-billy-strings-so-much-for-goodbyes",
+        "reason": "Alle sieben Kritiken positiv, darunter die Höchstwertung des Guardian.",
+        "release_date": "2026-08-28",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "90"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/music/so-much-for-goodbyes/billy-strings/"
+          }
+        ],
+        "tier": "top",
+        "title": "So Much for Goodbyes",
+        "where": "Reprise"
+      },
+      {
+        "blurb": "Live eingespielte Instrumente geben Staples' trockenem, scharfsinnigem Rap einen warmen, organischen Rahmen. Pflichtprogramm für Hip-Hop-Hörer, gut zugänglich für Neulinge.",
+        "creator": "Vince Staples",
+        "genre": "Hip-Hop",
+        "id": "musik-vince-staples-cry-baby",
+        "reason": "15 ausschließlich positive Kritiken und in den Halbjahreslisten von Slant und Flood.",
+        "release_date": "2026-06-05",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "88"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/music/cry-baby/vince-staples/"
+          }
+        ],
+        "tier": "top",
+        "title": "Cry Baby",
+        "where": "Loma Vista"
+      },
+      {
+        "blurb": "Die Geschichte einer zurückgezogenen Frau, die nur in ihren eigenen vier Wänden frei ist, mit Tourband und Orchester. Wächst beim mehrmaligen Hören.",
+        "creator": "Mitski",
+        "genre": "Art-Pop, Americana",
+        "id": "musik-mitski-nothings-about-to-happen-to-me",
+        "reason": "Auf den Halbjahreslisten von Slant, Flood und Euronews, 87 Punkte aus 20 Kritiken.",
+        "release_date": "2026-02-27",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "87"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Nothing%27s_About_to_Happen_to_Me"
+          }
+        ],
+        "tier": "top",
+        "title": "Nothing's About to Happen to Me",
+        "where": "Dead Oceans"
+      },
+      {
+        "blurb": "Neun dicht gepackte Popsongs, die mit 2000er-R&B, Brostep und Fahrstuhlmusik spielen und um Begehren und Uneindeutigkeit kreisen. Ein Album voller Haken und Ideen, das bei jedem Hören neue Details zeigt.",
+        "creator": "underscores",
+        "genre": "Pop, Hyperpop, R&B",
+        "id": "musik-underscores-u",
+        "reason": "In fast allen Jahreslisten weit oben: Platz 4 bei The Line of Best Fit, 5 bei NPR und Stereogum, 7 bei The Ringer; Metascore 89.",
+        "release_date": "2026-03",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "89"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://legacy.prod.metacritic.com/music/u/underscores"
+          },
+          {
+            "name": "NPR Music Best Albums 2026",
+            "url": "https://www.kuow.org/npr-news/2026-12-07/npr-musics-26-best-albums-of-2026"
+          },
+          {
+            "name": "The Line of Best Fit",
+            "url": "https://www.thelineofbestfit.com/features/articles/2026-best-albums-ranked"
+          }
+        ],
+        "tier": "top",
+        "title": "U",
+        "where": "Streaming, Vinyl"
+      },
+      {
+        "blurb": "Das Solodebüt der Lankum-Sängerin versammelt traditionelle Lieder über das Leid von Frauen, darunter die Mordballade \"Down in the Willow Garden\" und \"Hares on the Mountain\". Langsame Tempi, lange Bordunklänge und rund zehn selbst gespielte Instrumente tragen eine Stimme, die hier überraschend sanft und tröstlich klingt. Peat selbst nennt als Ziel eine etwas dunklere Version von Enya.",
+        "creator": "Radie Peat",
+        "genre": "Folk, Drone-Folk",
+        "id": "musik-radie-peat-no-human-tongue-can-tell",
+        "links": {
+          "metacritic": "https://www.metacritic.com/music/no-human-tongue-can-tell/radie-peat/"
+        },
+        "reason": "Mit Metascore 90 eines der bestbewerteten Alben des Jahres, ein dunkles und zugleich tröstliches Folk-Solodebüt der Lankum-Sängerin.",
+        "release_date": "2026-11-13",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "90"
+          },
+          {
+            "label": "Line of Best Fit",
+            "value": "8/10"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/music/no-human-tongue-can-tell/radie-peat/"
+          },
+          {
+            "name": "The Line of Best Fit",
+            "url": "https://www.thelineofbestfit.com/albums/radie-peat-makes-a-home-in-other-womens-sorrow-on-no-human-tongue-can-tell"
+          }
+        ],
+        "tier": "top",
+        "title": "No Human Tongue Can Tell",
+        "where": "Streaming, Vinyl/CD"
+      }
+    ],
+    "ps5": [
+      {
+        "blurb": "Als Hexenprinzessin Melinoë kämpfst du dich immer wieder durch die Unterwelt, um Chronos zu stürzen. Kampf, Musik und Erzählung greifen perfekt ineinander.",
+        "creator": "Supergiant Games",
+        "genre": "Action-Roguelite",
+        "id": "ps5-hades-ii",
+        "reason": "Das bestbewertete PS5-Spiel des Jahres, auf der Konsole seit April 2026.",
+        "release_date": "2026-04-14",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "94"
+          },
+          {
+            "label": "OpenCritic",
+            "value": "94"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/hades-ii/"
+          }
+        ],
+        "tier": "top",
+        "title": "Hades II",
+        "where": "Supergiant Games"
+      },
+      {
+        "blurb": "Der Rollenspiel-Klassiker mit beiden Erweiterungen und überarbeiteter Technik. Viele Dutzend Stunden voller dichter Nebenquests und moralischer Grauzonen.",
+        "creator": "CD Projekt Red",
+        "genre": "Open-World-Rollenspiel",
+        "id": "ps5-the-witcher-3-wild-hunt-remastered",
+        "reason": "Remaster mit Höchstwertungen und 100 Prozent Empfehlungsquote.",
+        "release_date": "2026-09-29",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "93"
+          },
+          {
+            "label": "OpenCritic",
+            "value": "91"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/the-witcher-3-wild-hunt-remastered/"
+          }
+        ],
+        "tier": "top",
+        "title": "The Witcher 3: Wild Hunt - Remastered",
+        "where": "CD Projekt"
+      },
+      {
+        "blurb": "Estelle reist durch das Königreich Liberl, um Joshua zu finden. Das Remake erzählt eine große Geschichte mit viel Herz und taktischem Rundenkampf.",
+        "creator": "Falcom",
+        "genre": "JRPG",
+        "id": "ps5-trails-in-the-sky-2nd-chapter",
+        "reason": "Das bestbewertete Trails-Spiel aller Zeiten.",
+        "release_date": "2026-09-17",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "90"
+          },
+          {
+            "label": "OpenCritic",
+            "value": "92"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/trails-in-the-sky-2nd-chapter/"
+          }
+        ],
+        "tier": "top",
+        "title": "Trails in the Sky 2nd Chapter",
+        "where": "GungHo"
+      },
+      {
+        "blurb": "Als Maus Mina gräbst du dich unter Fallen und Gegnern hindurch und rettest eine verfluchte Insel. Liebevolle Pixelkunst, knackige Bosse, viele Geheimnisse, vom Team hinter Shovel Knight.",
+        "creator": "Yacht Club Games",
+        "genre": "Action-Abenteuer",
+        "id": "ps5-mina-the-hollower",
+        "reason": "Retro-Abenteuer mit durchgehend begeisterten Kritiken.",
+        "release_date": "2026-05-29",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "91"
+          },
+          {
+            "label": "OpenCritic",
+            "value": "91"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/mina-the-hollower/"
+          }
+        ],
+        "tier": "top",
+        "title": "Mina the Hollower",
+        "where": "Yacht Club Games"
+      },
+      {
+        "blurb": "Mit Freunden eine weite offene Welt erkunden und gemeinsam Rätsel lösen. Vom Studio hinter Untitled Goose Game, entspannt, auch einfaches Herumhängen zählt.",
+        "creator": "House House",
+        "genre": "Koop-Erkundungsspiel",
+        "id": "ps5-big-walk",
+        "reason": "Die Indie-Überraschung des Jahres. Bei den Game Awards 2026 unter anderem als bestes Indie-Spiel ausgezeichnet.",
+        "release_date": "2026-08-04",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "91"
+          },
+          {
+            "label": "OpenCritic",
+            "value": "89"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/big-walk/"
+          }
+        ],
+        "tier": "top",
+        "title": "Big Walk",
+        "where": "Panic Inc."
+      },
+      {
+        "blurb": "Abwechselnd als FBI-Analystin Grace Ashcroft und Leon S. Kennedy, deren Wege und Spielstile sich verschränken. Schrecken und Action gut ausbalanciert.",
+        "creator": "Capcom",
+        "genre": "Survival-Horror",
+        "id": "ps5-resident-evil-requiem",
+        "reason": "Der große Horror-Hit des Jahres, auch beim Publikum.",
+        "release_date": "2026-02-27",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "89"
+          },
+          {
+            "label": "OpenCritic",
+            "value": "89"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/resident-evil-requiem/"
+          }
+        ],
+        "tier": "top",
+        "title": "Resident Evil Requiem",
+        "where": "Capcom"
+      },
+      {
+        "blurb": "Mit einem schwerkraftlosen Zug machst du Ollies, Kickflips und Grinds durch japanische Städte und jagst Highscores. Herrlich verrückt, im Geist von Tony Hawk.",
+        "creator": "Undercoders",
+        "genre": "3D-Plattformer",
+        "id": "ps5-denshattack",
+        "reason": "Die originellste Spielidee des Jahres mit starken Wertungen.",
+        "release_date": "2026-07-15",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "88"
+          },
+          {
+            "label": "OpenCritic",
+            "value": "87"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/denshattack/"
+          }
+        ],
+        "tier": "top",
+        "title": "Denshattack!",
+        "where": "Fireshine Games"
+      },
+      {
+        "blurb": "Jason und Lucia geraten im sonnigen Bundesstaat Leonida rund um Vice City in eine kriminelle Verschwörung. Rockstar liefert eine enorm dichte, satirisch überzeichnete Spielwelt mit zwei verwobenen Hauptfiguren. Die Fachpresse überschlägt sich, der Metascore zieht mit dem bisherigen Rekord gleich.",
+        "creator": "Rockstar Games",
+        "genre": "Open-World-Action",
+        "id": "ps5-grand-theft-auto-vi",
+        "links": {
+          "metacritic": "https://www.metacritic.com/game/grand-theft-auto-vi/"
+        },
+        "reason": "Mit Metascore 99 und OpenCritic 98 das bestbewertete Spiel des Jahres und ein Maßstab für offene Spielwelten. Spiel des Jahres bei den Game Awards 2026.",
+        "release_date": "2026-11-19",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "99"
+          },
+          {
+            "label": "OpenCritic",
+            "value": "98"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/grand-theft-auto-vi/"
+          },
+          {
+            "name": "OpenCritic",
+            "url": "https://opencritic.com/game/15398/-/reviews"
+          },
+          {
+            "name": "PlayStation",
+            "url": "https://www.playstation.com/games/grand-theft-auto-vi"
+          }
+        ],
+        "tier": "top",
+        "title": "Grand Theft Auto VI",
+        "where": "Rockstar Games (PS5, Xbox Series X|S)"
+      }
+    ],
+    "serien": [
+      {
+        "blurb": "Jede Staffel erzählt eine einzige Schicht in einer Notaufnahme in Pittsburgh, nahezu in Echtzeit. Realistisch, atemlos und mit großem Respekt für die Menschen, die dort arbeiten.",
+        "creator": "R. Scott Gemmill, John Wells, Noah Wyle",
+        "genre": "Krankenhausdrama",
+        "id": "serien-the-pitt-s2",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt31938062/"
+        },
+        "reason": "Gemeinsam mit The Lowdown höchster Metascore 2026 und auf den Bestenlisten von SlashFilm und TVLine.",
+        "release_date": "2026-01-08",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "92"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "99%"
+          },
+          {
+            "label": "IMDb",
+            "value": "8,9 · 177k Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/browse/tv/all/all/current-year/"
+          },
+          {
+            "name": "SlashFilm",
+            "url": "https://www.slashfilm.com/2168223/best-tv-shows-2026/"
+          }
+        ],
+        "tier": "top",
+        "title": "The Pitt (Staffel 2)",
+        "where": "HBO Max"
+      },
+      {
+        "blurb": "Fast zehn Jahre nach dem Vorgänger taucht die BBC wieder ab: fünf Folgen widmen sich je einem Lebensraum von Tropenmeer bis Tiefsee, die sechste dem Schutz der Ozeane. Vier Jahre Drehzeit und neue Kameratechnik liefern Bilder, die man so noch nicht gesehen hat, und David Attenborough spricht mit 100 Jahren den Kommentar. Höchster Metascore der Woche.",
+        "creator": "BBC Natural History Unit (Koproduktion mit ZDF und France Télévisions); Erzähler David Attenborough",
+        "genre": "Naturdoku, 6 Folgen",
+        "id": "serien-blue-planet-iii",
+        "links": {
+          "metacritic": "https://www.metacritic.com/tv/blue-planet-iii/"
+        },
+        "reason": "Höchster Metascore aller Serienstarts im Herbst, ein Naturfilm-Ereignis mit enormem Aufwand.",
+        "release_date": "2026-11-01",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "93"
+          },
+          {
+            "label": "IMDb",
+            "value": "9,4 · 108 Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/tv/blue-planet-iii/"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Blue_Planet_III"
+          },
+          {
+            "name": "JustWatch UK",
+            "url": "https://www.justwatch.com/uk/tv-series/blue-planet-iii"
+          }
+        ],
+        "tier": "top",
+        "title": "Blue Planet III",
+        "where": "BBC One / BBC iPlayer (UK); USA erst ab 23. Jan. 2027 auf BBC America und AMC+; DE/AT-Termin noch offen"
+      },
+      {
+        "blurb": "Ethan Hawke ermittelt wieder als kauziger Buchhändler und Amateur-Journalist in Tulsa. Lässige Noir-Stimmung trifft auf trockenen Humor.",
+        "creator": "Sterlin Harjo; mit Ethan Hawke",
+        "genre": "Krimi-Komödie, Southern Noir",
+        "id": "serien-the-lowdown-s2",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt31289994/"
+        },
+        "reason": "Teilt sich mit The Pitt den höchsten Metascore des Jahres.",
+        "release_date": "2026-10-14",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "92"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "100%"
+          },
+          {
+            "label": "IMDb",
+            "value": "7,3 · 12k Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/tv/the_lowdown_2025/s02"
+          }
+        ],
+        "tier": "top",
+        "title": "The Lowdown (Staffel 2)",
+        "where": "FX/Hulu (USA), Disney+ (DACH)"
+      },
+      {
+        "blurb": "Diplomatie, Krisenmanagement und Ehekrieg in London, mit Keri Russell in Bestform.",
+        "creator": "Debora Cahn; mit Keri Russell",
+        "genre": "Politthriller, Drama",
+        "id": "serien-the-diplomat-s4",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt17491088/"
+        },
+        "reason": "Platz 3 im Metascore-Jahresranking.",
+        "release_date": "2026-10-15",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "90"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "96%"
+          },
+          {
+            "label": "IMDb",
+            "value": "8,1 · 108k Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/tv/the_diplomat/s04"
+          }
+        ],
+        "tier": "top",
+        "title": "The Diplomat (Staffel 4)",
+        "where": "Netflix"
+      },
+      {
+        "blurb": "Komikerin Deborah Vance kehrt mit ihrer Autorin Ava nach Las Vegas zurück, um ihr Vermächtnis zu sichern. Ein runder Abschluss der bissigen Comedy über zwei ungleiche Frauen.",
+        "creator": "Lucia Aniello, Paul W. Downs; mit Jean Smart, Hannah Einbinder",
+        "genre": "Comedy",
+        "id": "serien-hacks-s5",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt11815682/"
+        },
+        "reason": "Bestbewertete Comedy des Jahres und auf allen großen Bestenlisten.",
+        "release_date": "2026-04-09",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "88"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "97%"
+          },
+          {
+            "label": "IMDb",
+            "value": "8,3 · 71k Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/tv/hacks/s05"
+          },
+          {
+            "name": "TVLine",
+            "url": "https://tvline.com/2183359/2026-best-tv-shows"
+          }
+        ],
+        "tier": "top",
+        "title": "Hacks (Staffel 5, finale Staffel)",
+        "where": "HBO Max"
+      },
+      {
+        "blurb": "Harper Stern und Yasmin Kara-Hanani kämpfen sich weiter durch die rücksichtslose Londoner Finanzwelt. Gelobt als die dunkelste und schärfste Staffel der Serie.",
+        "creator": "Konrad Kay, Mickey Down; mit Myha'la Herrold, Marisa Abela",
+        "genre": "Finanzdrama",
+        "id": "serien-industry-s4",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt7671070/"
+        },
+        "reason": "Metascore 87 sowie Plätze auf den Jahreslisten von SlashFilm und TVLine.",
+        "release_date": "2026-01-11",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "87"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "96%"
+          },
+          {
+            "label": "IMDb",
+            "value": "7,5 · 29k Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/tv/industry/s04"
+          },
+          {
+            "name": "SlashFilm",
+            "url": "https://www.slashfilm.com/2168223/best-tv-shows-2026/"
+          }
+        ],
+        "tier": "top",
+        "title": "Industry (Staffel 4)",
+        "where": "HBO / HBO Max"
+      },
+      {
+        "blurb": "Matthew Rhys spielt den Bürgermeister einer Insel, der nicht an den Fluch glauben will, über den alle anderen tuscheln. Die Serie mischt Lacher und echten Grusel und gilt als eine der originellsten Neuheiten des Jahres.",
+        "creator": "Katie Dippold; Regie u.a. Hiro Murai; mit Matthew Rhys, Kate O'Flynn, Stephen Root",
+        "genre": "Horrorkomödie, Mystery",
+        "id": "serien-widows-bay",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt33332385/"
+        },
+        "reason": "Platz 1 der Jahresliste von The Ringer (8. Dez.) und erster Eintrag bei The Nightly; 98 % bei Rotten Tomatoes, fehlt bisher in der Jahresliste.",
+        "release_date": "2026-04",
+        "scores": [
+          {
+            "label": "IMDb",
+            "value": "8,1 · 107k Stimmen"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "98 %"
+          }
+        ],
+        "sources": [
+          {
+            "name": "The Ringer (Top 10 2026, Platz 1)",
+            "url": "https://theringer.com/2026/12/08/tv/best-tv-shows-2026-top-10-widows-bay-industry-hacks-lowdown-the-pitt"
+          },
+          {
+            "name": "The Nightly (16 beste Serien 2026)",
+            "url": "https://thenightly.com.au/culture/tv/the-16-best-tv-shows-of-2026-c-23260972"
+          },
+          {
+            "name": "JustWatch",
+            "url": "https://www.justwatch.com/us/tv-show/widows-bay"
+          }
+        ],
+        "tier": "top",
+        "title": "Widow's Bay",
+        "where": "Apple TV"
+      },
+      {
+        "blurb": "Ein stiller Mann sucht nach seiner verschwundenen Frau und findet in seinem Schuppen magische Helfer. Britischer Alltagshumor, Melancholie und ein Hauch Fantasy.",
+        "creator": "Mackenzie Crook; mit Pearce Quigley, Michael Palin",
+        "genre": "Fantasy-Tragikomödie",
+        "id": "serien-small-prophets",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt38504111/"
+        },
+        "reason": "Bestbewertete neue Serie des Jahres.",
+        "release_date": "2026-02-09",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "87"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "100%"
+          },
+          {
+            "label": "IMDb",
+            "value": "8,1 · 9,8k Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/tv/small_prophets/s01"
+          }
+        ],
+        "tier": "top",
+        "title": "Small Prophets",
+        "where": "BBC Two (UK), Apple TV (international)"
+      }
+    ]
+  },
+  "label": "Bestes aus 2026",
+  "updated": "2026-12-11",
+  "year": 2026
+}

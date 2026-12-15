@@ -1,0 +1,1139 @@
+{
+  "items": {
+    "brettspiele": [
+      {
+        "blurb": "Pfisters neues Schwergewicht schickt Forschungsteams in einem alternativen Jahr 1971 durch die Antarktis zu einem Meteoritenkrater. Man baut Stationsnetze, zieht Karten einzeln und entscheidet jedes Mal, ob man das Risiko im Eissturm noch weiter treibt, während eingesetzte Figuren Aktionsfelder dauerhaft blockieren. In Essen einer der meistgesuchten Titel, erste Eindrücke loben Risikobalance und Euro-Fortschritt.",
+        "creator": "Alexander Pfister, Peter Prinz",
+        "genre": "Expertenspiel, Worker Placement mit Bag-Building und Push-your-Luck, 1-4 Personen, 120-180 Min.",
+        "id": "brettspiele-minus-60-grad",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/474125"
+        },
+        "release_date": "2026-10",
+        "scores": [
+          {
+            "label": "BGG",
+            "value": "8,3"
+          },
+          {
+            "label": "BGG-Gewicht",
+            "value": "3,7/5"
+          },
+          {
+            "label": "Scoutaktion SPIEL (Fairplay)",
+            "value": "4,1/5"
+          }
+        ],
+        "search_title": "Sixty Below",
+        "sources": [
+          {
+            "name": "OnTabletop: 5 Big Board Games at SPIEL Essen 2026",
+            "url": "https://www.ontabletop.com/board-games/5-big-board-games-spiel-essen-2026/"
+          },
+          {
+            "name": "Board Game Oracle",
+            "url": "https://www.boardgameoracle.com/boardgame/price/37AD084Z2d/60"
+          },
+          {
+            "name": "Gus&Co: Essen 2026 Top 10 Buzz",
+            "url": "https://gusandco.net/2026/10/28/essen-2026-top-10-jeux-buzz/"
+          }
+        ],
+        "tier": "top",
+        "title": "-60° (Sixty Below)",
+        "where": "Nanox Games, im deutschsprachigen Raum über dlp games (deutsche und englische Ausgabe)"
+      },
+      {
+        "blurb": "Vom Autor von Turing Machine: Auf einer Karibikinsel kämpft man entweder für die Krone oder für das Volk, und am Ende gibt es zwei Siegende und zwei Verlierende. Arbeiter werden abwechselnd eingesetzt und wieder abgezogen, die Stärke einer Aktion hängt von der Position ab, und wer sich der Krone verschreibt, punktet ab dann verdeckt. Bei Gus&Co einer der klaren Essen-Favoriten, ideal für eine feste Vierer-Runde mit Lust auf Interaktion.",
+        "creator": "Fabien Gridel",
+        "genre": "Kennerspiel/Expertenspiel, Worker Placement mit Bluff, 2-4 Personen, 60-120 Min.",
+        "id": "brettspiele-tea-and-rum",
+        "release_date": "2026-10",
+        "scores": [
+          {
+            "label": "Scoutaktion SPIEL (Fairplay)",
+            "value": "4,1/5"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Gus&Co: Essen 2026, quatre jeux costauds",
+            "url": "https://gusandco.net/2026/11/05/essen-2026-jeux-strategie/"
+          },
+          {
+            "name": "Kulkmann's Gamebox: SPIEL 2026",
+            "url": "https://boardgame.de/specials/messe/essen26/essen26.htm"
+          },
+          {
+            "name": "Frogames: Tea & Rum",
+            "url": "https://frogames.it/en/products/scheda-tea-rum"
+          }
+        ],
+        "tier": "top",
+        "title": "Tea & Rum",
+        "where": "Captain Games (Vertrieb Asmodee)"
+      },
+      {
+        "blurb": "Mit kleinen Decks und aufrüstbaren Bohr-Mechs taucht man in eine sechsstufige Mine, sammelt Mineralien und Minenplättchen und verkauft oben neue Karten und Upgrades ein. Das Spiel läuft flott und sauber, setzt auf Aktionsketten und knappe Ressourcen und war in Essen einer der meistgespielten CGE-Titel. Kritikpunkte sind wenig Interaktion und begrenzte Langzeitvielfalt.",
+        "creator": "Roman Bednář, Adam Španěl",
+        "genre": "Deckbuilding-Euro, Bergbau, 1-4 Personen, ca. 90 Min. zu viert",
+        "id": "brettspiele-drillers",
+        "release_date": "2026-09",
+        "scores": [
+          {
+            "label": "BGG",
+            "value": "7,8"
+          },
+          {
+            "label": "BGG-Gewicht",
+            "value": "2,7/5"
+          },
+          {
+            "label": "Scoutaktion SPIEL (Fairplay)",
+            "value": "4,0/5"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Meeple Mountain: Drillers Review",
+            "url": "https://www.meeplemountain.com/reviews/drillers/"
+          },
+          {
+            "name": "Opinionated Gamers: Simon W Sunday Report",
+            "url": "https://opinionatedgamers.com/2026/10/26/simon-w-sunday-report-from-essen-spiel-2026/"
+          },
+          {
+            "name": "Board Game Oracle",
+            "url": "https://www.boardgameoracle.com/boardgame/price/ZnU9EcTPbJ/drillers"
+          }
+        ],
+        "tier": "top",
+        "title": "Drillers",
+        "where": "Czech Games Edition"
+      },
+      {
+        "blurb": "Das erste größere Expertenspiel des Caylus-Autors seit Jahren: Jede Person reist im eigenen Tempo durch die Jahreszeiten, Aktionen werden per Holländischer Auktion vergeben. In Essen waren die Demo-Tische schnell ausgebucht, Gus&Co nennt es eine sehr gute Überraschung mit starkem Tempo. Offen bleibt, wie lange die Vielfalt trägt.",
+        "creator": "William Attia",
+        "genre": "Worker Placement mit Auktion und Erkundung, 2-4 Personen, 45-90 Min.",
+        "id": "brettspiele-greylune",
+        "release_date": "2026-10",
+        "scores": [
+          {
+            "label": "BGG",
+            "value": "7,7"
+          },
+          {
+            "label": "BGG-Gewicht",
+            "value": "3,0/5"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Gus&Co: Essen 2026, quatre jeux costauds",
+            "url": "https://gusandco.net/2026/11/05/essen-2026-jeux-strategie/"
+          },
+          {
+            "name": "Board Game Oracle",
+            "url": "https://www.boardgameoracle.com/boardgame/price/ES4it4ddj5/greylune"
+          }
+        ],
+        "tier": "mention",
+        "title": "Greylune",
+        "where": "Sorry We Are French / Pandasaurus Games"
+      },
+      {
+        "blurb": "Im antiken Griechenland errichtet und erhöht man Tempel, und jede Reise kostet einen Stein aus dem eigenen Beutel. Wird ein Tempel geweiht, greift die Macht eines Gottes, von denen pro Partie vier bis sechs im Spiel sind. Kompakt und angespannt, laut Wargamer eher Einstieg als Epos, als schneller Absacker nach dem großen Euro gut geeignet.",
+        "creator": "Trevor Benjamin, Brett J. Gilbert, David Thompson",
+        "genre": "Area Majority mit Bag-Building, 2-4 Personen, 30-60 Min.",
+        "id": "brettspiele-for-the-gods",
+        "release_date": "2026-10",
+        "scores": [
+          {
+            "label": "BGG",
+            "value": "7,2"
+          },
+          {
+            "label": "BGG-Gewicht",
+            "value": "2,3/5"
+          },
+          {
+            "label": "Wargamer",
+            "value": "8/10"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Wargamer: For the Gods Review",
+            "url": "https://www.wargamer.com/for-the-gods/board-game-review"
+          },
+          {
+            "name": "Meeple Mountain: For the Gods Review",
+            "url": "https://www.meeplemountain.com/reviews/for-the-gods/"
+          },
+          {
+            "name": "Board Game Oracle",
+            "url": "https://www.boardgameoracle.com/boardgame/price/C4Sd6PSQIP/for-the-gods"
+          }
+        ],
+        "tier": "mention",
+        "title": "For the Gods!",
+        "where": "Mighty Boards"
+      },
+      {
+        "blurb": "Ein japanischer Stichspiel-Klassiker von 2016 bekommt eine deutsche Ausgabe: Man draftet Karten, sagt Stiche an und legt dabei Würfel, die das Ergebnis beeinflussen. Bei der Fairplay-Scoutaktion in Essen lag es in der Expertenwertung ganz vorne. Eine kompakte Perle für die Kartenspiel-Runde zwischendurch.",
+        "creator": "Yusuke Matsumoto",
+        "genre": "Stichspiel mit Würfeln und Drafting, 3-4 Personen, 45-60 Min.",
+        "id": "brettspiele-nokosu-dice",
+        "release_date": "2026-10",
+        "scores": [
+          {
+            "label": "BGG",
+            "value": "7,5"
+          },
+          {
+            "label": "BGG-Gewicht",
+            "value": "1,9/5"
+          },
+          {
+            "label": "Scoutaktion SPIEL (Fairplay)",
+            "value": "4,4/5"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Gus&Co: Essen 2026 Top 10 Buzz",
+            "url": "https://gusandco.net/2026/10/28/essen-2026-top-10-jeux-buzz/"
+          },
+          {
+            "name": "Board Game Oracle",
+            "url": "https://boardgameoracle.com/boardgame/price/mEoZHpESmQ/nokosu-dice"
+          }
+        ],
+        "tier": "mention",
+        "title": "Nokosu Dice",
+        "where": "Pegasus Spiele (deutsche Ausgabe)"
+      },
+      {
+        "blurb": "Garfield und Kudahl lassen gedraftete Titanen in Duellen aufeinanderprallen, mit offenem Draft und Würfelauswertung. Dale Yu von den Opinionated Gamers hatte es in Essen als spaßige Keilerei auf dem Zettel, auf der BGG-Hotness hielt es sich nach der Messe. Leichtgewicht für den Abend, wenn die Runde unvollständig ist.",
+        "creator": "Richard Garfield, Christian Kudahl",
+        "genre": "Kartenspiel mit Titanen-Draft und Würfeln, 1-5 Personen, 30-45 Min.",
+        "id": "brettspiele-final-titan",
+        "release_date": "2026-10",
+        "scores": [
+          {
+            "label": "BGG",
+            "value": "7,8"
+          },
+          {
+            "label": "BGG-Gewicht",
+            "value": "1,9/5"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Opinionated Gamers: Dale Yu, Wednesday at Essen",
+            "url": "https://opinionatedgamers.com/2026/10/21/dale-yu-report-from-wednesday-at-essen/"
+          },
+          {
+            "name": "Board Game Oracle",
+            "url": "https://www.boardgameoracle.com/boardgame/price/B8_4BBUq-i/final-titan"
+          }
+        ],
+        "tier": "mention",
+        "title": "Final Titan",
+        "where": "Nerdlab Games"
+      }
+    ],
+    "filme": [
+      {
+        "blurb": "Zwei CIA-Leute werden kurz vor dem Putsch in Chile 1973 auf die Osterinsel abgeschoben, angeblich für einen letzten Auftrag. McDonagh mischt seinen typischen bösen Witz mit einem überraschend melancholischen Blick auf zwei alternde Männer, die ahnen, dass sie entsorgt werden. Malkovich und Rockwell als Duo tragen den dialoglastigen Film.",
+        "creator": "Martin McDonagh; mit John Malkovich, Sam Rockwell, Steve Buscemi, Parker Posey",
+        "genre": "Schwarze Agentenkomödie",
+        "id": "filme-wild-horse-nine",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt15799564/",
+          "metacritic": "https://www.metacritic.com/movie/wild-horse-nine/"
+        },
+        "release_date": "2026-11-06",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "78"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "95 %"
+          },
+          {
+            "label": "IMDb",
+            "value": "8,1 · 2,3k Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/movie/wild-horse-nine/"
+          },
+          {
+            "name": "/Film",
+            "url": "https://www.slashfilm.com/2255960/wild-horse-nine-review/"
+          },
+          {
+            "name": "kino.de (DE-Starts November)",
+            "url": "https://www.kino.de/filme/jahre/2026/november/"
+          }
+        ],
+        "tier": "top",
+        "title": "Wild Horse Nine",
+        "where": "Kino (US-Start 6.11., Searchlight); DE-Kinostart 12.11.2026"
+      },
+      {
+        "blurb": "Bobby pendelt über die Westautobahn zwischen Wien und Salzburg, wo ein Freund im Koma liegt, und nimmt unterwegs Fremde mit. Aus den ungeskripteten Gesprächen im Auto entsteht ein leises, oft komisches Bild des heutigen Europa. Nach Berlinale und Grand Prix beim Cinéma du réel jetzt regulär im Kino; FM4 lobt die fast literarische Qualität der Dialoge.",
+        "creator": "Sebastian Brameshuber; mit Bobby Sommer, Paul Schild",
+        "genre": "Roadmovie zwischen Doku und Fiktion",
+        "id": "filme-london",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt39206699/"
+        },
+        "release_date": "2026-11-06",
+        "scores": [],
+        "sources": [
+          {
+            "name": "FM4",
+            "url": "https://fm4.orf.at/story/london-film-100"
+          },
+          {
+            "name": "Filmgarten",
+            "url": "https://www.filmgarten.at/london"
+          }
+        ],
+        "tier": "top",
+        "title": "London",
+        "where": "Kino AT ab 6.11. (Wien: Metro Kinokulturhaus, CEEnema Urania), Verleih Filmgarten"
+      },
+      {
+        "blurb": "Zwei Jahre nach Minus One hat sich Japan halbwegs vom Krieg erholt, bis eine neue Bedrohung die Hoffnung zertrümmert. Yamazaki setzt wieder auf menschliches Drama vor gewaltiger Zerstörung, diesmal noch größer gedacht. Die Kritik ist fast so begeistert wie beim Vorgänger.",
+        "creator": "Takashi Yamazaki; mit Ryunosuke Kamiki, Minami Hamabe",
+        "genre": "Kaiju-Drama",
+        "id": "filme-godzilla-minus-zero",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt34384661/",
+          "metacritic": "https://www.metacritic.com/movie/godzilla-minus-zero/"
+        },
+        "release_date": "2026-11-06",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "73"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "90 %"
+          },
+          {
+            "label": "IMDb",
+            "value": "8,2 · 2,3k Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/m/godzilla_minus_zero"
+          },
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/movie/godzilla-minus-zero/"
+          },
+          {
+            "name": "kino.de",
+            "url": "https://www.kino.de/news/godzilla-minus-zero-bekommt-schon-vor-offiziellem-kinostart-eine-fast-perfekte-rotten-tomatoes-wertung--01M3PCQT1597GGFBQTA4Y25WBT"
+          }
+        ],
+        "tier": "top",
+        "title": "Godzilla Minus Zero",
+        "where": "Kino (US 6.11., GKIDS); DE-Kinostart Anfang November (Plaion Pictures), auch IMAX"
+      },
+      {
+        "blurb": "Farasha stirbt in der Nacht, in der sie Faris auf dem Hamburger Fernsehturm kennenlernt, und darf ihn danach 40 Nächte lang in seinen Träumen besuchen. Akin erzählt eine tragische Liebesgeschichte über Sehnsucht und Vergänglichkeit, zuvor im Wettbewerb von San Sebastián. Filmstarts vergibt 4,5 von 5 Sternen.",
+        "creator": "Fatih Akin; mit Eren M. Güvercin, Mariam Dawoud",
+        "genre": "Fantasy-Liebesdrama",
+        "id": "filme-geister",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt36501204/"
+        },
+        "release_date": "2026-11-05",
+        "scores": [
+          {
+            "label": "Filmstarts",
+            "value": "4,5/5"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Filmstarts",
+            "url": "https://www.filmstarts.de/nachrichten/1000225557.html"
+          },
+          {
+            "name": "kino.de",
+            "url": "https://www.kino.de/film/geister-at--01K71KDM8C3BQJA5SBG9AZSWWC"
+          }
+        ],
+        "tier": "mention",
+        "title": "Geister",
+        "where": "Kino DE ab 5.11. (Warner Bros.); AT-Termin nicht bestätigt"
+      },
+      {
+        "blurb": "Eine junge Frau will raus aus ihrem texanischen Kaff und zieht mit einem Trickbetrüger auf Gaunertour durch den Südosten der USA, auf der Suche nach ihrer Mutter. Schwüler Südstaaten-Thriller mit starker Samara Weaving, der nach Kino- und Digitalstart im Sommer jetzt im Abo landet.",
+        "creator": "Adam Carter Rehmeier; mit Samara Weaving, Kyle Gallner, Kyra Sedgwick",
+        "genre": "Outlaw-Romanze, Crime",
+        "id": "filme-carolina-caroline",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt33365126/"
+        },
+        "release_date": "2026-11-06",
+        "scores": [
+          {
+            "label": "Rotten Tomatoes",
+            "value": "90 %"
+          },
+          {
+            "label": "IMDb",
+            "value": "6,6 · 7,9k Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "What's on Netflix",
+            "url": "https://www.whats-on-netflix.com/news/samara-weaving-and-kyle-gallners-carolina-caroline-sets-netflix-streaming-debut/"
+          },
+          {
+            "name": "JustWatch",
+            "url": "https://www.justwatch.com/us/movie/carolina-caroline"
+          }
+        ],
+        "tier": "mention",
+        "title": "Carolina Caroline",
+        "where": "Netflix (US) ab 6.11."
+      },
+      {
+        "blurb": "Verfilmung von Shida Bazyars gleichnamigem Roman: Drei Freundinnen halten in einem von rechter Feindseligkeit geprägten Alltag zusammen, bis eine von ihnen nach einem tödlichen Brand verhaftet wird. Erzählt in Rückblenden aus Sicht einer Freundin, die als TV-Reporterin das Motiv erklären soll. Kritiken stehen noch aus.",
+        "creator": "Milena Aboyan; mit Bayan Layla, Manal Raga'a Sabit, Brikena Ray, Meret Becker",
+        "genre": "Drama, Romanverfilmung",
+        "id": "filme-drei-kameradinnen",
+        "release_date": "2026-11-05",
+        "scores": [],
+        "sources": [
+          {
+            "name": "kino.de",
+            "url": "https://www.kino.de/film/drei-kameradinnen--01M616X66VW2Z1M8N4T92AM6AJ"
+          },
+          {
+            "name": "Die Film GmbH",
+            "url": "https://www.diefilmgmbh.de/en/films/drei-kameradinnen-at"
+          }
+        ],
+        "tier": "mention",
+        "title": "Drei Kameradinnen",
+        "where": "Kino DE ab 5.11. (DCM); AT-Termin nicht bestätigt"
+      },
+      {
+        "blurb": "Eine Henne entkommt dem Suppentopf, will eigene Eier ausbrüten und landet auf einem abgelegenen griechischen Hof, wo sie Dunkles entdeckt. Pálfi erzählt konsequent aus Hühnerperspektive, witzig, schön fotografiert und ohne Moralkeule. Ein Festival-Kuriosum mit Biss.",
+        "creator": "György Pálfi; mit Yannis Kokiasmenos, Maria Diakopanayotou",
+        "genre": "Tierfabel, Thriller",
+        "id": "filme-hen",
+        "release_date": "2026-11-06",
+        "scores": [
+          {
+            "label": "Rotten Tomatoes",
+            "value": "100 %"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Little White Lies",
+            "url": "https://lwlies.com/reviews/hen"
+          },
+          {
+            "name": "Rotten Tomatoes (Kinostarts)",
+            "url": "https://www.rottentomatoes.com/browse/movies_in_theaters/sort:newest?page=3"
+          }
+        ],
+        "tier": "mention",
+        "title": "Hen",
+        "where": "Kino (US-Start 6.11.); AT/DE-Termin nicht bekannt"
+      }
+    ],
+    "musik": [
+      {
+        "blurb": "Das Debüt der australischen Band hat Peter Katis produziert, der schon Interpol und The National betreut hat. Nervöse Gitarren treffen auf groß angelegte, fast filmische Arrangements, und Clash spricht von einem gewaltigen Sprung nach vorn. Ende Oktober erschienen, in KW 44 noch nicht dabei.",
+        "creator": "Radio Free Alice",
+        "genre": "New Wave, Post-Punk",
+        "id": "musik-radio-free-alice-whats-in-between",
+        "links": {
+          "metacritic": "https://www.metacritic.com/music/whats-in-between/radio-free-alice/"
+        },
+        "release_date": "2026-10-30",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "82"
+          },
+          {
+            "label": "Clash",
+            "value": "9/10"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/browse/music/all/all/all-time/new/"
+          },
+          {
+            "name": "Clash",
+            "url": "https://www.clashmusic.com/?p=464698"
+          },
+          {
+            "name": "The Line of Best Fit",
+            "url": "https://www.thelineofbestfit.com/news/radio-free-alice-announce-debut-album-whats-in-between"
+          }
+        ],
+        "tier": "top",
+        "title": "What's In Between",
+        "where": "Atlantic Records"
+      },
+      {
+        "blurb": "Das Vancouver-Quartett richtet auf seinem Debüt die Wucht von Grindcore gegen Misogynie und Rape Culture. Die Wut wird hier nirgends abgefedert oder aufgelöst, was das Hören anstrengend macht und genau deshalb Eindruck hinterlässt. The Skinny vergibt vier Sterne.",
+        "creator": "PISS",
+        "genre": "Punk, Grindcore-Einschlag",
+        "id": "musik-piss-you-made-me-skin-on-linen",
+        "links": {
+          "metacritic": "https://www.metacritic.com/music/you-made-me-skin-on-linen/piss/"
+        },
+        "release_date": "2026-10-30",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "82"
+          },
+          {
+            "label": "The Skinny",
+            "value": "4/5"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/browse/music/all/all/all-time/new/"
+          },
+          {
+            "name": "The Skinny",
+            "url": "https://www.theskinny.co.uk/music/reviews/albums/piss-you-made-me-skin-on-linen"
+          }
+        ],
+        "tier": "top",
+        "title": "you made me / skin on linen",
+        "where": "Sub Pop"
+      },
+      {
+        "blurb": "Pünktlich zum Coltrane-Jahr 100 erscheinen Clubmitschnitte aus Philadelphia und New York, die Saxofonist Frank Tiberi Anfang der 1960er mit einem Heimrekorder aus dem Publikum aufgenommen hat und die über sechs Jahrzehnte im Schrank lagen. Zu hören sind elf Stücke, darunter zwei rasante Fassungen von \"Giant Steps\", \"Impressions\" und ein unbetiteltes Original in f-Moll. Der Klang ist rau und schlagzeuglastig, dafür hört man Coltrane live beim Ausprobieren.",
+        "creator": "John Coltrane",
+        "genre": "Jazz, Archiv-Livemitschnitte",
+        "id": "musik-john-coltrane-the-tiberi-tapes",
+        "links": {
+          "allmusic": "https://www.allmusic.com/album/the-tiberi-tapes-a-preview-of-the-mythical-recordings-mw0004770836"
+        },
+        "release_date": "2026-11-06",
+        "scores": [],
+        "sources": [
+          {
+            "name": "Consequence",
+            "url": "https://consequence.net/2026/11/john-coltrane-tiberi-tapes-announced/"
+          },
+          {
+            "name": "SPIN",
+            "url": "https://www.spinmagazine.com/2026/09/john-coltrane-tiberi-tapes/"
+          }
+        ],
+        "tier": "top",
+        "title": "The Tiberi Tapes",
+        "where": "Impulse! Records (4-LP, 3-CD, digital)"
+      },
+      {
+        "blurb": "Elly Jackson verarbeitet das Ende einer 17 Jahre langen Beziehung und hat alles selbst geschrieben, produziert und eingespielt. Herausgekommen sind eingängige, sehr persönliche Popsongs. musicOMH vermisst etwas Abwechslung, gibt aber vier Sterne.",
+        "creator": "La Roux",
+        "genre": "Synthpop",
+        "id": "musik-la-roux-old-flames",
+        "release_date": "2026-11-06",
+        "scores": [
+          {
+            "label": "musicOMH",
+            "value": "4/5"
+          }
+        ],
+        "sources": [
+          {
+            "name": "musicOMH",
+            "url": "https://www.musicomh.com/reviews/albums/la-roux-old-flames"
+          }
+        ],
+        "tier": "mention",
+        "title": "Old Flames",
+        "where": "Vertigo / Universal"
+      },
+      {
+        "blurb": "Das Solokonzert vom 12. Juli 2016 im Saal Santa Cecilia in Rom ist der fünfte und letzte Teil der Mitschnitte seiner letzten Europatournee. Zehn frei improvisierte Teile, als Zugaben \"Somewhere Over the Rainbow\" und \"It's a Lonesome Old Town\".",
+        "creator": "Keith Jarrett",
+        "genre": "Jazz, Solo-Piano live",
+        "id": "musik-keith-jarrett-roma",
+        "release_date": "2026-11-06",
+        "scores": [],
+        "sources": [
+          {
+            "name": "Deutsche Grammophon Store",
+            "url": "https://store.deutschegrammophon.com/en-de/products/keith-jarrett-roma-122116"
+          },
+          {
+            "name": "keithjarrett.org",
+            "url": "https://www.keithjarrett.org/?p=2351"
+          }
+        ],
+        "tier": "mention",
+        "title": "Roma",
+        "where": "ECM (CD, 2-LP)"
+      },
+      {
+        "blurb": "Wilson erzählt von einem britischen Dorf, in dem die Zeit verrutscht und Geister umgehen, irgendwo zwischen The Wicker Man und M. R. James. David Tennant spricht Texte von XTC-Mann Andy Partridge. Louder findet es herrlich unheimlich, musicOMH stört sich an Brüchen und vergibt drei Sterne.",
+        "creator": "Steven Wilson",
+        "genre": "Prog, Folk-Horror-Konzeptalbum",
+        "id": "musik-steven-wilson-requiem-for-a-village",
+        "links": {
+          "allmusic": "https://www.allmusic.com/album/requiem-for-a-village-mw0004889883"
+        },
+        "release_date": "2026-11-06",
+        "scores": [
+          {
+            "label": "musicOMH",
+            "value": "3/5"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Louder",
+            "url": "https://www.loudersound.com/music/albums/steven-wilson-requiem-for-a-village"
+          },
+          {
+            "name": "musicOMH",
+            "url": "https://www.musicomh.com/reviews/albums/steven-wilson-requiem-for-a-village"
+          }
+        ],
+        "tier": "mention",
+        "title": "Requiem for a Village",
+        "where": "Fiction"
+      },
+      {
+        "blurb": "Das Duo aus Montreal liefert auf seinem vierten Album die bisher treibendste Version seines Kosmische-Sounds, mit Gästen wie Geigerin Jessica Moss. Die Line of Best Fit lobt die hypnotischen Höhepunkte und bemängelt nur ein paar holprige Stilwechsel.",
+        "creator": "Yoo Doo Right",
+        "genre": "Krautrock, Post-Rock",
+        "id": "musik-yoo-doo-right-build-and-rest-by-the-shepherds-light",
+        "release_date": "2026-11-06",
+        "scores": [
+          {
+            "label": "The Line of Best Fit",
+            "value": "7/10"
+          }
+        ],
+        "sources": [
+          {
+            "name": "The Line of Best Fit (Review)",
+            "url": "https://www.thelineofbestfit.com/albums/yoo-doo-right-go-beyond-the-kosmische-blueprint-on-build-and-rest-by-the-shepherds-light"
+          },
+          {
+            "name": "The Line of Best Fit (News)",
+            "url": "https://www.thelineofbestfit.com/news/montreal-duo-yoo-doo-right-confirm-new-album-build-and-rest-by-the-shepherds-light"
+          }
+        ],
+        "tier": "mention",
+        "title": "Build and Rest by the Shepherd's Light",
+        "where": "Mothland"
+      }
+    ],
+    "ps5": [
+      {
+        "blurb": "Der geistige Nachfolger von Disco Elysium kommt in der erweiterten Fassung auf die PS5: viel Text, Würfelproben und eine Spionagegeschichte in der Hafenstadt Portofiro. Die Director's-Cut-Ausgabe bringt zusätzliche Dialoge, neue Inhalte und Komfortverbesserungen. Für alle, die Rollenspiele lieber lesen und abwägen als durchkämpfen.",
+        "creator": "ZA/UM",
+        "genre": "Erzähl-Rollenspiel, Agententhriller",
+        "id": "ps5-zero-parades-directors-cut",
+        "links": {
+          "metacritic": "https://www.metacritic.com/game/zero-parades-directors-cut/"
+        },
+        "release_date": "2026-11-03",
+        "scores": [
+          {
+            "label": "Metascore (PC)",
+            "value": "83"
+          },
+          {
+            "label": "OpenCritic (PC)",
+            "value": "84"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/games/ps5/zero_parades_directors_cut"
+          },
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/zero-parades-for-dead-spies/"
+          },
+          {
+            "name": "OpenCritic",
+            "url": "https://opencritic.com/game/20490/zero-parades-for-dead-spies"
+          }
+        ],
+        "tier": "top",
+        "title": "Zero Parades: Director's Cut",
+        "where": "ZA/UM (PlayStation Store)"
+      },
+      {
+        "blurb": "Tagsüber Felder bestellen, Feste feiern und Nachbarn kennenlernen, nachts lauert im japanischen Bergdorf Kagatsu das Unheimliche. Drei Dorfregeln halten die Bewohner in Schach, und wer sie bricht, kommt dem Geheimnis des Ortes näher. Ein eigener Modus schaltet die Gruselfolgen ab, wenn man es gemütlich haben will.",
+        "creator": "Nippon Ichi Software (Team hinter Yomawari)",
+        "genre": "Farmsimulation mit Horror",
+        "id": "ps5-village-in-the-shade",
+        "links": {
+          "metacritic": "https://www.metacritic.com/game/village-in-the-shade/"
+        },
+        "release_date": "2026-10-27",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "84"
+          },
+          {
+            "label": "OpenCritic",
+            "value": "89"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/village-in-the-shade/"
+          },
+          {
+            "name": "OpenCritic",
+            "url": "https://opencritic.com/game/21074/village-in-the-shade"
+          },
+          {
+            "name": "KeenGamer",
+            "url": "https://www.keengamer.com/articles/news/cozy-farming-sim-village-in-the-shade-launches-on-switch-switch-2-ps5-and-pc/"
+          }
+        ],
+        "tier": "top",
+        "title": "Village in the Shade",
+        "where": "NIS America"
+      },
+      {
+        "blurb": "Als frisch ernannte Königin schiebt man Steine zu Dreierreihen und verteidigt damit die eigene Basis, Runde für Runde in absurd-komischen Feldzügen. Der Gewinner des IGF-Hauptpreises stand auf mehreren Jahresbestenlisten und erscheint nach dem PC-Start im April nun auf der PS5. Schwer zu beschreiben, leicht zu verfallen.",
+        "creator": "AP Thomson",
+        "genre": "Roguelite, Match-3-Taktik, Visual Novel",
+        "id": "ps5-titanium-court",
+        "links": {
+          "metacritic": "https://www.metacritic.com/game/titanium-court/"
+        },
+        "release_date": "2026-10-29",
+        "scores": [
+          {
+            "label": "Metascore (PC)",
+            "value": "85"
+          },
+          {
+            "label": "OpenCritic (PC)",
+            "value": "85"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/titanium-court/"
+          },
+          {
+            "name": "OpenCritic",
+            "url": "https://opencritic.com/game/20441/titanium-court"
+          },
+          {
+            "name": "Gamespress",
+            "url": "https://www.gamespress.com/Titanium-Court-is-out-now-on-consoles-and-mobile"
+          }
+        ],
+        "tier": "top",
+        "title": "Titanium Court",
+        "where": "Fellow Traveller"
+      },
+      {
+        "blurb": "Eine Hommage an King's Field: Auf der verwinkelten Insel Neasied sucht man den verschollenen Vater, mit über 50 Nahkampfwaffen und einem Heiligen Schwert, das über Abgründe fliegen lässt. Die ersten Kritiken loben die dichte Spielwelt, warnen aber vor dem strengen Speichersystem.",
+        "creator": "Freshly Baked Games",
+        "genre": "Retro-Action-Rollenspiel, Dungeon-Erkundung",
+        "id": "ps5-queens-domain",
+        "links": {
+          "metacritic": "https://www.metacritic.com/game/queens-domain/"
+        },
+        "release_date": "2026-10-30",
+        "scores": [
+          {
+            "label": "OpenCritic",
+            "value": "92"
+          }
+        ],
+        "sources": [
+          {
+            "name": "OpenCritic",
+            "url": "https://opencritic.com/game/21581/queens-domain"
+          },
+          {
+            "name": "RPG Site",
+            "url": "https://www.rpgsite.net/news/21488-queens-domain-release-date-ps5-switch-2-xbox-pc-steam"
+          }
+        ],
+        "tier": "mention",
+        "title": "Queen's Domain",
+        "where": "Future Friends Games"
+      },
+      {
+        "blurb": "Die Rätselschule öffnet wieder, diesmal mit einem frei begehbaren Campus zwischen den handgebauten Escape-Räumen. Allein oder im Koop, auf Wunsch ohne Zeitdruck. Die Rätsel überzeugen, außerhalb der Schulgebäude ruckelt es laut Tests aber spürbar.",
+        "creator": "Coin Crew Games",
+        "genre": "Escape-Room-Rätselspiel, Koop",
+        "id": "ps5-escape-academy-2-back-2-school",
+        "release_date": "2026-11-05",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "73"
+          },
+          {
+            "label": "OpenCritic",
+            "value": "84"
+          }
+        ],
+        "sources": [
+          {
+            "name": "OpenCritic",
+            "url": "https://opencritic.com/game/21655/escape-academy-2-back-2-school"
+          },
+          {
+            "name": "Insider Gaming",
+            "url": "https://insider-gaming.com/reviews/escape-academy-2-back-2-school-review/"
+          }
+        ],
+        "tier": "mention",
+        "title": "Escape Academy 2: Back 2 School",
+        "where": "iam8bit"
+      },
+      {
+        "blurb": "Das GameCube-Kultspiel kehrt zurück: Riesenmonster prügeln sich durch zerstörbare Städte. Ein schlichtes, launiges Vergnügen für Couch-Abende, inhaltlich aber recht schmal.",
+        "creator": "Atari",
+        "genre": "Monster-Prügelspiel, Remaster",
+        "id": "ps5-godzilla-destroy-all-monsters-melee-remastered",
+        "release_date": "2026-11-03",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "75"
+          },
+          {
+            "label": "OpenCritic",
+            "value": "74"
+          }
+        ],
+        "sources": [
+          {
+            "name": "OpenCritic",
+            "url": "https://opencritic.com/game/20818/godzilla-destroy-all-monsters-melee-remastered"
+          },
+          {
+            "name": "Metacritic PS5",
+            "url": "https://www.metacritic.com/browse/game/ps5/all/all-time/new/?platform=ps5"
+          }
+        ],
+        "tier": "mention",
+        "title": "Godzilla: Destroy All Monsters Melee Remastered",
+        "where": "Atari"
+      },
+      {
+        "blurb": "Metro 2033 Redux und Metro: Last Light Redux laufen jetzt nativ auf der PS5, mit 4K bei 60 Bildern, besserer Beleuchtung und DualSense-Triggern. Wer die PS4-Versionen besitzt, bekommt das Upgrade kostenlos, ein guter Anlass für einen Abstieg in die Moskauer U-Bahn.",
+        "creator": "4A Games",
+        "genre": "Endzeit-Shooter",
+        "id": "ps5-metro-redux",
+        "release_date": "2026-10-29",
+        "scores": [],
+        "search_title": "Metro Redux",
+        "sources": [
+          {
+            "name": "Push Square",
+            "url": "https://www.pushsquare.com/news/2026/10/free-ps5-upgrades-for-metro-2033-and-last-light-out-this-month"
+          }
+        ],
+        "tier": "mention",
+        "title": "Metro Redux (PS5-Fassung)",
+        "where": "Deep Silver (Gratis-Upgrade für Besitzer)"
+      }
+    ],
+    "serien": [
+      {
+        "blurb": "Die Londoner Agentenzelle für Auftragsarbeiten meldet sich zurück, diesmal ohne Weihnachtskulisse und mit Neve Campbell und Sam Riley als Neuzugängen. Knightley und Whishaw bleiben das ungleiche Duo zwischen trockenem Humor und harter Gewalt. Die Kritik ist geschlossen begeistert, alle bei Metacritic erfassten Besprechungen fallen positiv aus.",
+        "creator": "Joe Barton; mit Keira Knightley, Ben Whishaw, Sarah Lancashire",
+        "genre": "Spionagethriller",
+        "id": "serien-black-doves-s2",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt27995113/",
+          "metacritic": "https://www.metacritic.com/tv/black-doves/season-2/"
+        },
+        "release_date": "2026-11-05",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "83"
+          },
+          {
+            "label": "IMDb",
+            "value": "7,2 · 77k Stimmen"
+          }
+        ],
+        "search_title": "Black Doves",
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/tv/black-doves/season-2/"
+          },
+          {
+            "name": "Metacritic November-Preview",
+            "url": "https://www.metacritic.com/pictures/november-2026-tv-preview-dig-blade-runner-rings-of-power/"
+          },
+          {
+            "name": "JustWatch",
+            "url": "https://www.justwatch.com/us/tv-show/black-doves"
+          }
+        ],
+        "tier": "top",
+        "title": "Black Doves (Staffel 2)",
+        "where": "Netflix (alle 6 Folgen)"
+      },
+      {
+        "blurb": "Fast zehn Jahre nach dem Vorgänger taucht die BBC wieder ab: fünf Folgen widmen sich je einem Lebensraum von Tropenmeer bis Tiefsee, die sechste dem Schutz der Ozeane. Vier Jahre Drehzeit und neue Kameratechnik liefern Bilder, die man so noch nicht gesehen hat, und David Attenborough spricht mit 100 Jahren den Kommentar. Höchster Metascore der Woche.",
+        "creator": "BBC Natural History Unit (Koproduktion mit ZDF und France Télévisions); Erzähler David Attenborough",
+        "genre": "Naturdoku, 6 Folgen",
+        "id": "serien-blue-planet-iii",
+        "links": {
+          "metacritic": "https://www.metacritic.com/tv/blue-planet-iii/"
+        },
+        "release_date": "2026-11-01",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "93"
+          },
+          {
+            "label": "IMDb",
+            "value": "9,4 · 108 Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/tv/blue-planet-iii/"
+          },
+          {
+            "name": "Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Blue_Planet_III"
+          },
+          {
+            "name": "JustWatch UK",
+            "url": "https://www.justwatch.com/uk/tv-series/blue-planet-iii"
+          }
+        ],
+        "tier": "top",
+        "title": "Blue Planet III",
+        "where": "BBC One / BBC iPlayer (UK); USA erst ab 23. Jan. 2027 auf BBC America und AMC+; DE/AT-Termin noch offen"
+      },
+      {
+        "blurb": "Der historische Marshal Bass Reeves wird hier zum bionisch aufgerüsteten Gesetzeshüter in einem Wilden Westen voller Maschinen und übernatürlicher Kräfte. Studio Mir (Legend of Korra) sorgt für wuchtige Action, Brian Tyree Henry gibt dem Helden Gewicht. Laut Tell-Tale TV braucht die Serie ein paar Folgen Anlauf und zieht dann mit ihren Wendungen deutlich an.",
+        "creator": "LeSean Thomas, Studio Mir; Stimmen: Brian Tyree Henry, Janelle Monáe, Tati Gabrielle",
+        "genre": "Animationsserie, Steampunk-Western",
+        "id": "serien-bass-x-machina",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt39957390/",
+          "metacritic": "https://www.metacritic.com/tv/bass-x-machina/"
+        },
+        "release_date": "2026-11-03",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "82"
+          },
+          {
+            "label": "IMDb",
+            "value": "7,2 · 248 Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/tv/bass-x-machina/"
+          },
+          {
+            "name": "Tell-Tale TV",
+            "url": "https://telltaletv.com/2026/11/bass-x-machina-season-1-review-a-bionic-bass-reeves-origins-story/"
+          },
+          {
+            "name": "JustWatch",
+            "url": "https://www.justwatch.com/us/tv-show/bass-x-machina"
+          }
+        ],
+        "tier": "top",
+        "title": "Bass X Machina",
+        "where": "Netflix (alle 6 Folgen)"
+      },
+      {
+        "blurb": "Bertha Russell kämpft weiter um den Gipfel der New Yorker Gesellschaft, diesmal mit einem Präsidentendinner als Ziel und einer schwierigen Geburt in der Familie. Die Kritiken sind überwiegend freundlich, nur der Guardian schert scharf aus. Wer Downton Abbey mochte, bekommt hier verlässlich Intrigen in prächtigen Kulissen.",
+        "creator": "Julian Fellowes; mit Carrie Coon, Morgan Spector, Christine Baranski, Cynthia Nixon",
+        "genre": "Kostümdrama",
+        "id": "serien-the-gilded-age-s4",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt4406178/",
+          "metacritic": "https://www.metacritic.com/tv/the-gilded-age/season-4/"
+        },
+        "release_date": "2026-11-01",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "74"
+          },
+          {
+            "label": "IMDb",
+            "value": "8,1 · 56k Stimmen"
+          }
+        ],
+        "search_title": "The Gilded Age",
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/tv/the-gilded-age/season-4/"
+          },
+          {
+            "name": "TVLine",
+            "url": "https://www.tvline.com/2300939/what-to-watch-week-of-november-1-2026-tv-shows-movies-streaming/"
+          },
+          {
+            "name": "JustWatch",
+            "url": "https://www.justwatch.com/us/tv-show/the-gilded-age"
+          }
+        ],
+        "tier": "mention",
+        "title": "The Gilded Age (Staffel 4)",
+        "where": "HBO / HBO Max (wöchentlich, 8 Folgen bis 20. Dez.)"
+      },
+      {
+        "blurb": "Die erste autorisierte Spielserie über Muhammad Ali erzählt den Weg von Cassius Clay zum Weltstar und politischen Streiter, mit Amin Joseph als Sonny Liston und Michael Ealy als Malcolm X. Hauptdarsteller Jaalen Best wird von der Kritik besonders gelobt. Das Gesamturteil fällt solide positiv aus, einige Stimmen bleiben gemischt.",
+        "creator": "Ben Watkins; Produktion u.a. Michael B. Jordan, Lonnie Ali; mit Jaalen Best, Omari Hardwick, Giovanni Ribisi, Michael Ealy",
+        "genre": "Biografisches Drama, Miniserie",
+        "id": "serien-the-greatest",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt15715850/",
+          "metacritic": "https://www.metacritic.com/tv/the-greatest-2026/"
+        },
+        "release_date": "2026-11-04",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "73"
+          },
+          {
+            "label": "IMDb",
+            "value": "7,6 · 144 Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/tv/the-greatest-2026/"
+          },
+          {
+            "name": "JustWatch",
+            "url": "https://www.justwatch.com/us/tv-show/the-greatest-2026"
+          }
+        ],
+        "tier": "mention",
+        "title": "The Greatest",
+        "where": "Prime Video (alle 8 Folgen)"
+      },
+      {
+        "blurb": "Nachwuchsgolfer Santi wagt den Sprung zu den Profis, und Ex-Champion Pryce schnuppert dabei wieder an alten Glanzzeiten. Die Serie bleibt warmherzige Wohlfühlunterhaltung mit starkem Ensemble. Die Kritik sieht keinen Durchhänger in der zweiten Staffel, vereinzelt wird das Tempo bemängelt.",
+        "creator": "Jason Keller; mit Owen Wilson, Peter Dager, Marc Maron, Mariana Treviño",
+        "genre": "Sport-Comedy (Golf)",
+        "id": "serien-stick-s2",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt31710249/",
+          "metacritic": "https://www.metacritic.com/tv/stick/season-2/"
+        },
+        "release_date": "2026-11-04",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "72"
+          },
+          {
+            "label": "IMDb",
+            "value": "7,2 · 21k Stimmen"
+          }
+        ],
+        "search_title": "Stick",
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/tv/stick/season-2/"
+          },
+          {
+            "name": "JustWatch",
+            "url": "https://www.justwatch.com/us/tv-show/stick"
+          }
+        ],
+        "tier": "mention",
+        "title": "Stick (Staffel 2)",
+        "where": "Apple TV (2 Folgen zum Start, dann wöchentlich bis 30. Dez.)"
+      },
+      {
+        "blurb": "Die junge Inuk-Mutter Siaja baut sich in einem Dorf in Nunavut weiter ein neues Leben auf, in dem jeder über jeden Bescheid weiß. Die kanadische Serie verbindet trockenen Witz mit viel Herz und einem Schauplatz, den man im Fernsehen selten sieht. Ein leichter Tipp für zwischendurch.",
+        "creator": "Stacey Aglok MacDonald, Alethea Arnaquq-Baril; mit Anna Lambe, Mary Lynn Rajskub",
+        "genre": "Comedy",
+        "id": "serien-north-of-north-s2",
+        "release_date": "2026-11-05",
+        "scores": [
+          {
+            "label": "IMDb",
+            "value": "7,5 · 8k Stimmen"
+          }
+        ],
+        "search_title": "North of North",
+        "sources": [
+          {
+            "name": "Metacritic November-Preview",
+            "url": "https://www.metacritic.com/pictures/november-2026-tv-preview-dig-blade-runner-rings-of-power/"
+          },
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/tv/north_of_north/s02"
+          },
+          {
+            "name": "JustWatch",
+            "url": "https://www.justwatch.com/us/tv-show/north-of-north"
+          }
+        ],
+        "tier": "mention",
+        "title": "North of North (Staffel 2)",
+        "where": "Netflix (alle 8 Folgen; in Kanada seit 8. Sept. auf CBC/APTN)"
+      }
+    ]
+  },
+  "kind": "week",
+  "label": "KW 45 · 31. Okt. bis 6. Nov. 2026",
+  "published": "2026-11-06"
+}

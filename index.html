@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Die Auslese</title>
+<meta name="description" content="Wöchentlich kuratierte Tipps zu Serien, Filmen, Musik, PS5 und Brettspielen.">
+<meta name="theme-color" content="#f2f1f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14111a" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://image.tmdb.org" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="app.css?v=1">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <h1>Die <span>Auslese</span></h1>
+      <button class="merk-btn" id="merkBtn" type="button" aria-pressed="false">
+        <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M4 2h8v12l-4-3-4 3z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        Merkliste <span class="n" id="merkCount">0</span>
+      </button>
+    </div>
+    <div class="levels" role="tablist" aria-label="Zeitraum" id="levels">
+      <button type="button" role="tab" id="lv-week" data-level="week" aria-selected="true"><span class="l1">Woche</span><span class="l2">Auslese</span></button>
+      <button type="button" role="tab" id="lv-month" data-level="month" aria-selected="false"><span class="l1">30 Tage</span><span class="l2">Beerenauslese</span></button>
+      <button type="button" role="tab" id="lv-year" data-level="year" aria-selected="false"><span class="l1">Jahr</span><span class="l2">Trockenbeerenauslese</span></button>
+    </div>
+    <div class="cats" role="tablist" aria-label="Kategorie" id="cats"></div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap" id="view">
+    <div class="empty">
+      <strong>Die Auslese wird geladen</strong>
+      <span>Hier erscheinen jeden Freitagabend neue Tipps zu Serien, Filmen, Musik, PS5-Spielen und Brettspielen, dazu das Beste der letzten 30 Tage und des Jahres.</span>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Quellen: FM4, AllMusic, Metacritic, OpenCritic, Rotten Tomatoes, The Line of Best Fit, Shut Up &amp; Sit Down, Opinionated Gamers, Meeple Mountain, Spiel des Jahres. Texte sind eigene Zusammenfassungen; für die Kritiken selbst den Quellenlinks folgen.</p>
+    <p>Cover: TMDB, Apple Music, Cover Art Archive, Steam, BoardGameGeek, Wikipedia. Dieses Projekt nutzt die TMDB-API, ist aber nicht von TMDB unterstützt oder zertifiziert.</p>
+    <p id="stamp"></p>
+  </div>
+</footer>
+
+<script src="firebase-config.js?v=1"></script>
+<script type="module" src="app.js?v=1"></script>
+</body>
+</html>

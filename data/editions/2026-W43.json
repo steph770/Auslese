@@ -1,0 +1,1101 @@
+{
+  "items": {
+    "brettspiele": [
+      {
+        "blurb": "Ein friedliches Zivilisationsspiel: Alle ziehen gleichzeitig, kombinieren ein asymmetrisches Volk mit einem Technologietableau und reihen auf einer Zeitleiste Karten aneinander, deren Effekte sich verketten. Interaktion entsteht über Draft, Friedensleiste und gemeinsame Weltwunder. Ideal für Runden, die Kombo-Engines wie in Ark Nova lieben und auf Krieg verzichten können.",
+        "creator": "Kenneth Minde, Kristian Amundsen Østby",
+        "genre": "Expertenspiel, Engine-Building, 1-5 Pers., ca. 90 Min.",
+        "id": "brettspiele-timespan",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/462479"
+        },
+        "release_date": "2026-10",
+        "scores": [
+          {
+            "label": "Opinionated Gamers",
+            "value": "I love it!"
+          },
+          {
+            "label": "Meeple Mountain",
+            "value": "Perfect"
+          },
+          {
+            "label": "BGG",
+            "value": "8,0"
+          },
+          {
+            "label": "BGG-Gewicht",
+            "value": "2,8/5"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Opinionated Gamers",
+            "url": "https://opinionatedgamers.com/2026/10/23/dale-yu-review-of-timespan/"
+          },
+          {
+            "name": "Meeple Mountain",
+            "url": "https://www.meeplemountain.com/reviews/timespan/"
+          }
+        ],
+        "tier": "top",
+        "title": "Timespan",
+        "where": "Alion"
+      },
+      {
+        "blurb": "Über fünf Zeitalter stapelt man Karten zu Städten, aktiv ist immer nur die oberste. Katastrophen verbrennen ungeschützte Karten zu Asche, die als Ressource weiterlebt, Bernstein schützt das Wertvollste. Die Tiefe zeigt sich nach ein, zwei Partien, gut für eine feste Runde, die gern ein neues System durchdringt.",
+        "creator": "David Falla de Acebo",
+        "genre": "Expertenspiel, Karten-Tableau, 1-4 Pers., ca. 40-60 Min. pro Person",
+        "id": "brettspiele-ashes-amber",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/450286"
+        },
+        "release_date": "2026-10",
+        "scores": [
+          {
+            "label": "Opinionated Gamers",
+            "value": "I love it!"
+          },
+          {
+            "label": "BGG",
+            "value": "7,3 · 27 Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Opinionated Gamers",
+            "url": "https://opinionatedgamers.com/2026/10/21/dale-yu-review-of-ashes-amber/"
+          },
+          {
+            "name": "Kulkmann's Gamebox",
+            "url": "https://boardgame.de/specials/messe/essen26/essen26.htm"
+          }
+        ],
+        "tier": "top",
+        "title": "Ashes & Amber",
+        "where": "David's Games"
+      },
+      {
+        "blurb": "Ein drehendes Zeitrad bestimmt, welche Aktionen gerade offen sind. Mit Ressourcen öffnet man Zeitportale und legt Artefaktwürfel in ein 3x3-Raster, um Aufträge zu erfüllen. Auf der SPIEL als einer der tiefsten Euros der letzten Jahre gelobt, Futter für Vielspieler.",
+        "creator": "Tristan Geeraert",
+        "genre": "Expertenspiel, Worker Placement, 7 Runden",
+        "id": "brettspiele-chronocritters",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/466862"
+        },
+        "release_date": "2026-10",
+        "scores": [],
+        "sources": [
+          {
+            "name": "Kulkmann's Gamebox",
+            "url": "https://boardgame.de/specials/messe/essen26/essen26.htm"
+          }
+        ],
+        "tier": "top",
+        "title": "Chronocritters",
+        "where": "Delicious Games"
+      },
+      {
+        "blurb": "Die kompakte Ark-Nova-Schwester mit Sechseck-Plättchen und vier aufwertbaren Aktionskarten. Hat auf der SPIEL den Deutschen Spiele Preis 2026 gewonnen.",
+        "creator": "Mathias Wigge",
+        "genre": "Kennerspiel, Plättchen-Draft, 1-5 Pers., 40-100 Min.",
+        "id": "brettspiele-artengarten",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/441696"
+        },
+        "release_date": "2026-10-21",
+        "scores": [
+          {
+            "label": "Auszeichnung",
+            "value": "Deutscher Spiele Preis 2026"
+          },
+          {
+            "label": "BGG",
+            "value": "7,7"
+          },
+          {
+            "label": "BGG-Gewicht",
+            "value": "2,8/5"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Abenteuer Brettspiele",
+            "url": "https://www.abenteuer-brettspiele.de/brettspiel-news/deutscher-spiele-preis-2026"
+          },
+          {
+            "name": "Opinionated Gamers",
+            "url": "https://opinionatedgamers.com/2026/07/15/dale-yu-review-of-sanctuary/"
+          }
+        ],
+        "tier": "mention",
+        "title": "Sanctuary (Artengarten)",
+        "where": "Feuerland Spiele / Capstone Games"
+      },
+      {
+        "blurb": "Jede Stadtkarte zählt doppelt: Farbe und Wert entscheiden über die Rundenbelohnung, Symbole bringen am Ende Punkte. Ein kurzer Absacker nach Art von Faraway.",
+        "creator": "Simone Luciani, Matthieu Verdier",
+        "genre": "Kartenspiel, Draft/Tableau, 2-5 Pers., ca. 30 Min.",
+        "id": "brettspiele-minikin-city",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/458770"
+        },
+        "release_date": "2026-10",
+        "scores": [
+          {
+            "label": "Opinionated Gamers",
+            "value": "I love it!"
+          },
+          {
+            "label": "BGG",
+            "value": "7,3 · 292 Stimmen"
+          },
+          {
+            "label": "BGG-Gewicht",
+            "value": "1,7/5"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Opinionated Gamers",
+            "url": "https://opinionatedgamers.com/2026/10/22/dale-yu-review-of-minikin-city/"
+          }
+        ],
+        "tier": "mention",
+        "title": "Minikin City",
+        "where": "Cranio Creations / Capstone Games"
+      },
+      {
+        "blurb": "Hochhäuser aus magnetischen Modulen, deren Polung mitentscheidet, was sich stapeln lässt. Ein haptisch reizvolles Mittelgewicht mit SPIEL-Premiere.",
+        "creator": "Quentin Quek",
+        "genre": "Kennerspiel, Muster/Aufträge, 1-4 Pers., 25-40 Min.",
+        "id": "brettspiele-upside-town",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/455353"
+        },
+        "release_date": "2026-10",
+        "scores": [
+          {
+            "label": "Opinionated Gamers",
+            "value": "I love it!"
+          },
+          {
+            "label": "BGG",
+            "value": "8,7 · 21 Stimmen"
+          },
+          {
+            "label": "BGG-Gewicht",
+            "value": "2,0/5"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Opinionated Gamers",
+            "url": "https://opinionatedgamers.com/2026/10/14/dale-yu-review-of-upside-town/"
+          }
+        ],
+        "tier": "mention",
+        "title": "Upside Town",
+        "where": "PlayByDesign"
+      },
+      {
+        "blurb": "Ein neuer Feld: Reisen von Stadt zu Stadt und medizinisches Wissen sammeln. Auf der Messe als zugänglich beschrieben, etwa so schwer wie Merlin.",
+        "creator": "Stefan Feld",
+        "genre": "Kennerspiel, 7 Runden",
+        "id": "brettspiele-medico",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/472021"
+        },
+        "release_date": "2026-10",
+        "scores": [
+          {
+            "label": "BGG",
+            "value": "7,4"
+          },
+          {
+            "label": "BGG-Gewicht",
+            "value": "2,8/5"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Opinionated Gamers",
+            "url": "https://opinionatedgamers.com/2026/10/24/simons-friday-essen-report/"
+          }
+        ],
+        "tier": "mention",
+        "title": "Medico",
+        "where": "H@ll Games / Pegasus Spiele"
+      }
+    ],
+    "filme": [
+      {
+        "blurb": "Zwei Ehepaare begegnen sich bei einem Dokumentarfilmdreh, ein entlassener Arbeiter auf der einen Seite, eine Filmemacherin auf der anderen. Mit der Zeit zeigen sich verborgene Sehnsüchte. Lee Chang-dongs erster Film seit Burning, langsam und genau beobachtet, mit einem kurzen Fenster für die fast drei Stunden im Kino vor dem Netflix-Start.",
+        "creator": "Lee Chang-dong",
+        "genre": "Drama, Romanze",
+        "id": "filme-possible-love",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt37803364/"
+        },
+        "release_date": "2026-10-22",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "94"
+          },
+          {
+            "label": "IMDb",
+            "value": "8,1 · 610 Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/movie/possible-love/"
+          },
+          {
+            "name": "Filmstarts",
+            "url": "https://www.filmstarts.de/nachrichten/1000224597.html"
+          }
+        ],
+        "tier": "top",
+        "title": "Possible Love",
+        "where": "Kino (DE ab 22.10. in ausgewählten Kinos), ab 6.11. auf Netflix"
+      },
+      {
+        "blurb": "Kurz vor ihrem Haftantritt lässt Theranos-Gründerin Elizabeth Holmes ein skeptisches Filmteam ganz nah an sich heran. Daraus wird eine drei Jahre umspannende, zunehmend verwirrende Studie über Selbstinszenierung. Mit Nathan Fielders Gespür für unangenehme Momente derzeit der bestbewertete Film des Jahres.",
+        "creator": "Nathan Fielder, Lance Oppenheim",
+        "genre": "Dokumentarfilm",
+        "id": "filme-you-can-see-everything",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt45368240/"
+        },
+        "release_date": "2026-10-16",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "97"
+          },
+          {
+            "label": "IMDb",
+            "value": "9,3 · 10k Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/movie/you-can-see-everything/"
+          },
+          {
+            "name": "FM4",
+            "url": "https://fm4.orf.at/story/filmflimmern261026-100"
+          }
+        ],
+        "tier": "top",
+        "title": "You Can See Everything",
+        "where": "Kino (USA), Kinostart Österreich 4.12.2026"
+      },
+      {
+        "blurb": "Ein Ehepaar in der Krise lädt die rätselhaften Nachbarn von oben zum Abendessen ein, und der Abend läuft gründlich aus dem Ruder. Seth Rogen, Olivia Wilde, Penélope Cruz und Edward Norton liefern ein bissiges Kammerspiel über Begehren und Beziehungsmüdigkeit. Ein Volltreffer für einen Abend auf der Couch.",
+        "creator": "Olivia Wilde",
+        "genre": "Komödie, Drama",
+        "id": "filme-the-invite",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt14173636/"
+        },
+        "release_date": "2026-10-23",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "82"
+          },
+          {
+            "label": "IMDb",
+            "value": "7,4 · 88k Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/movie/the-invite/"
+          },
+          {
+            "name": "WBD Press",
+            "url": "https://press.wbd.com/us/media-release/a24s-invite-begins-streaming-exclusively-hbo-max-october-23"
+          }
+        ],
+        "tier": "top",
+        "title": "The Invite",
+        "where": "HBO Max (US-Streamingstart 23.10., AT unbestätigt)"
+      },
+      {
+        "blurb": "Krähen entführen Prues kleinen Bruder, und das Mädchen wagt sich in einen verzauberten Wald am Rand von Portland. Laikas bisher größtes Stop-Motion-Abenteuer, mit Stimmen wie Carey Mulligan und Tom Waits.",
+        "creator": "Travis Knight",
+        "genre": "Stop-Motion-Animation, Fantasy",
+        "id": "filme-wildwood",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt2056785/"
+        },
+        "release_date": "2026-10-23",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "87"
+          },
+          {
+            "label": "IMDb",
+            "value": "8,9 · 580 Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/movie/wildwood/"
+          },
+          {
+            "name": "kino.de",
+            "url": "https://www.kino.de/film/wildwood--01K974EPX7BRMYKT1889AWSKFE"
+          }
+        ],
+        "tier": "mention",
+        "title": "Wildwood",
+        "where": "Kino (USA), Kinostart DE 5.11.2026"
+      },
+      {
+        "blurb": "1972 versammelte William Greaves Größen der Harlem Renaissance zu einem langen Abend voller Gespräche. Sein Sohn hat das 16-mm-Material nun restauriert und fertiggestellt.",
+        "creator": "David Greaves, Liani Greaves, William Greaves",
+        "genre": "Dokumentarfilm",
+        "id": "filme-once-upon-a-time-in-harlem",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt39163347/"
+        },
+        "release_date": "2026-10-16",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "96"
+          },
+          {
+            "label": "IMDb",
+            "value": "7,1 · 45 Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/movie/once-upon-a-time-in-harlem/"
+          }
+        ],
+        "tier": "mention",
+        "title": "Once Upon a Time in Harlem",
+        "where": "Kino (USA)"
+      },
+      {
+        "blurb": "John Turturro spielt einen alternden Taschendieb, dem nach einem versehentlich gestohlenen USB-Stick eine Gangsterfamilie im Nacken sitzt. Kurz, warmherzig, mit Steve Buscemi und Jamie Lee Curtis.",
+        "creator": "Noah Segan",
+        "genre": "Krimi, Drama",
+        "id": "filme-the-only-living-pickpocket-in-new-york",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt36482679/"
+        },
+        "release_date": "2026-10-23",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "81"
+          },
+          {
+            "label": "IMDb",
+            "value": "7,2 · 791 Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/movie/the-only-living-pickpocket-in-new-york/"
+          }
+        ],
+        "tier": "mention",
+        "title": "The Only Living Pickpocket in New York",
+        "where": "Kino (USA)"
+      },
+      {
+        "blurb": "Ein entstellter Hollywood-Schauspieler wird durch ein Experiment zum formbaren Monster. FM4 lobt den Mut zum B-Movie, bemängelt aber Klischees und schwache Effekte. Eher ein Tipp für Genre-Fans.",
+        "creator": "James Watkins",
+        "genre": "Comicverfilmung, Body-Horror",
+        "id": "filme-clayface",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt34890576/"
+        },
+        "release_date": "2026-10-22",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "59"
+          },
+          {
+            "label": "IMDb",
+            "value": "7,5 · 4,9k Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "FM4",
+            "url": "https://fm4.orf.at/story/clayface-106"
+          },
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/movie/clayface/"
+          }
+        ],
+        "tier": "mention",
+        "title": "Clayface",
+        "where": "Kino"
+      }
+    ],
+    "musik": [
+      {
+        "blurb": "Das dritte und letzte Album der Elephant-6-Band kommt nach über zwanzig Jahren Pause. Die Mitglieder und Produzent Jason NeSmith haben es nach dem Tod von Mitgründer Will Cullen Hart anhand seiner Notizen fertiggestellt. Eingängige Popsongs wechseln sich mit verschwommenen Klangcollagen, verzerrten Gitarren und schimmernden Harmoniegesängen ab, ideal für Fans von Beatles-Psychedelia und verspieltem Lo-Fi.",
+        "creator": "The Olivia Tremor Control",
+        "genre": "Psychedelic Pop, Indie-Rock, Experimental",
+        "id": "musik-olivia-tremor-control-the-same-place",
+        "release_date": "2026-10-23",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "92"
+          },
+          {
+            "label": "AllMusic",
+            "value": "Editors' Choice"
+          }
+        ],
+        "sources": [
+          {
+            "name": "AllMusic",
+            "url": "https://www.allmusic.com/album/the-same-place-mw0004863067"
+          },
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/music/the-same-place/the-olivia-tremor-control/"
+          }
+        ],
+        "tier": "top",
+        "title": "The Same Place",
+        "where": "Elephant 6"
+      },
+      {
+        "blurb": "Kiwanuka hat diese Songs parallel zu „Small Changes“ aufgenommen, diesmal ohne Inflo und Danger Mouse, dafür mit seiner Liveband in einem kleinen Studio. Herausgekommen ist eine Sammlung nachdenklicher, oft wehmütiger Balladen zwischen Soul, Folk und Rock. Ein Album für ruhige Herbstabende, und unter elf Kritiken war keine negative.",
+        "creator": "Michael Kiwanuka",
+        "genre": "Soul, Singer-Songwriter, Roots-Rock",
+        "id": "musik-michael-kiwanuka-fudge",
+        "release_date": "2026-10-23",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "82"
+          },
+          {
+            "label": "AllMusic",
+            "value": "Editors' Choice"
+          }
+        ],
+        "sources": [
+          {
+            "name": "AllMusic",
+            "url": "https://www.allmusic.com/album/fudge-mw0004892753"
+          },
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/music/fudge/michael-kiwanuka/"
+          }
+        ],
+        "tier": "top",
+        "title": "Fudge",
+        "where": "Geffen"
+      },
+      {
+        "blurb": "Das australische Quintett mischt nächtlichen Jazz, Funk, Dub und Library Music und verbeugt sich dabei vor italienischen Giallo-Soundtracks der 70er. Die Stücke fließen ineinander wie eine Suite, mit Vibraphon, Vintage-Synths und dubbigen Gitarren. Die richtige Wahl für alle, die instrumentalen Groove mit Kinoflair suchen.",
+        "creator": "Surprise Chef",
+        "genre": "Jazz-Funk, Soul, Instrumental",
+        "id": "musik-surprise-chef-frogs-in-a-pond",
+        "release_date": "2026-10-23",
+        "scores": [
+          {
+            "label": "AllMusic",
+            "value": "Editors' Choice"
+          }
+        ],
+        "sources": [
+          {
+            "name": "AllMusic",
+            "url": "https://www.allmusic.com/album/frogs-in-a-pond-mw0004865431"
+          }
+        ],
+        "tier": "top",
+        "title": "Frogs in a Pond",
+        "where": "Concord Jazz"
+      },
+      {
+        "blurb": "Das neunköpfige Londoner Kollektiv baut aus vergessenen Volksliedern eine Collage aus akustischen Instrumenten, Feldaufnahmen und Tonband-Manipulationen. Etwas für Neugierige zwischen Folk und Klangkunst.",
+        "creator": "Shovel Dance Collective",
+        "genre": "Experimental Folk",
+        "id": "musik-shovel-dance-collective-everything-in-readiness",
+        "release_date": "2026-10-23",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "100"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/music/everything-in-readiness/shovel-dance-collective/"
+          }
+        ],
+        "tier": "mention",
+        "title": "Everything in Readiness",
+        "where": "tak:til / Glitterbeat"
+      },
+      {
+        "blurb": "Rund 38 Minuten intim aufgenommenes Soloklavier, dessen kurze Motive verklingen, im Hall verschwimmen und als Echo zurückkehren. Für Hörer von „The Disintegration Loops“ oder Morton Feldman.",
+        "creator": "William Basinski",
+        "genre": "Ambient, Post-Minimalismus",
+        "id": "musik-william-basinski-passing-the-cup-of-sorrows",
+        "release_date": "2026-10-23",
+        "scores": [
+          {
+            "label": "AllMusic",
+            "value": "Editors' Choice"
+          }
+        ],
+        "sources": [
+          {
+            "name": "AllMusic",
+            "url": "https://www.allmusic.com/album/passing-the-cup-of-sorrows-mw0004888701"
+          }
+        ],
+        "tier": "mention",
+        "title": "Passing the Cup of Sorrows",
+        "where": "Temporary Residence"
+      },
+      {
+        "blurb": "Nach vier englischsprachigen Alben singt der Brasilianer wieder auf Portugiesisch, alles allein in seiner Wohnung eingespielt. Entspannter Pop-R&B mit Electro-Funk, sanftem Samba und jazzigen Balladen.",
+        "creator": "Ed Motta",
+        "genre": "Brasilianischer Pop, Soul, Jazz-R&B",
+        "id": "musik-ed-motta-toc-toc",
+        "release_date": "2026-10-23",
+        "scores": [
+          {
+            "label": "AllMusic",
+            "value": "Editors' Choice"
+          }
+        ],
+        "sources": [
+          {
+            "name": "AllMusic",
+            "url": "https://www.allmusic.com/album/toc-toc-mw0004864913"
+          }
+        ],
+        "tier": "mention",
+        "title": "Toc-Toc",
+        "where": "Ear Music"
+      },
+      {
+        "blurb": "Die senegalesische Institution meldet sich nach neun Jahren mit neuen Stücken und neu gedachten Klassikern zurück. Ein warmer, tanzbarer Tipp für westafrikanische Gitarren und lateinamerikanische Rhythmen.",
+        "creator": "Orchestra Baobab",
+        "genre": "Afro-Cuban, Westafrikanische Musik",
+        "id": "musik-orchestra-baobab-made-in-senegal",
+        "release_date": "2026-10-23",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "70"
+          },
+          {
+            "label": "AllMusic",
+            "value": "Editors' Choice"
+          }
+        ],
+        "sources": [
+          {
+            "name": "AllMusic",
+            "url": "https://www.allmusic.com/album/made-in-senegal-mw0004866242"
+          },
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/music/made-in-senegal/orchestra-baobab/"
+          }
+        ],
+        "tier": "mention",
+        "title": "Made in Senegal",
+        "where": "Strut"
+      }
+    ],
+    "ps5": [
+      {
+        "blurb": "Als Rose Belmont peitschst, schwingst und weichst du dich im Jahr 1499 durch ein brennendes Paris bis zum Schloss. Das erste neue 2D-Castlevania seit 2008 ist schnell, sieht stark aus und hat faire Bosse, dazu großzügige Schwierigkeitsoptionen. Nur einige Sprungpassagen verlangen Übung.",
+        "creator": "Evil Empire / Motion Twin",
+        "genre": "Metroidvania",
+        "id": "ps5-castlevania-belmonts-curse",
+        "release_date": "2026-10-15",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "84"
+          },
+          {
+            "label": "OpenCritic",
+            "value": "84"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/castlevania-belmonts-curse/"
+          },
+          {
+            "name": "OpenCritic",
+            "url": "https://opencritic.com/game/20804/castlevania-belmonts-curse"
+          },
+          {
+            "name": "FM4",
+            "url": "https://fm4.orf.at/story/castlevania-belmonts-curse-100"
+          }
+        ],
+        "tier": "top",
+        "title": "Castlevania: Belmont's Curse",
+        "where": "Konami"
+      },
+      {
+        "blurb": "Ein klassisches Rundenkampf-Abenteuer in HD-2D-Pixeloptik, in dem eine vom Schicksal verbundene Gruppe mit beschworenen Visionen gegen eine weltbedrohende Macht antritt. Wer Final Fantasy der 90er mag, bekommt ein liebevoll gebautes Kampfsystem. Die Geschichte ist eher vorhersehbar.",
+        "creator": "Lancarse",
+        "genre": "Rundenbasiertes JRPG",
+        "id": "ps5-final-fantasy-resonance",
+        "release_date": "2026-10-22",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "86"
+          },
+          {
+            "label": "OpenCritic",
+            "value": "85"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/final-fantasy-resonance/"
+          },
+          {
+            "name": "OpenCritic",
+            "url": "https://opencritic.com/game/20820/final-fantasy-resonance"
+          }
+        ],
+        "tier": "top",
+        "title": "Final Fantasy Resonance",
+        "where": "Square Enix"
+      },
+      {
+        "blurb": "Als Privatdetektiv suchst du in einer evakuierten amerikanischen Kleinstadt nach einem verschwundenen Musiker und stößt auf unheimliche Geheimnisse. Rotoskopierte Seitenansicht und eine Stimmung zwischen Kitsch-Idylle und Abgrund erinnern an Twin Peaks. Gefragt sind Erkundung und Neugier, kaum schnelle Reflexe.",
+        "creator": "Wych Elm",
+        "genre": "Survival-Horror-Metroidvania",
+        "id": "ps5-silver-pines",
+        "release_date": "2026-10-08",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "86"
+          },
+          {
+            "label": "OpenCritic",
+            "value": "84"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/silver-pines/"
+          },
+          {
+            "name": "FM4",
+            "url": "https://fm4.orf.at/story/game-silver-pines-104"
+          }
+        ],
+        "tier": "top",
+        "title": "Silver Pines",
+        "where": "Team17"
+      },
+      {
+        "blurb": "Kampagne um eine nordkoreanische Invasion im Süden, dazu bodenständiger Mehrspielermodus und der Extraktionsmodus DMZ. Die Kritik lobt vor allem die Inszenierung der Kampagne.",
+        "creator": "Infinity Ward",
+        "genre": "Taktischer Ego-Shooter",
+        "id": "ps5-call-of-duty-modern-warfare-4",
+        "release_date": "2026-10-23",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "91"
+          },
+          {
+            "label": "OpenCritic",
+            "value": "85"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/call-of-duty-modern-warfare-4/"
+          },
+          {
+            "name": "OpenCritic",
+            "url": "https://opencritic.com/game/20690/view"
+          }
+        ],
+        "tier": "mention",
+        "title": "Call of Duty: Modern Warfare 4",
+        "where": "Activision"
+      },
+      {
+        "blurb": "Das neue Werk von Jonathan Blow (Braid, The Witness) mit über tausend handgebauten Rätseln in vier Welten, die später ineinanderfließen. Ein Fest für alle, die gern lange an einer Idee knobeln.",
+        "creator": "Thekla, Inc.",
+        "genre": "Puzzle-Abenteuer",
+        "id": "ps5-order-of-the-sinking-star",
+        "release_date": "2026-10-08",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "85"
+          },
+          {
+            "label": "OpenCritic",
+            "value": "84"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/order-of-the-sinking-star/"
+          },
+          {
+            "name": "OpenCritic",
+            "url": "https://opencritic.com/game/21501/order-of-the-sinking-star"
+          }
+        ],
+        "tier": "mention",
+        "title": "Order of the Sinking Star",
+        "where": "Arc Games"
+      },
+      {
+        "blurb": "Ein Shooter im Stil der 90er, als Space Marine oder Sororita durch pixelige Horden. Kurzweilig, laut, mit mehr Waffen und Gegnern als der Vorgänger.",
+        "creator": "Auroch Digital",
+        "genre": "Retro-Ego-Shooter",
+        "id": "ps5-warhammer-40000-boltgun-2",
+        "release_date": "2026-10-14",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "80"
+          },
+          {
+            "label": "OpenCritic",
+            "value": "83"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/warhammer-40000-boltgun-2/"
+          }
+        ],
+        "tier": "mention",
+        "title": "Warhammer 40,000: Boltgun 2",
+        "where": "Big Fan Games"
+      },
+      {
+        "blurb": "Zoos auf der ganzen Welt planen und führen, jetzt mit Aquarien und begehbaren Volieren. Artenschutzprojekte mit Auswilderung geben dem Bauen ein Ziel.",
+        "creator": "Frontier Developments",
+        "genre": "Aufbau-Simulation",
+        "id": "ps5-planet-zoo-2",
+        "release_date": "2026-10-13",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "81"
+          },
+          {
+            "label": "OpenCritic",
+            "value": "82"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/game/planet-zoo-2/"
+          }
+        ],
+        "tier": "mention",
+        "title": "Planet Zoo 2",
+        "where": "Frontier Developments"
+      }
+    ],
+    "serien": [
+      {
+        "blurb": "Der Tulsaer Buchhändler und Hobby-Enthüller Lee Raybon soll eine verfolgte Pflichtverteidigerin beschützen und sucht mit ihr einen Häftling, der spurlos aus dem Gefängnis verschwunden ist. Nebenbei taucht sein entfremdeter Vater wieder auf. Die schrullige, lakonische Detektivgeschichte hat derzeit die höchste Metascore-Wertung des Jahres.",
+        "creator": "Sterlin Harjo; mit Ethan Hawke, Betty Gilpin, Tommy Lee Jones",
+        "genre": "Krimi-Komödie, Southern Noir",
+        "id": "serien-the-lowdown-s2",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt31289994/"
+        },
+        "release_date": "2026-10-14",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "92"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "100%"
+          },
+          {
+            "label": "IMDb",
+            "value": "7,3 · 11k Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/pictures/october-2026-tv-preview/"
+          },
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/tv/the_lowdown_2025/s02"
+          },
+          {
+            "name": "Tom's Guide",
+            "url": "https://www.tomsguide.com/entertainment/hulu/the-lowdown-season-2-review-one-of-my-favorite-tv-detectives-returns-with-another-funny-freewheeling-mystery"
+          }
+        ],
+        "tier": "top",
+        "title": "The Lowdown (Staffel 2)",
+        "where": "FX/Hulu (USA), Disney+ (DACH), wöchentlich"
+      },
+      {
+        "blurb": "Kate Wyler, US-Botschafterin in London, muss eine internationale Krise managen, während ihre Ehe mit dem politischen Alphatier Hal immer brüchiger wird. Die Staffel verbindet scharfe Dialoge mit Weltpolitik und ist bei der Kritik so gut angekommen wie kaum eine Netflix-Serie dieses Jahr.",
+        "creator": "Debora Cahn; mit Keri Russell, Rufus Sewell",
+        "genre": "Politthriller, Drama",
+        "id": "serien-the-diplomat-s4",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt17491088/"
+        },
+        "release_date": "2026-10-15",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "90"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "96%"
+          },
+          {
+            "label": "IMDb",
+            "value": "8,1 · 105k Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/browse/tv/all/all/current-year/"
+          },
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/tv/the_diplomat/s04"
+          }
+        ],
+        "tier": "top",
+        "title": "The Diplomat (Staffel 4)",
+        "where": "Netflix"
+      },
+      {
+        "blurb": "Die Sex-Podcasterin Joanne und der Rabbiner Noah bleiben ein Paar, aber ihre grundverschiedenen Lebenswelten und die neugierigen Familien stellen die Beziehung erneut auf die Probe. Bell und Brody tragen die Serie mit ihrer Chemie, und alle Folgen stehen sofort bereit.",
+        "creator": "Erin Foster; mit Kristen Bell, Adam Brody",
+        "genre": "Romantische Komödie",
+        "id": "serien-nobody-wants-this-s3",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt26933824/"
+        },
+        "release_date": "2026-10-22",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "75"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "87%"
+          },
+          {
+            "label": "IMDb",
+            "value": "7,7 · 86k Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/tv/nobody_wants_this/s03"
+          },
+          {
+            "name": "Tell-Tale TV",
+            "url": "https://telltaletv.com/2026/10/what-to-watch-on-tv-this-week-nobody-wants-this-lupin-wnba-finals-and-more/"
+          }
+        ],
+        "tier": "top",
+        "title": "Nobody Wants This (Staffel 3)",
+        "where": "Netflix (alle 10 Folgen)"
+      },
+      {
+        "blurb": "Nach einem seltsamen Autounfall ist der Teenager Sonny überzeugt, dass die Frau an seinem Krankenbett eine Doppelgängerin seiner Mutter ist. Connie Britton spielt beide Versionen.",
+        "creator": "Nick Paley; mit Connie Britton, Sam Nivola",
+        "genre": "Mystery-Komödie",
+        "id": "serien-phony",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt21952924/"
+        },
+        "release_date": "2026-10-20",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "76"
+          },
+          {
+            "label": "IMDb",
+            "value": "6,9 · 300 Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/pictures/october-2026-tv-preview/"
+          },
+          {
+            "name": "Laughing Place",
+            "url": "https://www.laughingplace.com/entertainment/phony-hulu-review-connie-britton-sam-nivola/"
+          }
+        ],
+        "tier": "mention",
+        "title": "Phony",
+        "where": "Hulu (USA), wöchentlich"
+      },
+      {
+        "blurb": "Omar Sy kehrt als Meisterdieb Assane Diop nach Paris zurück und muss die Folgen des letzten Cliffhangers auffangen. Acht actionreiche Folgen französischer Gaunerkrimi mit Stil.",
+        "creator": "George Kay, François Uzan; mit Omar Sy",
+        "genre": "Heist-Thriller",
+        "id": "serien-lupin-s4",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt2531336/"
+        },
+        "release_date": "2026-10-23",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "78"
+          },
+          {
+            "label": "IMDb",
+            "value": "7,5 · 163k Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Metacritic",
+            "url": "https://www.metacritic.com/browse/tv/all/all/all-time/new/"
+          },
+          {
+            "name": "What's on Netflix",
+            "url": "https://www.whats-on-netflix.com/news/lupin-part-4-netflix-release-date/"
+          }
+        ],
+        "tier": "mention",
+        "title": "Lupin (Teil 4)",
+        "where": "Netflix"
+      },
+      {
+        "blurb": "Ein Privatdetektiv sucht in einem Küstenort nach dem verschwundenen Erben einer Fischereifamilie und stößt auf den Mythos der Hexe Baba Yaga. FM4 stellt die acht kurzen Folgen als Gruseltipp für die Halloween-Zeit vor.",
+        "creator": "Kat Sandler; mit Noah Reid, Hudson Williams, Carrie-Anne Moss",
+        "genre": "Mystery-Horror",
+        "id": "serien-yaga",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt39980704/"
+        },
+        "release_date": "2026-10-23",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "65"
+          },
+          {
+            "label": "IMDb",
+            "value": "8,3 · 130 Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "FM4",
+            "url": "https://fm4.orf.at/beitrag/32448756"
+          },
+          {
+            "name": "TVLine",
+            "url": "https://www.tvline.com/2223310/yaga-teaser-trailer-amc-plus-hudson-williams/"
+          }
+        ],
+        "tier": "mention",
+        "title": "Yaga",
+        "where": "AMC+ (USA), Crave (Kanada)"
+      },
+      {
+        "blurb": "Ein von einem Start-up um seine Anteile gebrachter Anwalt gründet mit einer gefeuerten Kollegin eine Kanzlei für Menschen, die Big Tech fallengelassen hat. Kluges, witziges Gerichtsdrama von den Machern von The Good Wife.",
+        "creator": "Robert und Michelle King; mit Mike Colter, Rachel Keller",
+        "genre": "Anwaltsserie, Tech-Satire",
+        "id": "serien-cupertino",
+        "links": {
+          "imdb": "https://www.imdb.com/title/tt33270224/"
+        },
+        "release_date": "2026-10-08",
+        "scores": [
+          {
+            "label": "Metascore",
+            "value": "85"
+          },
+          {
+            "label": "Rotten Tomatoes",
+            "value": "100%"
+          },
+          {
+            "label": "IMDb",
+            "value": "7,6 · 1,1k Stimmen"
+          }
+        ],
+        "sources": [
+          {
+            "name": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/tv/cupertino/s01"
+          },
+          {
+            "name": "TVLine",
+            "url": "https://www.tvline.com/2276438/cupertino-review-cbs-drama-mike-colter/"
+          }
+        ],
+        "tier": "mention",
+        "title": "Cupertino",
+        "where": "CBS, Paramount+"
+      }
+    ]
+  },
+  "kind": "week",
+  "label": "KW 43 · 17. bis 24. Okt. 2026",
+  "published": "2026-10-24"
+}
