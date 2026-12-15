@@ -48,6 +48,9 @@
         "creator": "Fabien Gridel",
         "genre": "Kennerspiel/Expertenspiel, Worker Placement mit Bluff, 2-4 Personen, 60-120 Min.",
         "id": "brettspiele-tea-and-rum",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/462017/tea-and-rum"
+        },
         "release_date": "2026-10",
         "scores": [
           {
@@ -116,6 +119,9 @@
         "creator": "William Attia",
         "genre": "Worker Placement mit Auktion und Erkundung, 2-4 Personen, 45-90 Min.",
         "id": "brettspiele-greylune",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/459401/greylune"
+        },
         "release_date": "2026-10",
         "scores": [
           {
@@ -146,6 +152,9 @@
         "creator": "Trevor Benjamin, Brett J. Gilbert, David Thompson",
         "genre": "Area Majority mit Bag-Building, 2-4 Personen, 30-60 Min.",
         "id": "brettspiele-for-the-gods",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/444234/for-the-gods"
+        },
         "release_date": "2026-10",
         "scores": [
           {
@@ -184,6 +193,9 @@
         "creator": "Yusuke Matsumoto",
         "genre": "Stichspiel mit Würfeln und Drafting, 3-4 Personen, 45-60 Min.",
         "id": "brettspiele-nokosu-dice",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/294693/nokosu-dice"
+        },
         "release_date": "2026-10",
         "scores": [
           {
@@ -218,6 +230,9 @@
         "creator": "Richard Garfield, Christian Kudahl",
         "genre": "Kartenspiel mit Titanen-Draft und Würfeln, 1-5 Personen, 30-45 Min.",
         "id": "brettspiele-final-titan",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/428280/final-titan"
+        },
         "release_date": "2026-10",
         "scores": [
           {

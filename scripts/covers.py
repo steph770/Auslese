@@ -327,6 +327,18 @@ def geekdo_image(gid):
     url = imgs.get("square200") or imgs.get("previewthumb") or it.get("imageurl") or imgs.get("original")
     if url and "geekdo-images" in url:
         return url
+    # Ohne Hauptbild: das beliebteste Bild aus der Galerie
+    r = get("https://api.geekdo.com/api/images", params={"ajax": 1, "gallery": "all", "nosession": 1, "objectid": gid, "objecttype": "thing", "pageid": 1, "showcount": 1, "size": "thumb", "sort": "hot"})
+    note("api.geekdo.com/images", r)
+    if r is not None and r.status_code == 200:
+        try:
+            imgs = r.json().get("images") or []
+        except ValueError:
+            imgs = []
+        for im in imgs:
+            u = im.get("imageurl_lg") or im.get("imageurl")
+            if u and "geekdo-images" in u:
+                return u
     return None
 
 

@@ -6,6 +6,9 @@
         "creator": "Tristan Geeraert",
         "genre": "Experten-Euro mit Worker Placement und Zeitreise-Mechanik, 1-4 Pers., 90-150 Min.",
         "id": "brettspiele-chronocritters",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/466862/chronocritters"
+        },
         "release_date": "2026-10",
         "scores": [
           {
@@ -66,6 +69,9 @@
         "creator": "Kory Jordan",
         "genre": "Worker Placement mit Plättchenlegen, 1-4 Pers., 60-90 Min.",
         "id": "brettspiele-class-of-89",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/442093/class-of-89"
+        },
         "release_date": "2026-11-20",
         "scores": [],
         "sources": [
@@ -91,6 +97,9 @@
         "creator": "Petr Čáslava",
         "genre": "Kooperatives Stichspiel, 2-4 Pers., ca. 30 Min.",
         "id": "brettspiele-potemkin-villages",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/454829/potemkin-villages"
+        },
         "release_date": "2026-10",
         "scores": [],
         "sources": [
@@ -125,6 +134,9 @@
         "creator": "Leigh Perrott",
         "genre": "Draft- und Plättchenlegespiel, 1-4 Pers., ca. 40 Min.",
         "id": "brettspiele-some-assembly-required",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/468115/some-assembly-required"
+        },
         "release_date": "2026-12",
         "scores": [],
         "sources": [

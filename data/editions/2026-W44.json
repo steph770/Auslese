@@ -195,6 +195,9 @@
         "creator": "Eilif Svensson, Åsmund Svensson, Viljar Opdal Svensson",
         "genre": "Kennerspiel, Worker Placement und Engine-Building, 1-4 Pers., ca. 45-90 Min.",
         "id": "brettspiele-wild-world",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/461255/wild-world"
+        },
         "release_date": "2026-10",
         "scores": [
           {

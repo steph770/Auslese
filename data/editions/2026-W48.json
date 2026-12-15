@@ -72,6 +72,9 @@
         "creator": "Christopher Ryan Chan",
         "genre": "Gebietskontrolle mit Euro-Einschlag, zu viert auch als 2 gegen 2 spielbar",
         "id": "brettspiele-treeline",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/458570/treeline"
+        },
         "release_date": "2026-10",
         "scores": [
           {
@@ -131,6 +134,9 @@
         "creator": "Louis Blaise, Justine Vanhuffel",
         "genre": "Karten-Drafting und Legespiel, 2-4 Personen, ca. 30 Min.",
         "id": "brettspiele-manoir-bizarre",
+        "links": {
+          "bgg": "https://boardgamegeek.com/boardgame/468087/manoir-bizarre"
+        },
         "release_date": "2026-09",
         "scores": [],
         "sources": [
