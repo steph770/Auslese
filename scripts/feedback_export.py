@@ -41,10 +41,15 @@ def plain(v):
     return None
 
 
+def status(msg):
+    print(msg)
+    (DATA / "feedback_status.txt").write_text(msg + "\n", encoding="utf-8")
+
+
 def main():
     code = os.environ.get("AUSLESE_CODE", "").strip()
     if not code:
-        print("Kein AUSLESE_CODE gesetzt, Export übersprungen.")
+        status("Kein AUSLESE_CODE gesetzt, Export übersprungen.")
         return 0
     project, key = firebase_cfg()
     base = f"https://firestore.googleapis.com/v1/projects/{project}/databases/(default)/documents/auslese/{code}/feedback"
@@ -55,8 +60,7 @@ def main():
             params["pageToken"] = token
         r = requests.get(base, params=params, timeout=30)
         if r.status_code != 200:
-            print(f"Firestore antwortet {r.status_code}: {r.text[:200]}")
-            print("Prüfen: Firebase-Regel für auslese/{code}/feedback veröffentlicht?")
+            status(f"Firestore antwortet {r.status_code}. Prüfen: Firebase-Regel für auslese/<code>/feedback veröffentlicht?")
             return 0
         j = r.json()
         for doc in j.get("documents", []):
@@ -70,7 +74,7 @@ def main():
     counts = {}
     for v in out.values():
         counts[v.get("status")] = counts.get(v.get("status"), 0) + 1
-    print(f"Merkliste exportiert: {len(out)} Einträge {counts}")
+    status(f"Merkliste exportiert: {len(out)} Einträge {counts}")
     return 0
 
 

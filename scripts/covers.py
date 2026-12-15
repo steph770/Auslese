@@ -32,13 +32,16 @@ S.headers["User-Agent"] = UA
 TMDB_KEY = os.environ.get("TMDB_API_KEY", "").strip()
 BGG_TOKEN = os.environ.get("BGG_TOKEN", "").strip()
 RETRY_AFTER = timedelta(days=2)
-MAX_LOOKUPS = 120
+MAX_LOOKUPS = 400
+LOG = []
 NOW = datetime.now(timezone.utc)
 TODAY = NOW.strftime("%Y-%m-%d")
 
 
 def log(*a):
-    print(*a, flush=True)
+    line = " ".join(str(x) for x in a)
+    LOG.append(line)
+    print(line, flush=True)
 
 
 def load(p: Path, default):
@@ -92,10 +95,30 @@ def image_ok(url: str) -> bool:
         return False
 
 
+SEASON_RE = r"\s*(?:[,:\-–]\s*)?\(?(?:Staffel|Season|Teil|Part)\s+\d+\)?\s*$"
+
+
 def search_title(item) -> str:
     t = item.get("search_title") or item.get("title") or ""
+    t = re.sub(SEASON_RE, "", t, flags=re.I)
     t = re.sub(r"\s*\([^)]*\)\s*", " ", t)
-    return re.sub(r"\s+", " ", t).strip()
+    return re.sub(r"\s+", " ", t).strip(" -,:")
+
+
+def title_variants(item):
+    """Suchbegriffe: voller Titel, Teil vor dem Doppelpunkt, Originaltitel in Klammern."""
+    out = [search_title(item)]
+    full = item.get("search_title") or item.get("title") or ""
+    if ":" in out[0]:
+        out.append(out[0].split(":")[0].strip())
+    for m in re.findall(r"\(([^)]*)\)", re.sub(SEASON_RE, "", full, flags=re.I)):
+        if not re.search(r"\d{4}|Staffel|Season", m):
+            out.append(m.strip())
+    seen, res = set(), []
+    for v in out:
+        if v and v.lower() not in seen:
+            seen.add(v.lower()); res.append(v)
+    return res
 
 
 def season_no(item):
@@ -144,19 +167,30 @@ def tmdb_lookup(item, kind):
             tid = hits[0]["id"]
             poster = hits[0].get("poster_path")
     if tid is None:
-        q = search_title(item)
-        params = {"query": q, "include_adult": "false"}
         y = year_of(item)
-        if kind == "movie" and y:
-            params["primary_release_year"] = y
-        res = tmdb(f"/search/{kind}", **params) or {}
         best, score = None, 0
-        for h in (res.get("results") or [])[:8]:
-            name = h.get("title") or h.get("name") or ""
-            orig = h.get("original_title") or h.get("original_name") or ""
-            s = max(sim(q, name), sim(q, orig))
-            if s > score:
-                best, score = h, s
+        for q in title_variants(item):
+            for lang in ("de-DE", "en-US"):
+                for with_year in ((True, False) if kind == "movie" and y else (False,)):
+                    params = {"query": q, "include_adult": "false", "language": lang}
+                    if with_year:
+                        params["primary_release_year"] = y
+                    res = tmdb(f"/search/{kind}", **params) or {}
+                    for h in (res.get("results") or [])[:8]:
+                        name = h.get("title") or h.get("name") or ""
+                        orig = h.get("original_title") or h.get("original_name") or ""
+                        s = max(sim(q, name), sim(q, orig))
+                        hy = re.match(r"(\d{4})", h.get("release_date") or h.get("first_air_date") or "")
+                        if kind == "movie" and y and hy and abs(int(hy.group(1)) - y) > 1:
+                            s -= 0.2
+                        if s > score:
+                            best, score = h, s
+                    if score >= 0.95:
+                        break
+                if score >= 0.95:
+                    break
+            if score >= 0.95:
+                break
         if not best or score < 0.75:
             return None
         tid, poster = best["id"], best.get("poster_path")
@@ -185,6 +219,21 @@ def itunes_album(item):
                 art = h.get("artworkUrl100")
                 if art:
                     return art.replace("100x100bb", "600x600bb"), "itunes"
+    return None
+
+
+def deezer_album(item):
+    artist = item.get("creator", "")
+    title = search_title(item)
+    for q in (f'artist:"{artist}" album:"{title}"', f"{artist} {title}"):
+        r = get("https://api.deezer.com/search/album", params={"q": q, "limit": 10})
+        if r is None or r.status_code != 200:
+            continue
+        for h in r.json().get("data", []) or []:
+            if sim(title, h.get("title", "")) >= 0.8 and sim(artist, (h.get("artist") or {}).get("name", "")) >= 0.6:
+                art = h.get("cover_xl") or h.get("cover_big")
+                if art:
+                    return art, "deezer"
     return None
 
 
@@ -226,21 +275,21 @@ def steam_game(item):
 
 
 def wikipedia(item, hint):
-    q = search_title(item)
-    for lang in ("en", "de"):
-        r = get(f"https://{lang}.wikipedia.org/w/api.php", params={"action": "query", "list": "search", "srsearch": f"{q} {hint}", "srlimit": 5, "format": "json"})
-        if r is None or r.status_code != 200:
-            continue
-        for h in r.json().get("query", {}).get("search", []):
-            if sim(q, re.sub(r"\(.*?\)", "", h["title"])) < 0.8:
+    for q in title_variants(item):
+        for lang in ("en", "de"):
+            r = get(f"https://{lang}.wikipedia.org/w/api.php", params={"action": "query", "list": "search", "srsearch": f"{q} {hint}", "srlimit": 5, "format": "json"})
+            if r is None or r.status_code != 200:
                 continue
-            s = get(f"https://{lang}.wikipedia.org/api/rest_v1/page/summary/{quote(h['title'].replace(' ', '_'))}")
-            if s is None or s.status_code != 200:
-                continue
-            j = s.json()
-            src = (j.get("thumbnail") or {}).get("source") or (j.get("originalimage") or {}).get("source")
-            if src:
-                return src, "wikipedia"
+            for h in r.json().get("query", {}).get("search", []):
+                if sim(q, re.sub(r"\(.*?\)", "", h["title"])) < 0.8:
+                    continue
+                s = get(f"https://{lang}.wikipedia.org/api/rest_v1/page/summary/{quote(h['title'].replace(' ', '_'))}")
+                if s is None or s.status_code != 200:
+                    continue
+                j = s.json()
+                src = (j.get("thumbnail") or {}).get("source") or (j.get("originalimage") or {}).get("source")
+                if src:
+                    return src, "wikipedia"
     return None
 
 
@@ -255,17 +304,68 @@ def bgg_id(item):
     return m.group(1) if m else None
 
 
+BGG_STATUS = {}
+
+
+def note(key, r):
+    """Merkt sich HTTP-Status je Quelle für das Protokoll."""
+    code = "fehler" if r is None else r.status_code
+    BGG_STATUS.setdefault(key, {}).setdefault(str(code), 0)
+    BGG_STATUS[key][str(code)] += 1
+
+
+def geekdo_image(gid):
+    r = get("https://api.geekdo.com/api/geekitems", params={"objectid": gid, "objecttype": "thing", "subtype": "boardgame", "nosession": 1})
+    note("api.geekdo.com/geekitems", r)
+    if r is None or r.status_code != 200:
+        return None
+    try:
+        it = r.json().get("item") or {}
+    except ValueError:
+        return None
+    imgs = it.get("images") or {}
+    url = imgs.get("square200") or imgs.get("previewthumb") or it.get("imageurl") or imgs.get("original")
+    if url and "geekdo-images" in url:
+        return url
+    return None
+
+
+def bgg_search_id(item):
+    for q in title_variants(item):
+        r = get("https://boardgamegeek.com/search/boardgame", params={"nosession": 1, "q": q, "showcount": 10}, headers={"Accept": "application/json"})
+        note("bgg/search", r)
+        if r is None or r.status_code != 200:
+            return None
+        try:
+            hits = r.json().get("items") or []
+        except ValueError:
+            return None
+        best, score = None, 0
+        for h in hits:
+            s = sim(q, h.get("name", ""))
+            if s > score:
+                best, score = h, s
+        if best and score >= 0.85:
+            return str(best.get("objectid"))
+    return None
+
+
 def bgg_game(item):
-    gid = bgg_id(item)
+    gid = bgg_id(item) or bgg_search_id(item)
     if not gid:
         return None
+    url = geekdo_image(gid)
+    if url:
+        return url, "bgg"
     if BGG_TOKEN:
         r = get("https://boardgamegeek.com/xmlapi2/thing", params={"id": gid}, headers={"Authorization": f"Bearer {BGG_TOKEN}"})
+        note("bgg/xmlapi2", r)
         if r is not None and r.status_code == 200:
             m = re.search(r"<image>\s*(.*?)\s*</image>", r.text)
             if m:
                 return html.unescape(m.group(1)), "bgg"
     r = get(f"https://boardgamegeek.com/boardgame/{gid}", headers={"Accept": "text/html"})
+    note("bgg/seite", r)
     if r is not None and r.status_code == 200:
         m = re.search(r'<meta[^>]+property="og:image"[^>]+content="([^"]+)"', r.text) or re.search(r'content="([^"]+)"[^>]+property="og:image"', r.text)
         if m and "geekdo-images" in m.group(1):
@@ -278,8 +378,8 @@ def lookup(item):
     steps = {
         "filme": [lambda i: tmdb_lookup(i, "movie"), lambda i: wikipedia(i, "film")],
         "serien": [lambda i: tmdb_lookup(i, "tv"), lambda i: wikipedia(i, "television series")],
-        "musik": [itunes_album, musicbrainz_album],
-        "ps5": [steam_game, lambda i: wikipedia(i, "video game")],
+        "musik": [itunes_album, deezer_album, musicbrainz_album],
+        "ps5": [steam_game, lambda i: wikipedia(i, "video game"), lambda i: wikipedia(i, "")],
         "brettspiele": [bgg_game, lambda i: wikipedia(i, "board game")],
     }.get(cat, [])
     for fn in steps:
@@ -340,6 +440,9 @@ def main():
     (DATA / "covers.json").write_text(json.dumps(covers, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     have = sum(1 for k in items if covers.get(k, {}).get("url"))
     log(f"Fertig: {have} von {len(items)} Empfehlungen haben ein Cover ({done} gesucht).")
+    if BGG_STATUS:
+        log("BGG-Abrufe (Status: Anzahl):", json.dumps(BGG_STATUS))
+    (DATA / "covers_log.txt").write_text(f"Lauf {TODAY}\n" + "\n".join(LOG) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
