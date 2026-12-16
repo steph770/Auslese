@@ -1,16 +1,3 @@
-Lauf 2026-12-15
-254 Empfehlungen, 239 mit Cover, TMDB ja
-  + brettspiele-chronocritters  [bgg]
-  + brettspiele-class-of-89  [bgg]
-  + brettspiele-potemkin-villages  [bgg]
-  + brettspiele-some-assembly-required  [bgg]
-  + brettspiele-treeline  [bgg]
-  + brettspiele-manoir-bizarre  [bgg]
-  + brettspiele-tea-and-rum  [bgg]
-  + brettspiele-greylune  [bgg]
-  + brettspiele-for-the-gods  [bgg]
-  + brettspiele-nokosu-dice  [bgg]
-  + brettspiele-final-titan  [bgg]
-  + brettspiele-wild-world  [bgg]
-Fertig: 251 von 254 Empfehlungen haben ein Cover (12 gesucht).
-BGG-Abrufe (Status: Anzahl): {"api.geekdo.com/geekitems": {"200": 12}}
+Lauf 2026-12-16
+254 Empfehlungen, 251 mit Cover, TMDB ja
+Fertig: 251 von 254 Empfehlungen haben ein Cover (0 gesucht).
